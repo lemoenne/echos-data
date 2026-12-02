@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "kind": "news",
+ "version": 1796196333,
+ "publie_le": "2026-12-02T08:25:33+01:00",
+ "edition": {
+  "fenetre": "news des 12 dernières heures",
+  "note": "Veille d'un jeudi chargé (Hero World Challenge, Nedbank Golf Challenge, Open d'Australie) : la fenêtre est élargie à la journée du 1er décembre.",
+  "news": [
+   {
+    "titre": "Tiger Woods : « excité » de rejouer, mais pas de PNC avec Charlie",
+    "texte": "En conférence de presse aux Bahamas, Tiger Woods s'est dit impatient de disputer son premier tournoi depuis The Open 2024. Il espère que le Hero World Challenge lancera un programme plus fourni en 2027, sur le PGA Tour comme sur le PGA Tour Champions, mais il a annoncé qu'il ne jouerait pas le PNC Championship avec son fils Charlie. Joe LaCava Jr., fils de son ancien caddie, portera son sac cette semaine.",
+    "sources": [
+     {
+      "nom": "Golfweek",
+      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/01/tiger-woods-live-updates-hero-world-challenge-2026-press-conference/93016473007/"
+     },
+     {
+      "nom": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/live/latest-golf-news-ian-poulter-calls-on-liv-to-pay-debts-plus-tiger-woods-and-rory-mcilroy-press-conferences-and-a-surprising-driver-change-for-bryson-dechambeau"
+     }
+    ]
+   },
+   {
+    "titre": "Woods sur LIV : une période « éprouvante » mais utile au PGA Tour",
+    "texte": "Pour ses premiers mots publics depuis l'arrêt de LIV Golf, Woods a reconnu que les dernières années avaient été « l'une des périodes les plus difficiles » de sa vie. Il estime toutefois que le circuit rival a poussé le PGA Tour à se réformer plus vite et plus loin, au point d'être aujourd'hui « dans la meilleure position de son histoire ».",
+    "source_nom": "GOLF.com",
+    "source_url": "https://golf.com/news/one-trying-tiger-woods-liv/"
+   },
+   {
+    "titre": "Hero World Challenge : Woods avec Justin Thomas jeudi",
+    "texte": "Les horaires du premier tour sont connus : Tiger Woods partira avec son ami Justin Thomas à 11 h 57 heure locale (17 h 57 à Paris), juste devant Tom Kim et Scottie Scheffler. Le numéro 1 mondial, qui n'a plus joué depuis la Presidents Cup en septembre, vise un troisième titre à Albany, où Hideki Matsuyama défend sa couronne.",
+    "sources": [
+     {
+      "nom": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/hero-world-challenge-tee-times-2026-round-one-pairings-for-tiger-woods-return"
+     },
+     {
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/01/hero-world-challenge-facts-and-figures-albany-albany-2026"
+     }
+    ]
+   },
+   {
+    "titre": "Open d'Australie : McIlroy, Fox et Min Woo Lee ensemble",
+    "texte": "À Kingston Heath, Rory McIlroy jouera les deux premiers tours avec Ryan Fox, vainqueur de The Open 2026, et l'Australien Min Woo Lee. C'est la dernière année de son contrat de deux ans avec le tournoi, et son retour en 2027 reste incertain après le changement de gouvernement dans l'État de Victoria, qui finançait sa venue.",
+    "sources": [
+     {
+      "nom": "Nine.com.au",
+      "url": "https://www.nine.com.au/sport/golf/news-australian-open-rory-mcilroy-contract-future-event-clash-analysis-20261202-p61j15.html"
+     },
+     {
+      "nom": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/live/latest-golf-news-ian-poulter-calls-on-liv-to-pay-debts-plus-tiger-woods-and-rory-mcilroy-press-conferences-and-a-surprising-driver-change-for-bryson-dechambeau"
+     }
+    ]
+   },
+   {
+    "titre": "McIlroy : « le calendrier n'aide pas » le DP World Tour",
+    "texte": "À Melbourne, Rory McIlroy a regretté que trois grands tournois se disputent la même semaine (Hero, Nedbank et Open d'Australie). Selon lui, le circuit européen devra se montrer inventif sur ses dates pour rester attractif face au PGA Tour, rappelant que de grosses dotations ne font pas forcément de grands tournois.",
+    "source_nom": "RTÉ",
+    "source_url": "https://www.rte.ie/sport/golf/2026/1201/1601320-mcilroy-feels-calendar-doesnt-help-dp-world-tour/"
+   },
+   {
+    "titre": "Nedbank : DeChambeau avec Reitan, six Français à Sun City",
+    "texte": "Pour ses débuts comme membre du DP World Tour, Bryson DeChambeau partira jeudi à 11 h 12 locales (10 h 12 à Paris) avec le tenant du titre Kristoffer Reitan et le Sud-Africain Casey Jarvis. Victor Perez, Adrien Saddier, Martin Couvra, Frédéric Lacroix, Julien Guerrier et Antoine Rozner sont annoncés dans ce champ de 66 joueurs, sans cut.",
+    "sources": [
+     {
+      "nom": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/live/latest-golf-news-ian-poulter-calls-on-liv-to-pay-debts-plus-tiger-woods-and-rory-mcilroy-press-conferences-and-a-surprising-driver-change-for-bryson-dechambeau"
+     },
+     {
+      "nom": "le19.golf",
+      "url": "https://le19.golf/article/nedbank-golf-challenge-2026-dechambeau-clark-rose-perez-saddier"
+     }
+    ]
+   },
+   {
+    "titre": "Adrien Saddier veut vite retrouver le PGA Tour",
+    "texte": "De retour sur le DP World Tour après une saison décevante aux États-Unis (177e de la FedExCup), Adrien Saddier affiche son ambition auprès de la ffgolf : l'objectif est de regagner rapidement sa place sur le circuit américain. Il reprend dès cette semaine à Sun City.",
+    "source_nom": "ffgolf",
+    "source_url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/adrien-saddier-le-pga-tour-l-objectif-est-d-y-retourner-assez-vite"
+   },
+   {
+    "titre": "Poulter demande à LIV de payer ses fournisseurs",
+    "texte": "Ian Poulter, qui a quitté LIV en octobre, juge « vraiment décevant » que le circuit et le PIF n'aient pas réglé les dettes envers les prestataires. Les joueurs n'ont pas besoin d'être payés en priorité, estime l'Anglais, qui assure pourtant qu'il referait ce choix « mille fois ».",
+    "source_nom": "BBC Sport",
+    "source_url": "https://www.bbc.com/sport/golf/articles/cqgm3xmm9jkvo"
+   },
+   {
+    "titre": "PGA Tour Q-School : un site noyé sous la pluie",
+    "texte": "La deuxième étape des qualifications a démarré mardi sur quatre sites, mais pas à Valencia (Californie), où plus de 15 cm de pluie sont tombés depuis lundi soir. Le premier tour des 70 joueurs est reporté à mercredi ; en cas de nouveau retard, l'épreuve pourrait être réduite à 54 trous.",
+    "source_nom": "Golf Channel",
+    "source_url": "https://www.golfchannel.com/pga-tour/news/torrential-rain-from-socal-storm-delays-start-of-q-school-site"
+   },
+   {
+    "titre": "LET : Anna Huang bat un record de Lydia Ko",
+    "texte": "Victorieuse de l'Andalucía Costa del Sol Open de España, dernier tournoi de la saison, la Canadienne Anna Huang est devenue à 18 ans et 30 jours la plus jeune joueuse à compter cinq titres sur le Ladies European Tour. Elle efface Lydia Ko (18 ans et 295 jours) et termine 2e de l'Order of Merit, une semaine après avoir échoué aux Q-Series de la LPGA.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/01/canadian-teen-beats-lydia-kos-record-days-after-q-school-setback/93030602007/"
+   },
+   {
+    "titre": "Charlotte Heath, rookie de l'année sur le LET",
+    "texte": "L'Anglaise Charlotte Heath remporte le titre de meilleure débutante 2026 du Ladies European Tour, scellé par sa 9e place ex aequo en Andalousie. Victorieuse de La Sella Open en septembre, elle a devancé l'Américaine Anna Morgan.",
+    "source_nom": "Ladies European Tour",
+    "source_url": "https://live-let.ocs-software.com/blog/englands-heath-wins-2026-let-rookie-of-the-year-title/"
+   },
+   {
+    "titre": "Japon : le JT Cup clôt la saison masculine",
+    "texte": "Le Golf Nippon Series JT Cup réunit à partir de jeudi les 30 meilleurs joueurs du JGTO au Tokyo Yomiuri Country Club. Le nouveau numéro 1 de la saison, Yusaku Hosono, jouera le premier tour avec Yoshinori Fujimoto et Riki Kawamoto, ses deux poursuivants au classement.",
+    "source_nom": "ALBA Net",
+    "source_url": "https://www.alba.co.jp/articles/category/tour/jgto/post/9w-ou5knc8/"
+   },
+   {
+    "titre": "Kisner averti par le PGA Tour",
+    "texte": "Kevin Kisner a révélé avoir reçu un simple avertissement du PGA Tour pour avoir joué deux coups lors de l'Internet Invitational, une série de vidéos YouTube, ce qui pouvait enfreindre son accord sur les droits médias avec le circuit.",
+    "source_nom": "Golf Monthly",
+    "source_url": "https://www.golfmonthly.com/news/live/latest-golf-news-ian-poulter-calls-on-liv-to-pay-debts-plus-tiger-woods-and-rory-mcilroy-press-conferences-and-a-surprising-driver-change-for-bryson-dechambeau"
+   }
+  ],
+  "maj": "2026-12-02T08:08:00+01:00"
+ }
+}
