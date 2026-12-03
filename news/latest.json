@@ -1,123 +1,95 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1796196630,
- "publie_le": "2026-12-02T08:30:30+01:00",
+ "version": 1796279080,
+ "publie_le": "2026-12-03T07:24:40+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Veille d'un jeudi chargé (Hero World Challenge, Nedbank Golf Challenge, Open d'Australie) : la fenêtre est élargie à la journée du 1er décembre.",
+  "note": "Veille d'ouverture du Hero World Challenge, de l'Open d'Australie et du Nedbank Golf Challenge : la fenêtre est légèrement élargie à la journée du 2 décembre. Les premiers tours en cours ne sont pas traités ici.",
   "news": [
    {
-    "titre": "Tiger Woods : « excité » de rejouer, mais pas de PNC avec Charlie",
-    "texte": "En conférence de presse aux Bahamas, Tiger Woods s'est dit impatient de disputer son premier tournoi depuis The Open 2024. Il espère que le Hero World Challenge lancera un programme plus fourni en 2027, sur le PGA Tour comme sur le PGA Tour Champions, mais il a annoncé qu'il ne jouerait pas le PNC Championship avec son fils Charlie. Joe LaCava Jr., fils de son ancien caddie, portera son sac cette semaine.",
-    "sources": [
-     {
-      "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/01/tiger-woods-live-updates-hero-world-challenge-2026-press-conference/93016473007/"
-     },
-     {
-      "nom": "Golf Monthly",
-      "url": "https://www.golfmonthly.com/news/live/latest-golf-news-ian-poulter-calls-on-liv-to-pay-debts-plus-tiger-woods-and-rory-mcilroy-press-conferences-and-a-surprising-driver-change-for-bryson-dechambeau"
-     }
-    ]
+    "titre": "Tiger Woods : « Je suis de retour »",
+    "texte": "Tiger Woods a disputé mercredi le pro-am du Hero World Challenge à Albany (Bahamas), sa première sortie en compétition depuis 866 jours. Plus mince et souriant, il a bouclé les 18 trous, même s'il s'est parfois déplacé avec prudence. Le tournoi à 20 joueurs, sans cut, débute ce jeudi.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/02/hero-world-challenge-2026-tiger-woods-pro-am-im-back/93054597007/"
    },
    {
-    "titre": "Woods sur LIV : une période « éprouvante » mais utile au PGA Tour",
-    "texte": "Pour ses premiers mots publics depuis l'arrêt de LIV Golf, Woods a reconnu que les dernières années avaient été « l'une des périodes les plus difficiles » de sa vie. Il estime toutefois que le circuit rival a poussé le PGA Tour à se réformer plus vite et plus loin, au point d'être aujourd'hui « dans la meilleure position de son histoire ».",
-    "source_nom": "GOLF.com",
-    "source_url": "https://golf.com/news/one-trying-tiger-woods-liv/"
+    "titre": "Scheffler grand favori, Woods en outsider",
+    "texte": "Scottie Scheffler, numéro 1 mondial et vainqueur à Albany en 2023 et 2024, part grand favori du Hero World Challenge selon les bookmakers. Tiger Woods, qui n'a plus joué en compétition depuis l'Open 2024, est le joueur le moins coté des 20 engagés.",
+    "source_nom": "Golf Channel",
+    "source_url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge"
    },
    {
-    "titre": "Hero World Challenge : Woods avec Justin Thomas jeudi",
-    "texte": "Les horaires du premier tour sont connus : Tiger Woods partira avec son ami Justin Thomas à 11 h 57 heure locale (17 h 57 à Paris), juste devant Tom Kim et Scottie Scheffler. Le numéro 1 mondial, qui n'a plus joué depuis la Presidents Cup en septembre, vise un troisième titre à Albany, où Hideki Matsuyama défend sa couronne.",
+    "titre": "Spaun : « Tiger reste le GOAT »",
+    "texte": "Interrogé sur l'intérêt suscité par le retour de Woods, J.J. Spaun l'a qualifié de « GOAT », tout en reconnaissant qu'à 50 ans « il se bat contre le temps ». Xander Schauffele a lui aussi observé de près Woods à l'entraînement cette semaine.",
     "sources": [
-     {
-      "nom": "Golf Monthly",
-      "url": "https://www.golfmonthly.com/news/hero-world-challenge-tee-times-2026-round-one-pairings-for-tiger-woods-return"
-     },
      {
       "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/01/hero-world-challenge-facts-and-figures-albany-albany-2026"
-     }
-    ]
-   },
-   {
-    "titre": "Open d'Australie : McIlroy, Fox et Min Woo Lee ensemble",
-    "texte": "À Kingston Heath, Rory McIlroy jouera les deux premiers tours avec Ryan Fox, vainqueur de The Open 2026, et l'Australien Min Woo Lee. C'est la dernière année de son contrat de deux ans avec le tournoi, et son retour en 2027 reste incertain après le changement de gouvernement dans l'État de Victoria, qui finançait sa venue.",
-    "sources": [
-     {
-      "nom": "Nine.com.au",
-      "url": "https://www.nine.com.au/sport/golf/news-australian-open-rory-mcilroy-contract-future-event-clash-analysis-20261202-p61j15.html"
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/02/jj-spaun-xander-schauffele-tiger-woods-hero-world-challenge-albany-golf-course-the-bahamas"
      },
      {
-      "nom": "Golf Monthly",
-      "url": "https://www.golfmonthly.com/news/live/latest-golf-news-ian-poulter-calls-on-liv-to-pay-debts-plus-tiger-woods-and-rory-mcilroy-press-conferences-and-a-surprising-driver-change-for-bryson-dechambeau"
+      "nom": "GOLF.com",
+      "url": "https://golf.com/news/the-person-tiger-woods-talk-major-winner/"
      }
     ]
    },
    {
-    "titre": "McIlroy : « le calendrier n'aide pas » le DP World Tour",
-    "texte": "À Melbourne, Rory McIlroy a regretté que trois grands tournois se disputent la même semaine (Hero, Nedbank et Open d'Australie). Selon lui, le circuit européen devra se montrer inventif sur ses dates pour rester attractif face au PGA Tour, rappelant que de grosses dotations ne font pas forcément de grands tournois.",
-    "source_nom": "RTÉ",
-    "source_url": "https://www.rte.ie/sport/golf/2026/1201/1601320-mcilroy-feels-calendar-doesnt-help-dp-world-tour/"
+    "titre": "La jeune génération découvre Woods",
+    "texte": "Chris Gotterup a envoyé un message à Tiger Woods pour lui dire qu'il voulait jouer avec lui, lui qui ne connaît surtout ses exploits que par les vidéos. Jackson Koivun se souvient de la Presidents Cup 2009, et Ryan Gerard raconte s'être retrouvé à la salle de sport à 6 h 45 avec Woods, Scheffler et Jacob Bridgeman.",
+    "source_nom": "Golf Channel",
+    "source_url": "https://www.golfchannel.com/pga-tour/news/young-stars-soak-up-opportunity-to-play-alongside-tiger-woods-at-hero-world-challenge"
    },
    {
-    "titre": "Nedbank : DeChambeau avec Reitan, six Français à Sun City",
-    "texte": "Pour ses débuts comme membre du DP World Tour, Bryson DeChambeau partira jeudi à 11 h 12 locales (10 h 12 à Paris) avec le tenant du titre Kristoffer Reitan et le Sud-Africain Casey Jarvis. Victor Perez, Adrien Saddier, Martin Couvra, Frédéric Lacroix, Julien Guerrier et Antoine Rozner sont annoncés dans ce champ de 66 joueurs, sans cut.",
+    "titre": "DeChambeau, un retour sur le DP World Tour mouvementé",
+    "texte": "Bryson DeChambeau dispute à Sun City son premier tournoi comme membre du DP World Tour, son premier tournoi régulier du circuit depuis 2021, après la disparition de LIV. Il a éclaté de rire en voyant son manager éviter de justesse un babouin en pleine interview. Le Nedbank réunit 66 joueurs, sans cut.",
+    "source_nom": "Sky Sports",
+    "source_url": "https://www.skysports.com/golf/news/13619145/bryson-dechambeau-discusses-youtube-form-after-liv-golf-and-his-near-miss-with-snake-ahead-of-dp-world-tour-return"
+   },
+   {
+    "titre": "Casey Jarvis réalise un rêve d'enfant",
+    "texte": "Le Sud-Africain Casey Jarvis, 5e de la Race to Dubai 2026 après deux victoires consécutives, découvre le Nedbank Golf Challenge, tournoi qu'il venait voir enfant avec son père. Meilleur Sud-Africain du champ (59e mondial), il espère offrir au pays un premier succès à domicile depuis Branden Grace en 2017.",
+    "source_nom": "DP World Tour",
+    "source_url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/casey-jarvis-delighted-to-make-nedbank-golf-challenge-debut-after-dream-2026/"
+   },
+   {
+    "titre": "Paula Creamer prépare son retour en 2027",
+    "texte": "À 40 ans, Paula Creamer, dix fois victorieuse sur le LPGA, prévoit de rejouer sur le circuit au printemps, près de trois ans après son dernier départ. Son retour avait été retardé par un grave accident de voiture en janvier 2025, suivi d'une opération à la main. Elle a reconstruit son swing avec de nouveaux entraîneurs.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/02/paula-creamer-40-plans-2027-lpga-comeback-after-near-3-year-absence/93035276007/"
+   },
+   {
+    "titre": "LPGA : le Japan Classic devient le Konami Championship",
+    "texte": "Konami remplace Toto comme sponsor titre de l'unique étape japonaise du LPGA, avec un contrat pluriannuel. Le Konami Championship se jouera du 4 au 7 novembre 2027 au Taiheiyo Club (Minori Course), avec 78 joueuses (35 du JLPGA, 43 du LPGA) et une dotation portée de 2,1 à 3 millions de dollars.",
     "sources": [
      {
-      "nom": "Golf Monthly",
-      "url": "https://www.golfmonthly.com/news/live/latest-golf-news-ian-poulter-calls-on-liv-to-pay-debts-plus-tiger-woods-and-rory-mcilroy-press-conferences-and-a-surprising-driver-change-for-bryson-dechambeau"
+      "nom": "LPGA",
+      "url": "https://www.lpga.com/news/2026/konami-championship-announced-for-2027"
      },
      {
-      "nom": "le19.golf",
-      "url": "https://le19.golf/article/nedbank-golf-challenge-2026-dechambeau-clark-rose-perez-saddier"
+      "nom": "Golfweek",
+      "url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/02/lpga-japan-classic-sponsor-konami/93055899007/"
      }
     ]
    },
    {
-    "titre": "Adrien Saddier veut vite retrouver le PGA Tour",
-    "texte": "De retour sur le DP World Tour après une saison décevante aux États-Unis (177e de la FedExCup), Adrien Saddier affiche son ambition auprès de la ffgolf : l'objectif est de regagner rapidement sa place sur le circuit américain. Il reprend dès cette semaine à Sun City.",
-    "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/adrien-saddier-le-pga-tour-l-objectif-est-d-y-retourner-assez-vite"
+    "titre": "Q-School : co-leader, il abandonne à cause de calculs rénaux",
+    "texte": "Joshua Creel, co-leader après un 68 au deuxième stage de la Q-School du PGA Tour à Tucson (Arizona), a dû abandonner avant le deuxième tour à cause de calculs rénaux. Il avait passé la nuit aux urgences. Le vent et la pluie compliquent le tournoi, mené par Sangha Park à -2 après 36 trous.",
+    "source_nom": "Golf Channel",
+    "source_url": "https://www.golfchannel.com/pga-tour/news/kidney-stones-force-pro-to-wd-while-leading-q-school"
    },
    {
-    "titre": "Poulter demande à LIV de payer ses fournisseurs",
-    "texte": "Ian Poulter, qui a quitté LIV en octobre, juge « vraiment décevant » que le circuit et le PIF n'aient pas réglé les dettes envers les prestataires. Les joueurs n'ont pas besoin d'être payés en priorité, estime l'Anglais, qui assure pourtant qu'il referait ce choix « mille fois ».",
-    "source_nom": "BBC Sport",
-    "source_url": "https://www.bbc.com/sport/golf/articles/cqgm3xmm9jkvo"
-   },
-   {
-    "titre": "PGA Tour Q-School : un site noyé sous la pluie",
-    "texte": "La deuxième étape des qualifications a démarré mardi sur quatre sites, mais pas à Valencia (Californie), où plus de 15 cm de pluie sont tombés depuis lundi soir. Le premier tour des 70 joueurs est reporté à mercredi ; en cas de nouveau retard, l'épreuve pourrait être réduite à 54 trous.",
+    "titre": "Q-School : le site de Valencia réduit à 54 trous",
+    "texte": "Après des pluies torrentielles en Californie du Sud (plus de 15 cm d'eau sur le parcours), le premier tour au Valencia Country Club n'a pu commencer que mercredi à midi, heure locale. Ce site du deuxième stage de la Q-School est ramené à 54 trous, avec des tours jeudi et vendredi.",
     "source_nom": "Golf Channel",
     "source_url": "https://www.golfchannel.com/pga-tour/news/torrential-rain-from-socal-storm-delays-start-of-q-school-site"
    },
    {
-    "titre": "LET : Anna Huang bat un record de Lydia Ko",
-    "texte": "Victorieuse de l'Andalucía Costa del Sol Open de España, dernier tournoi de la saison, la Canadienne Anna Huang est devenue à 18 ans et 30 jours la plus jeune joueuse à compter cinq titres sur le Ladies European Tour. Elle efface Lydia Ko (18 ans et 295 jours) et termine 2e de l'Order of Merit, une semaine après avoir échoué aux Q-Series de la LPGA.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/01/canadian-teen-beats-lydia-kos-record-days-after-q-school-setback/93030602007/"
-   },
-   {
-    "titre": "Charlotte Heath, rookie de l'année sur le LET",
-    "texte": "L'Anglaise Charlotte Heath remporte le titre de meilleure débutante 2026 du Ladies European Tour, scellé par sa 9e place ex aequo en Andalousie. Victorieuse de La Sella Open en septembre, elle a devancé l'Américaine Anna Morgan.",
-    "source_nom": "Ladies European Tour",
-    "source_url": "https://live-let.ocs-software.com/blog/englands-heath-wins-2026-let-rookie-of-the-year-title/"
-   },
-   {
-    "titre": "Japon : le JT Cup clôt la saison masculine",
-    "texte": "Le Golf Nippon Series JT Cup réunit à partir de jeudi les 30 meilleurs joueurs du JGTO au Tokyo Yomiuri Country Club. Le nouveau numéro 1 de la saison, Yusaku Hosono, jouera le premier tour avec Yoshinori Fujimoto et Riki Kawamoto, ses deux poursuivants au classement.",
-    "source_nom": "ALBA Net",
-    "source_url": "https://www.alba.co.jp/articles/category/tour/jgto/post/9w-ou5knc8/"
-   },
-   {
-    "titre": "Kisner averti par le PGA Tour",
-    "texte": "Kevin Kisner a révélé avoir reçu un simple avertissement du PGA Tour pour avoir joué deux coups lors de l'Internet Invitational, une série de vidéos YouTube, ce qui pouvait enfreindre son accord sur les droits médias avec le circuit.",
-    "source_nom": "Golf Monthly",
-    "source_url": "https://www.golfmonthly.com/news/live/latest-golf-news-ian-poulter-calls-on-liv-to-pay-debts-plus-tiger-woods-and-rory-mcilroy-press-conferences-and-a-surprising-driver-change-for-bryson-dechambeau"
+    "titre": "Inde : Shiv Kapur s'impose en play-off à Mumbai",
+    "texte": "À 44 ans, Shiv Kapur a remporté l'Atri Invitational de l'Indian Golf Premier League, au Bombay Presidency Golf Club. Revenu de quatre coups grâce à un birdie et un eagle, il a battu en play-off Danish Verma, 15 ans, les deux joueurs ayant fini à -12. SSP Chawrasia est 3e.",
+    "source_nom": "India Golf Weekly",
+    "source_url": "https://www.indiagolfweekly.com/features/latest-news/igpl-another-veteran-shiv-kapoor-wins/"
    }
   ],
-  "maj": "2026-12-02T08:08:00+01:00"
+  "maj": "2026-12-03T07:24:40+01:00"
  }
 }
