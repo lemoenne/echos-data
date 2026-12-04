@@ -1,95 +1,119 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1796279080,
- "publie_le": "2026-12-03T07:24:40+01:00",
+ "version": 1796365908,
+ "publie_le": "2026-12-04T07:31:48+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Veille d'ouverture du Hero World Challenge, de l'Open d'Australie et du Nedbank Golf Challenge : la fenêtre est légèrement élargie à la journée du 2 décembre. Les premiers tours en cours ne sont pas traités ici.",
+  "note": "Fenêtre légèrement élargie à la journée du 3 décembre, marquée par les premiers tours du Hero World Challenge, de l'Open d'Australie et du Nedbank Golf Challenge. Le deuxième tour de l'Open d'Australie, en cours, n'est pas traité ici.",
   "news": [
    {
-    "titre": "Tiger Woods : « Je suis de retour »",
-    "texte": "Tiger Woods a disputé mercredi le pro-am du Hero World Challenge à Albany (Bahamas), sa première sortie en compétition depuis 866 jours. Plus mince et souriant, il a bouclé les 18 trous, même s'il s'est parfois déplacé avec prudence. Le tournoi à 20 joueurs, sans cut, débute ce jeudi.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/02/hero-world-challenge-2026-tiger-woods-pro-am-im-back/93054597007/"
-   },
-   {
-    "titre": "Scheffler grand favori, Woods en outsider",
-    "texte": "Scottie Scheffler, numéro 1 mondial et vainqueur à Albany en 2023 et 2024, part grand favori du Hero World Challenge selon les bookmakers. Tiger Woods, qui n'a plus joué en compétition depuis l'Open 2024, est le joueur le moins coté des 20 engagés.",
-    "source_nom": "Golf Channel",
-    "source_url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge"
-   },
-   {
-    "titre": "Spaun : « Tiger reste le GOAT »",
-    "texte": "Interrogé sur l'intérêt suscité par le retour de Woods, J.J. Spaun l'a qualifié de « GOAT », tout en reconnaissant qu'à 50 ans « il se bat contre le temps ». Xander Schauffele a lui aussi observé de près Woods à l'entraînement cette semaine.",
+    "titre": "Tiger Woods signe 77 pour son retour",
+    "texte": "Pour son premier tour sur le PGA Tour depuis l'Open 2024, Tiger Woods a rendu une carte de 77 (+5) au Hero World Challenge et occupe la 20e et dernière place. Gêné par une tendance à tirer à gauche, il a enchaîné les bogeys au milieu de parcours avant deux birdies aux 15 et 17, puis un double-bogey au 18. « Physiquement, j'allais bien », a-t-il assuré.",
     "sources": [
      {
       "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/02/jj-spaun-xander-schauffele-tiger-woods-hero-world-challenge-albany-golf-course-the-bahamas"
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/03/tiger-woods-round-1-recap-hero-world-challenge-the-bahamas-albany"
      },
      {
-      "nom": "GOLF.com",
-      "url": "https://golf.com/news/the-person-tiger-woods-talk-major-winner/"
+      "nom": "ESPN",
+      "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge"
      }
     ]
    },
    {
-    "titre": "La jeune génération découvre Woods",
-    "texte": "Chris Gotterup a envoyé un message à Tiger Woods pour lui dire qu'il voulait jouer avec lui, lui qui ne connaît surtout ses exploits que par les vidéos. Jackson Koivun se souvient de la Presidents Cup 2009, et Ryan Gerard raconte s'être retrouvé à la salle de sport à 6 h 45 avec Woods, Scheffler et Jacob Bridgeman.",
-    "source_nom": "Golf Channel",
-    "source_url": "https://www.golfchannel.com/pga-tour/news/young-stars-soak-up-opportunity-to-play-alongside-tiger-woods-at-hero-world-challenge"
-   },
-   {
-    "titre": "DeChambeau, un retour sur le DP World Tour mouvementé",
-    "texte": "Bryson DeChambeau dispute à Sun City son premier tournoi comme membre du DP World Tour, son premier tournoi régulier du circuit depuis 2021, après la disparition de LIV. Il a éclaté de rire en voyant son manager éviter de justesse un babouin en pleine interview. Le Nedbank réunit 66 joueurs, sans cut.",
-    "source_nom": "Sky Sports",
-    "source_url": "https://www.skysports.com/golf/news/13619145/bryson-dechambeau-discusses-youtube-form-after-liv-golf-and-his-near-miss-with-snake-ahead-of-dp-world-tour-return"
-   },
-   {
-    "titre": "Casey Jarvis réalise un rêve d'enfant",
-    "texte": "Le Sud-Africain Casey Jarvis, 5e de la Race to Dubai 2026 après deux victoires consécutives, découvre le Nedbank Golf Challenge, tournoi qu'il venait voir enfant avec son père. Meilleur Sud-Africain du champ (59e mondial), il espère offrir au pays un premier succès à domicile depuis Branden Grace en 2017.",
-    "source_nom": "DP World Tour",
-    "source_url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/casey-jarvis-delighted-to-make-nedbank-golf-challenge-debut-after-dream-2026/"
-   },
-   {
-    "titre": "Paula Creamer prépare son retour en 2027",
-    "texte": "À 40 ans, Paula Creamer, dix fois victorieuse sur le LPGA, prévoit de rejouer sur le circuit au printemps, près de trois ans après son dernier départ. Son retour avait été retardé par un grave accident de voiture en janvier 2025, suivi d'une opération à la main. Elle a reconstruit son swing avec de nouveaux entraîneurs.",
+    "titre": "Fitzpatrick prend la tête aux Bahamas",
+    "texte": "Matt Fitzpatrick, vainqueur de l'Open de France sur le DP World Tour, mène le Hero World Challenge après un 65 (-7) : un bogey d'entrée puis huit birdies. Xander Schauffele, auteur de trois chip-ins, est 2e à un coup avec 66.",
     "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/02/paula-creamer-40-plans-2027-lpga-comeback-after-near-3-year-absence/93035276007/"
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/03/matt-fitzpatrick-leads-hero-world-challenge-after-65/93076670007/"
    },
    {
-    "titre": "LPGA : le Japan Classic devient le Konami Championship",
-    "texte": "Konami remplace Toto comme sponsor titre de l'unique étape japonaise du LPGA, avec un contrat pluriannuel. Le Konami Championship se jouera du 4 au 7 novembre 2027 au Taiheiyo Club (Minori Course), avec 78 joueuses (35 du JLPGA, 43 du LPGA) et une dotation portée de 2,1 à 3 millions de dollars.",
+    "titre": "Scheffler sans bogey avec un caddie de dépannage",
+    "texte": "Privé de son caddie Ted Scott, malade et rentré chez lui, le numéro 1 mondial Scottie Scheffler a confié son sac à son ami Sam Schornack et rendu un 67 sans bogey. Il est 3e à deux coups, avec Sam Burns, qui n'avait plus joué en individuel depuis le Tour Championship. Justin Thomas, partenaire de Woods, a joué 75.",
     "sources": [
      {
-      "nom": "LPGA",
-      "url": "https://www.lpga.com/news/2026/konami-championship-announced-for-2027"
+      "nom": "Golf Post",
+      "url": "https://www.golfpost.com/scheffler-shoots-67-with-friend-on-bag-after-ted-scott-falls-ill-888234559/"
      },
      {
       "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/02/lpga-japan-classic-sponsor-konami/93055899007/"
+      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/03/matt-fitzpatrick-leads-hero-world-challenge-after-65/93076670007/"
      }
     ]
    },
    {
-    "titre": "Q-School : co-leader, il abandonne à cause de calculs rénaux",
-    "texte": "Joshua Creel, co-leader après un 68 au deuxième stage de la Q-School du PGA Tour à Tucson (Arizona), a dû abandonner avant le deuxième tour à cause de calculs rénaux. Il avait passé la nuit aux urgences. Le vent et la pluie compliquent le tournoi, mené par Sangha Park à -2 après 36 trous.",
-    "source_nom": "Golf Channel",
-    "source_url": "https://www.golfchannel.com/pga-tour/news/kidney-stones-force-pro-to-wd-while-leading-q-school"
+    "titre": "Open d'Australie : cinq leaders, McIlroy dans le par",
+    "texte": "Marc Leishman, Joaquin Niemann, Richard Mansell, Darius Van Driel et Ross Steelman partagent la tête à -5 (66) après le 1er tour à Kingston Heath. Ryan Fox, champion de l'Open 2026, est 6e à -4. Rory McIlroy a joué 71 (par), avec cinq birdies et cinq bogeys, Min Woo Lee 70, Adam Scott 72 et Cameron Smith 73.",
+    "sources": [
+     {
+      "nom": "PGA Tour (AP)",
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/03/round-1-dp-world-tour-capital-dot-com-australian-open-2027-kinsgston-heath-golf-club-scores-leaderboard-results-rory-mcilroy"
+     },
+     {
+      "nom": "Nine",
+      "url": "https://www.nine.com.au/sport/golf/australian-open-live-scores-day-one-leaderboard-tee-times-results-highlights-20261203-p61je4.html"
+     }
+    ]
    },
    {
-    "titre": "Q-School : le site de Valencia réduit à 54 trous",
-    "texte": "Après des pluies torrentielles en Californie du Sud (plus de 15 cm d'eau sur le parcours), le premier tour au Valencia Country Club n'a pu commencer que mercredi à midi, heure locale. Ce site du deuxième stage de la Q-School est ramené à 54 trous, avec des tours jeudi et vendredi.",
-    "source_nom": "Golf Channel",
-    "source_url": "https://www.golfchannel.com/pga-tour/news/torrential-rain-from-socal-storm-delays-start-of-q-school-site"
+    "titre": "Guillamoundeguy meilleur Français à Melbourne",
+    "texte": "Oihan Guillamoundeguy a signé la meilleure carte tricolore du 1er tour de l'Open d'Australie avec 69 (-2), devant Romain Langasque (70, -1). Julien Sale a joué 72, Maxence Giboudot et Ugo Coussaud 74, Paul Beauvy et David Ravetto 75.",
+    "source_nom": "Équipe-France",
+    "source_url": "https://www.equipe-france.fr/golf/crown-australian-open-masculin-2027-sept-francais-a-lopen-daustralie-guillamoundeguy-ouvre-a-2"
    },
    {
-    "titre": "Inde : Shiv Kapur s'impose en play-off à Mumbai",
-    "texte": "À 44 ans, Shiv Kapur a remporté l'Atri Invitational de l'Indian Golf Premier League, au Bombay Presidency Golf Club. Revenu de quatre coups grâce à un birdie et un eagle, il a battu en play-off Danish Verma, 15 ans, les deux joueurs ayant fini à -12. SSP Chawrasia est 3e.",
-    "source_nom": "India Golf Weekly",
-    "source_url": "https://www.indiagolfweekly.com/features/latest-news/igpl-another-veteran-shiv-kapoor-wins/"
+    "titre": "Smylie gâche sa fin de tour",
+    "texte": "Revenu à un coup de la tête à deux trous de la fin, l'Australien Elvis Smylie a concédé un double-bogey au 18 et termine le 1er tour de l'Open d'Australie à -2. Le vent levé l'après-midi a compliqué la tâche de plusieurs locaux, dont Adam Scott, auteur d'un double-bogey au 10.",
+    "source_nom": "Nine",
+    "source_url": "https://www.nine.com.au/sport/golf/australian-open-live-scores-day-one-leaderboard-tee-times-results-highlights-20261203-p61je4.html"
+   },
+   {
+    "titre": "Nedbank : Clark et Bryant en tête, Lacroix 20e",
+    "texte": "Les Américains Wyndham Clark et Davis Bryant mènent le Nedbank Golf Challenge à -6 (66) après le 1er tour à Sun City, devant Brian Harman et Yuto Katsuragawa (-5). Frédéric Lacroix (71) est le seul Français sous le par, 20e. Antoine Rozner a joué 72, Adrien Saddier et Julien Guerrier 73, Victor Perez 75 et Martin Couvra 76.",
+    "sources": [
+     {
+      "nom": "le19.golf",
+      "url": "https://le19.golf/article/nedbank-golf-challenge-2026-1er-tour-clark-bryant-lacroix"
+     },
+     {
+      "nom": "Sunshine Tour",
+      "url": "https://sunshinetour.com/?p=25527"
+     }
+    ]
+   },
+   {
+    "titre": "DeChambeau prudent pour ses débuts de membre",
+    "texte": "Pour son premier tournoi régulier sur le circuit européen depuis 2021, Bryson DeChambeau a rendu un 72 (par) au Nedbank, 38e à six coups de la tête. Le tenant du titre Kristoffer Reitan est 14e à -2.",
+    "source_nom": "le19.golf",
+    "source_url": "https://le19.golf/article/nedbank-golf-challenge-2026-1er-tour-clark-bryant-lacroix"
+   },
+   {
+    "titre": "Kinnings : DeChambeau jouera un programme complet",
+    "texte": "Le directeur général du DP World Tour, Guy Kinnings, affirme que Bryson DeChambeau disputera un programme complet en 2027 et participera activement à la promotion du circuit. Selon lui, l'Américain veut être vu comme « un Américain qui voyage ».",
+    "sources": [
+     {
+      "nom": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/bryson-dechambeau-dp-world-schedule-guy-kinnings"
+     },
+     {
+      "nom": "The Telegraph via Yahoo Sports",
+      "url": "https://sports.yahoo.com/articles/guy-kinnings-interview-even-rory-073000638.html"
+     }
+    ]
+   },
+   {
+    "titre": "Le PGA Tour attaqué en justice par Darrell Survey",
+    "texte": "La société Darrell Survey, qui recense depuis des décennies le matériel des joueurs pour les fabricants, poursuit le PGA Tour devant un tribunal fédéral. Elle lui reproche d'avoir modifié son règlement pour s'approprier ces données et d'avoir accordé l'exclusivité des relevés sur site à un concurrent, Sporting Insights, à partir de 2027.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/equipment/2026/12/03/darrell-survey-lawsuit-pga-tour-equipment-data-policy/93070374007/"
+   },
+   {
+    "titre": "(1er déc.) LPGA : Deborah Majoras à la tête du conseil",
+    "texte": "Ancienne présidente de la Federal Trade Commission américaine, Deborah Majoras présidera le conseil d'administration de la LPGA à partir du 1er janvier 2027. Lucy Li et Jenny Shin y entrent comme représentantes des joueuses, à la place d'Ashleigh Buhai et Stephanie Meadow.",
+    "source_nom": "LPGA",
+    "source_url": "https://www.lpga.com/news/2026/lpga-elects-deborah-majoras-board-chair-sean-rh-bratches-to-begin-term-as-independent-director"
    }
   ],
-  "maj": "2026-12-03T07:24:40+01:00"
+  "maj": "2026-12-04T07:31:48+01:00"
  }
 }
