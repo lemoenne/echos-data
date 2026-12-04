@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1796365908,
- "publie_le": "2026-12-04T07:31:48+01:00",
+ "version": 1796366716,
+ "publie_le": "2026-12-04T07:45:16+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
   "note": "Fenêtre légèrement élargie à la journée du 3 décembre, marquée par les premiers tours du Hero World Challenge, de l'Open d'Australie et du Nedbank Golf Challenge. Le deuxième tour de l'Open d'Australie, en cours, n'est pas traité ici.",
@@ -114,6 +114,6 @@
     "source_url": "https://www.lpga.com/news/2026/lpga-elects-deborah-majoras-board-chair-sean-rh-bratches-to-begin-term-as-independent-director"
    }
   ],
-  "maj": "2026-12-04T07:31:48+01:00"
+  "maj": "2026-12-04T07:45:16+01:00"
  }
 }
