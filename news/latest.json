@@ -1,119 +1,127 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1796366716,
- "publie_le": "2026-12-04T07:45:16+01:00",
+ "version": 1796452293,
+ "publie_le": "2026-12-05T07:31:33+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre légèrement élargie à la journée du 3 décembre, marquée par les premiers tours du Hero World Challenge, de l'Open d'Australie et du Nedbank Golf Challenge. Le deuxième tour de l'Open d'Australie, en cours, n'est pas traité ici.",
+  "note": "Fin du troisième tour de l'Open d'Australie, deuxièmes tours du Hero World Challenge et du Nedbank Golf Challenge. Un sujet plus ancien est daté entre parenthèses.",
   "news": [
    {
-    "titre": "Tiger Woods signe 77 pour son retour",
-    "texte": "Pour son premier tour sur le PGA Tour depuis l'Open 2024, Tiger Woods a rendu une carte de 77 (+5) au Hero World Challenge et occupe la 20e et dernière place. Gêné par une tendance à tirer à gauche, il a enchaîné les bogeys au milieu de parcours avant deux birdies aux 15 et 17, puis un double-bogey au 18. « Physiquement, j'allais bien », a-t-il assuré.",
+    "titre": "Niemann creuse l'écart à Kingston Heath",
+    "texte": "Joaquin Niemann a signé un 66 lors du troisième tour de l'Open d'Australie et compte désormais quatre coups d'avance à -13. Le Chilien, en tête depuis le premier jour, vise un deuxième titre à Melbourne. Elvis Smylie, Byeong Hun An et Marc Leishman sont 2e à -9, devant Kiradech Aphibarnrat, 5e à -8.",
     "sources": [
      {
-      "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/03/tiger-woods-round-1-recap-hero-world-challenge-the-bahamas-albany"
+      "nom": "Australian Open (classement officiel)",
+      "url": "https://pga-live.pga-tic.com/tic/tmscores.cgi"
      },
      {
       "nom": "ESPN",
-      "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge"
+      "url": "https://www.espn.com/golf/story/_/id/50682607/australian-open-golf-round-3-results-rory-mcilroy"
      }
     ]
    },
    {
-    "titre": "Fitzpatrick prend la tête aux Bahamas",
-    "texte": "Matt Fitzpatrick, vainqueur de l'Open de France sur le DP World Tour, mène le Hero World Challenge après un 65 (-7) : un bogey d'entrée puis huit birdies. Xander Schauffele, auteur de trois chip-ins, est 2e à un coup avec 66.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/03/matt-fitzpatrick-leads-hero-world-challenge-after-65/93076670007/"
+    "titre": "Smylie égale le record du parcours",
+    "texte": "Elvis Smylie a rendu une carte de 64 (-7) avec six birdies en sept trous, égalant le record de Kingston Heath ; son putt de birdie au 18 a léché le trou. L'Australien de 24 ans est le meilleur espoir local avant le dernier tour.",
+    "source_nom": "ESPN (AAP)",
+    "source_url": "https://www.espn.com/golf/story/_/id/50689871/elvis-smylie-ties-course-record-australian-open"
    },
    {
-    "titre": "Scheffler sans bogey avec un caddie de dépannage",
-    "texte": "Privé de son caddie Ted Scott, malade et rentré chez lui, le numéro 1 mondial Scottie Scheffler a confié son sac à son ami Sam Schornack et rendu un 67 sans bogey. Il est 3e à deux coups, avec Sam Burns, qui n'avait plus joué en individuel depuis le Tour Championship. Justin Thomas, partenaire de Woods, a joué 75.",
-    "sources": [
-     {
-      "nom": "Golf Post",
-      "url": "https://www.golfpost.com/scheffler-shoots-67-with-friend-on-bag-after-ted-scott-falls-ill-888234559/"
-     },
-     {
-      "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/03/matt-fitzpatrick-leads-hero-world-challenge-after-65/93076670007/"
-     }
-    ]
+    "titre": "McIlroy trop loin du compte",
+    "texte": "Le numéro 2 mondial Rory McIlroy a joué 69 (-2) samedi et pointe au 18e rang à -4, à neuf coups de Niemann. Un drive dans les arbres au 9 lui a coûté son seul bogey, puis il a enchaîné huit pars pour finir. « Ça aurait pu être plus bas », a-t-il reconnu. Min Woo Lee (66) est remonté au 6e rang à -7.",
+    "source_nom": "ESPN",
+    "source_url": "https://www.espn.com/golf/story/_/id/50682607/australian-open-golf-round-3-results-rory-mcilroy"
    },
    {
-    "titre": "Open d'Australie : cinq leaders, McIlroy dans le par",
-    "texte": "Marc Leishman, Joaquin Niemann, Richard Mansell, Darius Van Driel et Ross Steelman partagent la tête à -5 (66) après le 1er tour à Kingston Heath. Ryan Fox, champion de l'Open 2026, est 6e à -4. Rory McIlroy a joué 71 (par), avec cinq birdies et cinq bogeys, Min Woo Lee 70, Adam Scott 72 et Cameron Smith 73.",
+    "titre": "Julien Sale meilleur Français en Australie",
+    "texte": "Avec un deuxième 68 consécutif, Julien Sale est 14e à -5 avant le dernier tour de l'Open d'Australie. Romain Langasque (69) est 22e à -3, Ugo Coussaud 38e à -1, Oihan Guillamoundeguy 42e au par après un 73 et Maxence Giboudot 60e à +4.",
+    "source_nom": "Australian Open (classement officiel)",
+    "source_url": "https://pga-live.pga-tic.com/tic/tmscores.cgi"
+   },
+   {
+    "titre": "Scheffler reprend la main aux Bahamas",
+    "texte": "Scottie Scheffler a signé un deuxième 67, avec un chip-in pour birdie et un eagle de neuf mètres, et mène le Hero World Challenge à -10. Xander Schauffele est 2e à un coup après un bogey à trois putts au 18. J.J. Spaun, auteur d'un retour en 29, est 3e à -8, et le leader de la veille Matt Fitzpatrick 4e à -7 après un 72.",
     "sources": [
      {
       "nom": "PGA Tour (AP)",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/03/round-1-dp-world-tour-capital-dot-com-australian-open-2027-kinsgston-heath-golf-club-scores-leaderboard-results-rory-mcilroy"
+      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/04/round-2-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
      },
      {
-      "nom": "Nine",
-      "url": "https://www.nine.com.au/sport/golf/australian-open-live-scores-day-one-leaderboard-tee-times-results-highlights-20261203-p61je4.html"
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/golf/news/hero-world-challenge-leaderboard-2026-live-updates-tiger-woods-round-2/live/"
      }
     ]
    },
    {
-    "titre": "Guillamoundeguy meilleur Français à Melbourne",
-    "texte": "Oihan Guillamoundeguy a signé la meilleure carte tricolore du 1er tour de l'Open d'Australie avec 69 (-2), devant Romain Langasque (70, -1). Julien Sale a joué 72, Maxence Giboudot et Ugo Coussaud 74, Paul Beauvy et David Ravetto 75.",
-    "source_nom": "Équipe-France",
-    "source_url": "https://www.equipe-france.fr/golf/crown-australian-open-masculin-2027-sept-francais-a-lopen-daustralie-guillamoundeguy-ouvre-a-2"
-   },
-   {
-    "titre": "Smylie gâche sa fin de tour",
-    "texte": "Revenu à un coup de la tête à deux trous de la fin, l'Australien Elvis Smylie a concédé un double-bogey au 18 et termine le 1er tour de l'Open d'Australie à -2. Le vent levé l'après-midi a compliqué la tâche de plusieurs locaux, dont Adam Scott, auteur d'un double-bogey au 10.",
-    "source_nom": "Nine",
-    "source_url": "https://www.nine.com.au/sport/golf/australian-open-live-scores-day-one-leaderboard-tee-times-results-highlights-20261203-p61je4.html"
-   },
-   {
-    "titre": "Nedbank : Clark et Bryant en tête, Lacroix 20e",
-    "texte": "Les Américains Wyndham Clark et Davis Bryant mènent le Nedbank Golf Challenge à -6 (66) après le 1er tour à Sun City, devant Brian Harman et Yuto Katsuragawa (-5). Frédéric Lacroix (71) est le seul Français sous le par, 20e. Antoine Rozner a joué 72, Adrien Saddier et Julien Guerrier 73, Victor Perez 75 et Martin Couvra 76.",
+    "titre": "Tiger Woods progresse, mais pas au putting",
+    "texte": "Tiger Woods a rendu un 75 (+3) au deuxième tour et reste dernier à +8, à 18 coups de Scheffler. Il a mieux placé la balle mais a souffert sur les greens, avec notamment un bogey à trois putts à moins de deux mètres. « Un pas dans la bonne direction », a-t-il estimé.",
     "sources": [
      {
-      "nom": "le19.golf",
-      "url": "https://le19.golf/article/nedbank-golf-challenge-2026-1er-tour-clark-bryant-lacroix"
+      "nom": "PGA Tour (AP)",
+      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/04/round-2-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
+     },
+     {
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/04/tiger-woods-round-2-recap-hero-world-challenge-albany-golf-course-the-bahamas"
+     }
+    ]
+   },
+   {
+    "titre": "Justin Thomas forfait, touché au dos",
+    "texte": "Partenaire de Tiger Woods sur les deux premiers tours, Justin Thomas s'est retiré du Hero World Challenge après son 71 de vendredi en raison d'une blessure au dos. Il avait été opéré d'une microdiscectomie en novembre 2025. Tom Kim jouera seul le troisième tour.",
+    "source_nom": "NBC Sports",
+    "source_url": "https://www.nbcsports.com/golf/news/justin-thomas-withdraws-hero-world-challenge"
+   },
+   {
+    "titre": "Davis Bryant s'échappe à Sun City",
+    "texte": "Dans une journée de vent tournant interrompue 2 h 12 par la menace d'orage, l'Américain Davis Bryant a fini par deux birdies, dont un chip-in au 17, pour un 70. Il mène le Nedbank Golf Challenge à -8, trois coups devant Brian Harman et Hennie Du Plessis, auteur de deux eagles en chip-in.",
+    "sources": [
+     {
+      "nom": "DP World Tour",
+      "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/davis-bryant-holds-three-shot-halfway-lead-at-nedbank-golf-challenge/"
      },
      {
       "nom": "Sunshine Tour",
-      "url": "https://sunshinetour.com/?p=25527"
+      "url": "https://updated.sunshinetour.com/2026/"
      }
     ]
    },
    {
-    "titre": "DeChambeau prudent pour ses débuts de membre",
-    "texte": "Pour son premier tournoi régulier sur le circuit européen depuis 2021, Bryson DeChambeau a rendu un 72 (par) au Nedbank, 38e à six coups de la tête. Le tenant du titre Kristoffer Reitan est 14e à -2.",
-    "source_nom": "le19.golf",
-    "source_url": "https://le19.golf/article/nedbank-golf-challenge-2026-1er-tour-clark-bryant-lacroix"
-   },
-   {
-    "titre": "Kinnings : DeChambeau jouera un programme complet",
-    "texte": "Le directeur général du DP World Tour, Guy Kinnings, affirme que Bryson DeChambeau disputera un programme complet en 2027 et participera activement à la promotion du circuit. Selon lui, l'Américain veut être vu comme « un Américain qui voyage ».",
+    "titre": "Frédéric Lacroix 4e au Nedbank",
+    "texte": "Frédéric Lacroix a signé un 69 (-3) et gagne seize places pour pointer au 4e rang à -4, avec notamment Justin Rose, Kristoffer Reitan et Wyndham Clark. Julien Guerrier (69) est 12e à -2, Antoine Rozner 22e au par, au même niveau que Bryson DeChambeau.",
     "sources": [
      {
-      "nom": "Golf Monthly",
-      "url": "https://www.golfmonthly.com/news/bryson-dechambeau-dp-world-schedule-guy-kinnings"
+      "nom": "le19.golf",
+      "url": "https://le19.golf/article/nedbank-golf-challenge-2026-2e-tour-bryant-tete-lacroix-4e"
      },
      {
-      "nom": "The Telegraph via Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/guy-kinnings-interview-even-rory-073000638.html"
+      "nom": "Échos des fairways",
+      "url": "https://echosdesfairways.fr/dp-world-tour/golf-dpw-tour-nedbank-challenge-tour-2-davis-bryant-seul-en-tete-du-nedbank-frederic-lacroix-4e/"
      }
     ]
    },
    {
-    "titre": "Le PGA Tour attaqué en justice par Darrell Survey",
-    "texte": "La société Darrell Survey, qui recense depuis des décennies le matériel des joueurs pour les fabricants, poursuit le PGA Tour devant un tribunal fédéral. Elle lui reproche d'avoir modifié son règlement pour s'approprier ces données et d'avoir accordé l'exclusivité des relevés sur site à un concurrent, Sporting Insights, à partir de 2027.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/equipment/2026/12/03/darrell-survey-lawsuit-pga-tour-equipment-data-policy/93070374007/"
+    "titre": "LIV : l'échéance des créanciers passée sans accord public",
+    "texte": "Le délai fixé au 4 décembre pour un accord entre LIV Golf et ses créanciers, dans le cadre de sa procédure de faillite, a expiré sans qu'aucun règlement ne soit rendu public. Seuls 2 millions de dollars seraient prévus pour les créanciers non garantis, alors que des joueurs comme Ian Poulter réclament le paiement des petits fournisseurs.",
+    "sources": [
+     {
+      "nom": "Golf Post",
+      "url": "https://www.golfpost.de/liv-insolvenz-frist-der-glaeubiger-laeuft-am-4-dezember-ab-eine-einigung-ist-bisher-nicht-oeffentlich-7777569476/"
+     },
+     {
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.com/sport/golf/articles/cqgm3xmm9jkvo"
+     }
+    ]
    },
    {
-    "titre": "(1er déc.) LPGA : Deborah Majoras à la tête du conseil",
-    "texte": "Ancienne présidente de la Federal Trade Commission américaine, Deborah Majoras présidera le conseil d'administration de la LPGA à partir du 1er janvier 2027. Lucy Li et Jenny Shin y entrent comme représentantes des joueuses, à la place d'Ashleigh Buhai et Stephanie Meadow.",
-    "source_nom": "LPGA",
-    "source_url": "https://www.lpga.com/news/2026/lpga-elects-deborah-majoras-board-chair-sean-rh-bratches-to-begin-term-as-independent-director"
+    "titre": "(2 déc.) Pauline Stein championne du monde militaire",
+    "texte": "À Dacca, Pauline Stein a remonté dix coups au dernier tour grâce à un 70 pour décrocher le titre individuel des championnats du monde militaires, son deuxième après 2023. La France ajoute l'argent par équipes chez les dames et le bronze chez les messieurs.",
+    "source_nom": "le19.golf",
+    "source_url": "https://le19.golf/article/mondiaux-militaires-golf-2026-pauline-stein-or-trois-medailles-france"
    }
   ],
-  "maj": "2026-12-04T07:45:16+01:00"
+  "maj": "2026-12-05T07:31:33+01:00"
  }
 }
