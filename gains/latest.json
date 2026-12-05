@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "kind": "gains",
+ "version": 1796480932,
+ "publie_le": "2026-12-05T15:28:52+01:00",
+ "edition": {
+  "schema_gains": 1,
+  "updates": [
+   {
+    "id": "mena-2027-2702-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900008,
+     "slug": "new-giza-open-2027",
+     "nom": "New Giza Open",
+     "circuit": "MENA Tour",
+     "deb": "2026-12-03",
+     "fin": "2026-12-05",
+     "fin_connue": 1,
+     "saison": 2027,
+     "lieu": "New Giza Golf Club, Le Caire (Égypte)",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "clement-sordet",
+      "t1": 68,
+      "t2": 62,
+      "t3": 69,
+      "t4": null,
+      "statut": "c",
+      "cl": 2,
+      "gain": 8332.56,
+      "total": 199,
+      "par": -17
+     },
+     {
+      "slug": "augustin-hole",
+      "t1": 64,
+      "t2": 70,
+      "t3": 68,
+      "t4": null,
+      "statut": "c",
+      "cl": 8,
+      "gain": 1625.27,
+      "total": 202,
+      "par": -14
+     },
+     {
+      "slug": "aymeric-laussot",
+      "t1": 72,
+      "t2": 63,
+      "t3": 67,
+      "t4": null,
+      "statut": "c",
+      "cl": 8,
+      "gain": 1625.27,
+      "total": 202,
+      "par": -14
+     },
+     {
+      "slug": "bastien-amat",
+      "t1": 65,
+      "t2": 69,
+      "t3": 69,
+      "t4": null,
+      "statut": "c",
+      "cl": 19,
+      "gain": 981.39,
+      "total": 203,
+      "par": -13
+     },
+     {
+      "slug": "robin-roussel",
+      "t1": 69,
+      "t2": 67,
+      "t3": 67,
+      "t4": null,
+      "statut": "c",
+      "cl": 19,
+      "gain": 981.39,
+      "total": 203,
+      "par": -13
+     },
+     {
+      "slug": "guillaume-chevalier",
+      "t1": 74,
+      "t2": 65,
+      "t3": 69,
+      "t4": null,
+      "statut": "c",
+      "cl": 34,
+      "gain": 592.54,
+      "total": 208,
+      "par": -8
+     },
+     {
+      "slug": "damien-perrier",
+      "t1": 70,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 143,
+      "par": -1
+     },
+     {
+      "slug": "pierre-pineau",
+      "t1": 72,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 145,
+      "par": 1
+     }
+    ]
+   }
+  ]
+ }
+}
