@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796480932,
- "publie_le": "2026-12-05T15:28:52+01:00",
+ "version": 1796542954,
+ "publie_le": "2026-12-06T08:42:34+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -118,6 +118,109 @@
       "gain": 0.0,
       "total": 145,
       "par": 1
+     }
+    ]
+   },
+   {
+    "id": "dpwt-2027-2027101-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900009,
+     "slug": "capital-com-australian-open-2027",
+     "nom": "Capital.com Australian Open",
+     "circuit": "DP World Tour",
+     "deb": "2026-12-03",
+     "fin": "2026-12-06",
+     "fin_connue": 1,
+     "saison": 2027,
+     "lieu": "Kingston Heath GC, Melbourne, Australia",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "julien-sale",
+      "t1": 72,
+      "t2": 68,
+      "t3": 68,
+      "t4": 72,
+      "statut": "c",
+      "cl": 25,
+      "gain": 12126.12,
+      "total": 280,
+      "par": -4
+     },
+     {
+      "slug": "romain-langasque",
+      "t1": 70,
+      "t2": 71,
+      "t3": 69,
+      "t4": 71,
+      "statut": "c",
+      "cl": 29,
+      "gain": 10663.68,
+      "total": 281,
+      "par": -3
+     },
+     {
+      "slug": "ugo-coussaud",
+      "t1": 74,
+      "t2": 67,
+      "t3": 71,
+      "t4": 73,
+      "statut": "c",
+      "cl": 45,
+      "gain": 6581.01,
+      "total": 285,
+      "par": 1
+     },
+     {
+      "slug": "maxence-giboudot",
+      "t1": 74,
+      "t2": 68,
+      "t3": 75,
+      "t4": 71,
+      "statut": "c",
+      "cl": 59,
+      "gain": 3595.18,
+      "total": 288,
+      "par": 4
+     },
+     {
+      "slug": "oihan-guillamoundeguy",
+      "t1": 69,
+      "t2": 71,
+      "t3": 73,
+      "t4": 76,
+      "statut": "c",
+      "cl": 63,
+      "gain": 3107.7,
+      "total": 289,
+      "par": 5
+     },
+     {
+      "slug": "paul-beauvy",
+      "t1": 75,
+      "t2": 70,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 145,
+      "par": 3
+     },
+     {
+      "slug": "david-ravetto",
+      "t1": 75,
+      "t2": 76,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 151,
+      "par": 9
      }
     ]
    }
