@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554296,
- "publie_le": "2026-12-06T11:51:36+01:00",
+ "version": 1796554300,
+ "publie_le": "2026-12-06T11:51:40+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -252,6 +252,37 @@
       "gain": 0.0,
       "total": 150,
       "par": 6
+     }
+    ]
+   },
+   {
+    "id": "epson-2026-2026036-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900032,
+     "slug": "great-lakes-championship-at-the-highlands-2026",
+     "nom": "Great Lakes Championship at the Highlands",
+     "circuit": "Symetra Tour",
+     "deb": "2026-06-19",
+     "fin": "2026-06-21",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Acme, États-Unis",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "emma-broze",
+      "t1": 70,
+      "t2": 69,
+      "t3": 74,
+      "t4": null,
+      "statut": "c",
+      "cl": 37,
+      "gain": 1393.56,
+      "total": 213,
+      "par": -3
      }
     ]
    }
