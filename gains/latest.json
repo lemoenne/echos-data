@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554340,
- "publie_le": "2026-12-06T11:52:20+01:00",
+ "version": 1796554344,
+ "publie_le": "2026-12-06T11:52:24+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -1121,6 +1121,37 @@
       "gain": 0.0,
       "total": 149,
       "par": 7
+     }
+    ]
+   },
+   {
+    "id": "epson-2026-2026051-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900037,
+     "slug": "wildhorse-ladies-golf-classic-2026",
+     "nom": "Wildhorse Ladies Golf Classic",
+     "circuit": "Symetra Tour",
+     "deb": "2026-08-21",
+     "fin": "2026-08-23",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Pendleton, États-Unis",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "emma-broze",
+      "t1": 69,
+      "t2": 66,
+      "t3": 71,
+      "t4": null,
+      "statut": "c",
+      "cl": 32,
+      "gain": 1504.4,
+      "total": 206,
+      "par": -10
      }
     ]
    }
