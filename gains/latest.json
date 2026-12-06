@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554300,
- "publie_le": "2026-12-06T11:51:40+01:00",
+ "version": 1796554304,
+ "publie_le": "2026-12-06T11:51:44+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -283,6 +283,37 @@
       "gain": 1393.56,
       "total": 213,
       "par": -3
+     }
+    ]
+   },
+   {
+    "id": "epson-2026-2026048-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900033,
+     "slug": "four-winds-invitational-2026",
+     "nom": "Four Winds Invitational",
+     "circuit": "Symetra Tour",
+     "deb": "2026-07-10",
+     "fin": "2026-07-12",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "South Bend, États-Unis",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "emma-broze",
+      "t1": 71,
+      "t2": 69,
+      "t3": 74,
+      "t4": null,
+      "statut": "c",
+      "cl": 52,
+      "gain": 845.14,
+      "total": 214,
+      "par": -2
      }
     ]
    }
