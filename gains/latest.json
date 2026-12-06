@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796573030,
- "publie_le": "2026-12-06T17:03:50+01:00",
+ "version": 1796573264,
+ "publie_le": "2026-12-06T17:07:44+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -3022,6 +3022,97 @@
       "statut": "n",
       "cl": null,
       "gain": 12771.75,
+      "total": 249,
+      "par": 12
+     }
+    ]
+   },
+   {
+    "id": "dpwt-2027-2027102-r2",
+    "mode": "correction",
+    "epreuve": {
+     "id": 900103,
+     "slug": "nedbank-golf-challenge-in-honour-of-gary-player-2027",
+     "nom": "Nedbank Golf Challenge in honour of Gary Player",
+     "circuit": "DP World Tour",
+     "deb": "2026-12-03",
+     "fin": "2026-12-06",
+     "fin_connue": 1,
+     "saison": 2027,
+     "lieu": "Gary Player CC, Sun City, South Africa",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "frederic-lacroix",
+      "t1": 71,
+      "t2": 69,
+      "t3": 73,
+      "t4": 72,
+      "statut": "c",
+      "cl": 11,
+      "gain": 98842.23,
+      "total": 285,
+      "par": -3
+     },
+     {
+      "slug": "julien-guerrier",
+      "t1": 73,
+      "t2": 69,
+      "t3": 72,
+      "t4": 72,
+      "statut": "c",
+      "cl": 13,
+      "gain": 85330.09,
+      "total": 286,
+      "par": -2
+     },
+     {
+      "slug": "antoine-rozner",
+      "t1": 72,
+      "t2": 72,
+      "t3": 74,
+      "t4": 70,
+      "statut": "c",
+      "cl": 16,
+      "gain": 78296.37,
+      "total": 288,
+      "par": 0
+     },
+     {
+      "slug": "adrien-saddier",
+      "t1": 73,
+      "t2": 74,
+      "t3": 72,
+      "t4": 76,
+      "statut": "c",
+      "cl": 46,
+      "gain": 27209.38,
+      "total": 295,
+      "par": 7
+     },
+     {
+      "slug": "martin-couvra",
+      "t1": 76,
+      "t2": 73,
+      "t3": 73,
+      "t4": 74,
+      "statut": "c",
+      "cl": 49,
+      "gain": 21735.77,
+      "total": 296,
+      "par": 8
+     },
+     {
+      "slug": "victor-perez",
+      "t1": 75,
+      "t2": 73,
+      "t3": 74,
+      "t4": null,
+      "statut": "n",
+      "cl": null,
+      "gain": 0.0,
       "total": 249,
       "par": 12
      }
