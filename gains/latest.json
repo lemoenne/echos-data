@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554312,
- "publie_le": "2026-12-06T11:51:52+01:00",
+ "version": 1796554316,
+ "publie_le": "2026-12-06T11:51:56+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -436,6 +436,37 @@
       "gain": 0.0,
       "total": 150,
       "par": 6
+     }
+    ]
+   },
+   {
+    "id": "epson-2026-2026042-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900035,
+     "slug": "hartford-healthcare-women-s-championship-2026",
+     "nom": "Hartford HealthCare Women's Championship",
+     "circuit": "Symetra Tour",
+     "deb": "2026-07-23",
+     "fin": "2026-07-26",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Avon, États-Unis",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "emma-broze",
+      "t1": 77,
+      "t2": 75,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 152,
+      "par": 10
      }
     ]
    }
