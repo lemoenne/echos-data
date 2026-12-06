@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554332,
- "publie_le": "2026-12-06T11:52:12+01:00",
+ "version": 1796554336,
+ "publie_le": "2026-12-06T11:52:16+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -879,6 +879,121 @@
       "gain": 0.0,
       "total": 150,
       "par": 4
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5001-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900023,
+     "slug": "ladies-slovak-golf-open-2026",
+     "nom": "Ladies Slovak Golf Open",
+     "circuit": "LET Access Series",
+     "deb": "2026-08-12",
+     "fin": "2026-08-14",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Brezno, Slovaquie",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "lauren-holmey",
+      "t1": 75,
+      "t2": 69,
+      "t3": 73,
+      "t4": null,
+      "statut": "c",
+      "cl": 2,
+      "gain": 5300.0,
+      "total": 217,
+      "par": 1
+     },
+     {
+      "slug": "alice-kong",
+      "t1": 75,
+      "t2": 73,
+      "t3": 78,
+      "t4": null,
+      "statut": "c",
+      "cl": 11,
+      "gain": 0.0,
+      "total": 226,
+      "par": 10
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 78,
+      "t2": 75,
+      "t3": 75,
+      "t4": null,
+      "statut": "c",
+      "cl": 23,
+      "gain": 740.0,
+      "total": 228,
+      "par": 12
+     },
+     {
+      "slug": "lucie-andre",
+      "t1": 79,
+      "t2": 79,
+      "t3": 74,
+      "t4": null,
+      "statut": "c",
+      "cl": 32,
+      "gain": 571.0,
+      "total": 232,
+      "par": 16
+     },
+     {
+      "slug": "marine-griffaut",
+      "t1": 81,
+      "t2": 77,
+      "t3": 75,
+      "t4": null,
+      "statut": "c",
+      "cl": 38,
+      "gain": 480.0,
+      "total": 233,
+      "par": 17
+     },
+     {
+      "slug": "lucie-malchirand",
+      "t1": 81,
+      "t2": 81,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 162,
+      "par": 18
+     },
+     {
+      "slug": "anais-meysonnier",
+      "t1": 81,
+      "t2": 78,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 159,
+      "par": 15
+     },
+     {
+      "slug": "chloe-salort",
+      "t1": 89,
+      "t2": 82,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 171,
+      "par": 27
      }
     ]
    }
