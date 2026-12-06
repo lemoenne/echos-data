@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554336,
- "publie_le": "2026-12-06T11:52:16+01:00",
+ "version": 1796554340,
+ "publie_le": "2026-12-06T11:52:20+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -994,6 +994,133 @@
       "gain": 0.0,
       "total": 171,
       "par": 27
+     }
+    ]
+   },
+   {
+    "id": "let-2026-1930-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900011,
+     "slug": "vp-bank-swiss-ladies-open-2026",
+     "nom": "VP Bank Swiss Ladies Open",
+     "circuit": "Ladies European Tour",
+     "deb": "2026-08-13",
+     "fin": "2026-08-15",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Zug, Suisse",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "camille-chevalier",
+      "t1": 69,
+      "t2": 68,
+      "t3": 70,
+      "t4": null,
+      "statut": "c",
+      "cl": 15,
+      "gain": 5302.5,
+      "total": 207,
+      "par": -6
+     },
+     {
+      "slug": "ariane-klotz",
+      "t1": 71,
+      "t2": 66,
+      "t3": 76,
+      "t4": null,
+      "statut": "c",
+      "cl": 52,
+      "gain": 1312.5,
+      "total": 213,
+      "par": 0
+     },
+     {
+      "slug": "lois-lau",
+      "t1": 67,
+      "t2": 74,
+      "t3": 74,
+      "t4": null,
+      "statut": "c",
+      "cl": 60,
+      "gain": 1067.5,
+      "total": 215,
+      "par": 2
+     },
+     {
+      "slug": "vanessa-bouvet",
+      "t1": 75,
+      "t2": 66,
+      "t3": 77,
+      "t4": null,
+      "statut": "c",
+      "cl": 63,
+      "gain": 980.0,
+      "total": 218,
+      "par": 5
+     },
+     {
+      "slug": "emma-falcher",
+      "t1": 79,
+      "t2": null,
+      "t3": null,
+      "t4": null,
+      "statut": "n",
+      "cl": null,
+      "gain": 0.0,
+      "total": null,
+      "par": null
+     },
+     {
+      "slug": "charlotte-liautier",
+      "t1": 73,
+      "t2": 71,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 144,
+      "par": 2
+     },
+     {
+      "slug": "anne-charlotte-mora",
+      "t1": 73,
+      "t2": 74,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 147,
+      "par": 5
+     },
+     {
+      "slug": "emie-peronnin",
+      "t1": 75,
+      "t2": 74,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 149,
+      "par": 7
+     },
+     {
+      "slug": "agathe-sauzon",
+      "t1": 77,
+      "t2": 72,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 149,
+      "par": 7
      }
     ]
    }
