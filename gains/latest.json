@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554360,
- "publie_le": "2026-12-06T11:52:40+01:00",
+ "version": 1796554364,
+ "publie_le": "2026-12-06T11:52:44+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -1471,6 +1471,109 @@
       "slug": "emma-broze",
       "t1": 72,
       "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 145,
+      "par": 1
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5008-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900025,
+     "slug": "lavaux-ladies-open-2026",
+     "nom": "Lavaux Ladies Open",
+     "circuit": "LET Access Series",
+     "deb": "2026-09-16",
+     "fin": "2026-09-18",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Puidoux, Suisse",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "lauren-holmey",
+      "t1": 69,
+      "t2": 66,
+      "t3": 71,
+      "t4": null,
+      "statut": "c",
+      "cl": 3,
+      "gain": 2605.83,
+      "total": 206,
+      "par": -10
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 68,
+      "t2": 70,
+      "t3": 69,
+      "t4": null,
+      "statut": "c",
+      "cl": 6,
+      "gain": 1444.25,
+      "total": 207,
+      "par": -9
+     },
+     {
+      "slug": "lucie-malchirand",
+      "t1": 68,
+      "t2": 66,
+      "t3": 74,
+      "t4": null,
+      "statut": "c",
+      "cl": 10,
+      "gain": 1057.35,
+      "total": 208,
+      "par": -8
+     },
+     {
+      "slug": "anne-charlotte-mora",
+      "t1": 67,
+      "t2": 72,
+      "t3": 71,
+      "t4": null,
+      "statut": "c",
+      "cl": 18,
+      "gain": 814.43,
+      "total": 210,
+      "par": -6
+     },
+     {
+      "slug": "lucie-andre",
+      "t1": 80,
+      "t2": 75,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 155,
+      "par": 11
+     },
+     {
+      "slug": "vanessa-bouvet",
+      "t1": 79,
+      "t2": 74,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 153,
+      "par": 9
+     },
+     {
+      "slug": "marine-griffaut",
+      "t1": 71,
+      "t2": 74,
       "t3": null,
       "t4": null,
       "statut": "k",
