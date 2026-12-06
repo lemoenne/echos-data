@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554372,
- "publie_le": "2026-12-06T11:52:52+01:00",
+ "version": 1796554376,
+ "publie_le": "2026-12-06T11:52:56+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -1739,6 +1739,121 @@
       "gain": 0.0,
       "total": 155,
       "par": 11
+     }
+    ]
+   },
+   {
+    "id": "let-2026-1932-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900014,
+     "slug": "buccellati-ladies-italian-open-2026",
+     "nom": "Buccellati Ladies Italian Open",
+     "circuit": "Ladies European Tour",
+     "deb": "2026-09-25",
+     "fin": "2026-09-27",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Monza, Italie",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "camille-chevalier",
+      "t1": 71,
+      "t2": 71,
+      "t3": 70,
+      "t4": null,
+      "statut": "c",
+      "cl": 14,
+      "gain": 6256.25,
+      "total": 212,
+      "par": -4
+     },
+     {
+      "slug": "lois-lau",
+      "t1": 69,
+      "t2": 71,
+      "t3": 73,
+      "t4": null,
+      "statut": "c",
+      "cl": 18,
+      "gain": 5411.0,
+      "total": 213,
+      "par": -3
+     },
+     {
+      "slug": "emma-falcher",
+      "t1": 72,
+      "t2": 73,
+      "t3": 69,
+      "t4": null,
+      "statut": "c",
+      "cl": 23,
+      "gain": 4002.73,
+      "total": 214,
+      "par": -2
+     },
+     {
+      "slug": "agathe-laisne",
+      "t1": 70,
+      "t2": 74,
+      "t3": 72,
+      "t4": null,
+      "statut": "c",
+      "cl": 36,
+      "gain": 2555.0,
+      "total": 216,
+      "par": 0
+     },
+     {
+      "slug": "agathe-sauzon",
+      "t1": 73,
+      "t2": 71,
+      "t3": 75,
+      "t4": null,
+      "statut": "c",
+      "cl": 48,
+      "gain": 1598.33,
+      "total": 219,
+      "par": 3
+     },
+     {
+      "slug": "marine-griffaut",
+      "t1": 75,
+      "t2": 69,
+      "t3": 77,
+      "t4": null,
+      "statut": "c",
+      "cl": 57,
+      "gain": 1155.0,
+      "total": 221,
+      "par": 5
+     },
+     {
+      "slug": "ariane-klotz",
+      "t1": 78,
+      "t2": 78,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 156,
+      "par": 12
+     },
+     {
+      "slug": "emie-peronnin",
+      "t1": 82,
+      "t2": null,
+      "t3": null,
+      "t4": null,
+      "statut": "n",
+      "cl": null,
+      "gain": 0.0,
+      "total": null,
+      "par": null
      }
     ]
    }
