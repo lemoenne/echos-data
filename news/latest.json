@@ -1,127 +1,101 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1796452293,
- "publie_le": "2026-12-05T07:31:33+01:00",
+ "version": 1796538307,
+ "publie_le": "2026-12-06T07:25:07+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fin du troisième tour de l'Open d'Australie, deuxièmes tours du Hero World Challenge et du Nedbank Golf Challenge. Un sujet plus ancien est daté entre parenthèses.",
+  "note": "Dénouement de l'Open d'Australie et du JT Cup au Japon ; troisièmes tours du Hero World Challenge et du Nedbank Golf Challenge (samedi), derniers tours ce dimanche.",
   "news": [
    {
-    "titre": "Niemann creuse l'écart à Kingston Heath",
-    "texte": "Joaquin Niemann a signé un 66 lors du troisième tour de l'Open d'Australie et compte désormais quatre coups d'avance à -13. Le Chilien, en tête depuis le premier jour, vise un deuxième titre à Melbourne. Elvis Smylie, Byeong Hun An et Marc Leishman sont 2e à -9, devant Kiradech Aphibarnrat, 5e à -8.",
+    "titre": "Niemann remporte l'Open d'Australie en play-off",
+    "texte": "Joaquin Niemann s'est offert un deuxième Open d'Australie à Kingston Heath, mais au bout du suspense. Le Chilien, qui a rendu un 70, a laissé filer son coup d'avance par un bogey à trois putts au 72e trou, avant de s'imposer d'un birdie au premier trou de play-off. Le vainqueur reçoit une invitation pour le Masters.",
     "sources": [
      {
-      "nom": "Australian Open (classement officiel)",
-      "url": "https://pga-live.pga-tic.com/tic/tmscores.cgi"
+      "nom": "ESPN",
+      "url": "https://www.espn.com.au/golf/story/_/id/50690633/australian-open-golf-final-round-results-mcilroy-niemann"
+     },
+     {
+      "nom": "Fox Sports",
+      "url": "https://www.foxsports.com.au/en-AU/news/golf/australian-open-round-4-live-updates-blog-joaquin-niemann-elvis-smylie-marc-leishman/156dvhs7yw2dz1pz95fvwc9itw"
+     }
+    ]
+   },
+   {
+    "titre": "Hisatsune pulvérise le record du parcours",
+    "texte": "Le Japonais Ryo Hisatsune a signé un 63 (-8), nouveau record de Kingston Heath, avec un aller en 30 et six birdies sur les neuf premiers trous. Revenu à -14, il a arraché le play-off avant de s'incliner face à Niemann et termine 2e.",
+    "sources": [
+     {
+      "nom": "Fox Sports",
+      "url": "https://www.foxsports.com.au/en-AU/news/golf/australian-open-round-4-live-updates-blog-joaquin-niemann-elvis-smylie-marc-leishman/156dvhs7yw2dz1pz95fvwc9itw"
      },
      {
       "nom": "ESPN",
-      "url": "https://www.espn.com/golf/story/_/id/50682607/australian-open-golf-round-3-results-rory-mcilroy"
+      "url": "https://www.espn.com.au/golf/story/_/id/50690633/australian-open-golf-final-round-results-mcilroy-niemann"
      }
     ]
    },
    {
-    "titre": "Smylie égale le record du parcours",
-    "texte": "Elvis Smylie a rendu une carte de 64 (-7) avec six birdies en sept trous, égalant le record de Kingston Heath ; son putt de birdie au 18 a léché le trou. L'Australien de 24 ans est le meilleur espoir local avant le dernier tour.",
-    "source_nom": "ESPN (AAP)",
-    "source_url": "https://www.espn.com/golf/story/_/id/50689871/elvis-smylie-ties-course-record-australian-open"
+    "titre": "Min Woo Lee 3e, Leishman 4e",
+    "texte": "Derrière le duo de tête, l'Australien Min Woo Lee prend la 3e place à -13, devant son compatriote Marc Leishman (-12). Elvis Smylie, partenaire de Niemann dans la dernière partie, et le Coréen Byeong Hun An se partagent la 5e place à -11.",
+    "source_nom": "Tableau officiel de l'Open d'Australie",
+    "source_url": "https://pga-live.pga-tic.com/tic/tmscores.cgi?tourn=auto"
    },
    {
-    "titre": "McIlroy trop loin du compte",
-    "texte": "Le numéro 2 mondial Rory McIlroy a joué 69 (-2) samedi et pointe au 18e rang à -4, à neuf coups de Niemann. Un drive dans les arbres au 9 lui a coûté son seul bogey, puis il a enchaîné huit pars pour finir. « Ça aurait pu être plus bas », a-t-il reconnu. Min Woo Lee (66) est remonté au 6e rang à -7.",
-    "source_nom": "ESPN",
-    "source_url": "https://www.espn.com/golf/story/_/id/50682607/australian-open-golf-round-3-results-rory-mcilroy"
+    "titre": "Dernier tour difficile pour McIlroy",
+    "texte": "Le numéro 2 mondial Rory McIlroy a fini par un 73 (+2) et recule au 34e rang à -2, à douze coups des vainqueurs. Il avait enchaîné 71, 69 et 69 sur les trois premiers tours.",
+    "source_nom": "Tableau officiel de l'Open d'Australie",
+    "source_url": "https://pga-live.pga-tic.com/tic/tmscores.cgi?tourn=auto"
    },
    {
-    "titre": "Julien Sale meilleur Français en Australie",
-    "texte": "Avec un deuxième 68 consécutif, Julien Sale est 14e à -5 avant le dernier tour de l'Open d'Australie. Romain Langasque (69) est 22e à -3, Ugo Coussaud 38e à -1, Oihan Guillamoundeguy 42e au par après un 73 et Maxence Giboudot 60e à +4.",
-    "source_nom": "Australian Open (classement officiel)",
-    "source_url": "https://pga-live.pga-tic.com/tic/tmscores.cgi"
+    "titre": "Sale et Langasque 25e à Kingston Heath",
+    "texte": "Julien Sale (72 dimanche) et Romain Langasque terminent ensemble au 25e rang à -4, meilleurs Français de la semaine. Ugo Coussaud est 45e à +1, Maxence Giboudot et Oihan Guillamoundeguy 59e à +4.",
+    "source_nom": "Tableau officiel de l'Open d'Australie",
+    "source_url": "https://pga-live.pga-tic.com/tic/tmscores.cgi?tourn=auto"
    },
    {
-    "titre": "Scheffler reprend la main aux Bahamas",
-    "texte": "Scottie Scheffler a signé un deuxième 67, avec un chip-in pour birdie et un eagle de neuf mètres, et mène le Hero World Challenge à -10. Xander Schauffele est 2e à un coup après un bogey à trois putts au 18. J.J. Spaun, auteur d'un retour en 29, est 3e à -8, et le leader de la veille Matt Fitzpatrick 4e à -7 après un 72.",
-    "sources": [
-     {
-      "nom": "PGA Tour (AP)",
-      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/04/round-2-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
-     },
-     {
-      "nom": "CBS Sports",
-      "url": "https://www.cbssports.com/golf/news/hero-world-challenge-leaderboard-2026-live-updates-tiger-woods-round-2/live/"
-     }
-    ]
+    "titre": "Scheffler et Burns en tête aux Bahamas",
+    "texte": "Scottie Scheffler (68) et Sam Burns, auteur d'un 64 sans bogey, partagent la tête du Hero World Challenge à -14 avant le dernier tour. Cameron Young, Xander Schauffele et Matt Fitzpatrick suivent à un coup, et sept joueurs se tiennent en deux coups.",
+    "source_nom": "PGA Tour (AP)",
+    "source_url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/05/round-3-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
    },
    {
-    "titre": "Tiger Woods progresse, mais pas au putting",
-    "texte": "Tiger Woods a rendu un 75 (+3) au deuxième tour et reste dernier à +8, à 18 coups de Scheffler. Il a mieux placé la balle mais a souffert sur les greens, avec notamment un bogey à trois putts à moins de deux mètres. « Un pas dans la bonne direction », a-t-il estimé.",
-    "sources": [
-     {
-      "nom": "PGA Tour (AP)",
-      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/04/round-2-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
-     },
-     {
-      "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/04/tiger-woods-round-2-recap-hero-world-challenge-albany-golf-course-the-bahamas"
-     }
-    ]
+    "titre": "Young gâche un 64 par quatre putts",
+    "texte": "Cameron Young a égalé la meilleure carte du jour avec un 64, malgré un double bogey au 18 où il a utilisé quatre putts, dont les trois derniers depuis moins de 70 cm. Il avait auparavant rentré un eagle de plus de 22 mètres.",
+    "source_nom": "PGA Tour (AP)",
+    "source_url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/05/round-3-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
    },
    {
-    "titre": "Justin Thomas forfait, touché au dos",
-    "texte": "Partenaire de Tiger Woods sur les deux premiers tours, Justin Thomas s'est retiré du Hero World Challenge après son 71 de vendredi en raison d'une blessure au dos. Il avait été opéré d'une microdiscectomie en novembre 2025. Tom Kim jouera seul le troisième tour.",
-    "source_nom": "NBC Sports",
-    "source_url": "https://www.nbcsports.com/golf/news/justin-thomas-withdraws-hero-world-challenge"
+    "titre": "Tiger Woods signe sa meilleure carte de la semaine",
+    "texte": "Pour son retour à la compétition, Tiger Woods a rendu un 73, son meilleur score de la semaine, et reste dernier, à 23 coups de la tête. Il enchaîne dix trous sans bogey et jouera seul dimanche après le forfait de Justin Thomas.",
+    "source_nom": "PGA Tour (AP)",
+    "source_url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/05/round-3-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
    },
    {
-    "titre": "Davis Bryant s'échappe à Sun City",
-    "texte": "Dans une journée de vent tournant interrompue 2 h 12 par la menace d'orage, l'Américain Davis Bryant a fini par deux birdies, dont un chip-in au 17, pour un 70. Il mène le Nedbank Golf Challenge à -8, trois coups devant Brian Harman et Hennie Du Plessis, auteur de deux eagles en chip-in.",
-    "sources": [
-     {
-      "nom": "DP World Tour",
-      "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/davis-bryant-holds-three-shot-halfway-lead-at-nedbank-golf-challenge/"
-     },
-     {
-      "nom": "Sunshine Tour",
-      "url": "https://updated.sunshinetour.com/2026/"
-     }
-    ]
+    "titre": "Bryant garde la tête malgré une pénalité",
+    "texte": "Au Nedbank Golf Challenge, l'Américain Davis Bryant s'est infligé une pénalité d'un coup au 6, sa balle ayant bougé à l'adresse, et a rendu un 73 (+1). À -7, il conserve un coup d'avance sur Justin Rose (70), tandis que Kristoffer Reitan, tenant du titre, David Puig et Wyndham Clark sont 3e à -5.",
+    "source_nom": "Golf Today",
+    "source_url": "https://golftoday.co.uk/nedbank-golf-challenge-2026-r3-davis-bryant-overcomes-penalty-to-lead/"
    },
    {
-    "titre": "Frédéric Lacroix 4e au Nedbank",
-    "texte": "Frédéric Lacroix a signé un 69 (-3) et gagne seize places pour pointer au 4e rang à -4, avec notamment Justin Rose, Kristoffer Reitan et Wyndham Clark. Julien Guerrier (69) est 12e à -2, Antoine Rozner 22e au par, au même niveau que Bryson DeChambeau.",
-    "sources": [
-     {
-      "nom": "le19.golf",
-      "url": "https://le19.golf/article/nedbank-golf-challenge-2026-2e-tour-bryant-tete-lacroix-4e"
-     },
-     {
-      "nom": "Échos des fairways",
-      "url": "https://echosdesfairways.fr/dp-world-tour/golf-dpw-tour-nedbank-challenge-tour-2-davis-bryant-seul-en-tete-du-nedbank-frederic-lacroix-4e/"
-     }
-    ]
+    "titre": "Lacroix 9e avant le dernier tour à Sun City",
+    "texte": "Frédéric Lacroix a rendu un 73 (+1) lors du troisième tour du Nedbank Golf Challenge et pointe au 9e rang à -3, à quatre coups de Davis Bryant.",
+    "source_nom": "Ouest-France",
+    "source_url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-nedbank-golf-challenge-davis-bryant-garde-la-tete-du-nedbank-justin-rose-en-embuscade-lacroix-9e-aca9acaa-f0b9-11f1-bc2f-c3f38f7e51a5"
    },
    {
-    "titre": "LIV : l'échéance des créanciers passée sans accord public",
-    "texte": "Le délai fixé au 4 décembre pour un accord entre LIV Golf et ses créanciers, dans le cadre de sa procédure de faillite, a expiré sans qu'aucun règlement ne soit rendu public. Seuls 2 millions de dollars seraient prévus pour les créanciers non garantis, alors que des joueurs comme Ian Poulter réclament le paiement des petits fournisseurs.",
-    "sources": [
-     {
-      "nom": "Golf Post",
-      "url": "https://www.golfpost.de/liv-insolvenz-frist-der-glaeubiger-laeuft-am-4-dezember-ab-eine-einigung-ist-bisher-nicht-oeffentlich-7777569476/"
-     },
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.com/sport/golf/articles/cqgm3xmm9jkvo"
-     }
-    ]
+    "titre": "Japon : Katsumata s'offre le JT Cup",
+    "texte": "Ryo Katsumata a remporté le Golf Nippon Series JT Cup, finale du circuit japonais, grâce à un 65 qui le porte à -14. Le nouveau numéro un du circuit, Yusaku Hosono, parti en tête, termine 2e à -12, devant Yuta Ikeda (-9).",
+    "source_nom": "GDO (Golf Digest Online)",
+    "source_url": "https://news.golfdigest.co.jp/news/results/jgto/article/197833/1/"
    },
    {
-    "titre": "(2 déc.) Pauline Stein championne du monde militaire",
-    "texte": "À Dacca, Pauline Stein a remonté dix coups au dernier tour grâce à un 70 pour décrocher le titre individuel des championnats du monde militaires, son deuxième après 2023. La France ajoute l'argent par équipes chez les dames et le bronze chez les messieurs.",
-    "source_nom": "le19.golf",
-    "source_url": "https://le19.golf/article/mondiaux-militaires-golf-2026-pauline-stein-or-trois-medailles-france"
+    "titre": "Grant Thornton : Blades Brown et Chacarra repêchés",
+    "texte": "Après les forfaits de Jason Day et Jake Knapp, Blades Brown, 19 ans, et Eugenio Chacarra intègrent le Grant Thornton Invitational, l'épreuve mixte PGA Tour-LPGA de Naples la semaine prochaine. Brown fera équipe avec Lydia Ko, Chacarra avec Patty Tavatanakit.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/05/blades-brown-eugenio-chacarra-added-grant-thornton-2026/93102671007/"
    }
   ],
-  "maj": "2026-12-05T07:31:33+01:00"
+  "maj": "2026-12-06T07:25:07+01:00"
  }
 }
