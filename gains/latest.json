@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554324,
- "publie_le": "2026-12-06T11:52:04+01:00",
+ "version": 1796554328,
+ "publie_le": "2026-12-06T11:52:08+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -745,6 +745,37 @@
       "gain": 0.0,
       "total": 158,
       "par": 14
+     }
+    ]
+   },
+   {
+    "id": "epson-2026-2026082-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900036,
+     "slug": "smoky-mountain-championship-2026",
+     "nom": "Smoky Mountain Championship",
+     "circuit": "Symetra Tour",
+     "deb": "2026-08-06",
+     "fin": "2026-08-08",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Alcoa, États-Unis",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "emma-broze",
+      "t1": 69,
+      "t2": 70,
+      "t3": 73,
+      "t4": null,
+      "statut": "c",
+      "cl": 39,
+      "gain": 1313.39,
+      "total": 212,
+      "par": -4
      }
     ]
    }
