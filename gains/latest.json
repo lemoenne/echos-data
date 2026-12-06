@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554368,
- "publie_le": "2026-12-06T11:52:48+01:00",
+ "version": 1796554372,
+ "publie_le": "2026-12-06T11:52:52+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -1612,6 +1612,133 @@
       "gain": 0.0,
       "total": 157,
       "par": 13
+     }
+    ]
+   },
+   {
+    "id": "let-2026-2023-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900013,
+     "slug": "la-sella-open-2026",
+     "nom": "La Sella Open",
+     "circuit": "Ladies European Tour",
+     "deb": "2026-09-17",
+     "fin": "2026-09-20",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Denia, Espagne",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "celine-herbin",
+      "t1": 70,
+      "t2": 72,
+      "t3": 70,
+      "t4": null,
+      "statut": "c",
+      "cl": 10,
+      "gain": 20500.0,
+      "total": 212,
+      "par": -4
+     },
+     {
+      "slug": "ariane-klotz",
+      "t1": 68,
+      "t2": 77,
+      "t3": 69,
+      "t4": null,
+      "statut": "c",
+      "cl": 17,
+      "gain": 15250.0,
+      "total": 214,
+      "par": -2
+     },
+     {
+      "slug": "lois-lau",
+      "t1": 71,
+      "t2": 71,
+      "t3": 74,
+      "t4": null,
+      "statut": "c",
+      "cl": 27,
+      "gain": 10350.0,
+      "total": 216,
+      "par": 0
+     },
+     {
+      "slug": "charlotte-liautier",
+      "t1": 74,
+      "t2": 70,
+      "t3": 75,
+      "t4": null,
+      "statut": "c",
+      "cl": 48,
+      "gain": 4900.0,
+      "total": 219,
+      "par": 3
+     },
+     {
+      "slug": "agathe-sauzon",
+      "t1": 72,
+      "t2": 73,
+      "t3": 80,
+      "t4": null,
+      "statut": "c",
+      "cl": 60,
+      "gain": 3000.0,
+      "total": 225,
+      "par": 9
+     },
+     {
+      "slug": "camille-chevalier",
+      "t1": 79,
+      "t2": 70,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 149,
+      "par": 5
+     },
+     {
+      "slug": "emma-falcher",
+      "t1": 84,
+      "t2": 76,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 160,
+      "par": 16
+     },
+     {
+      "slug": "agathe-laisne",
+      "t1": 77,
+      "t2": 72,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 149,
+      "par": 5
+     },
+     {
+      "slug": "emie-peronnin",
+      "t1": 77,
+      "t2": 78,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 155,
+      "par": 11
      }
     ]
    }
