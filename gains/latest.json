@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554384,
- "publie_le": "2026-12-06T11:53:04+01:00",
+ "version": 1796554388,
+ "publie_le": "2026-12-06T11:53:08+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -2229,6 +2229,121 @@
       "gain": 0.0,
       "total": 147,
       "par": 3
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5027-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900027,
+     "slug": "iberdrola-calatayud-ladies-open-2026",
+     "nom": "Iberdrola Calatayud Ladies Open",
+     "circuit": "LET Access Series",
+     "deb": "2026-10-14",
+     "fin": "2026-10-16",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Calatayud, Espagne",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "lauren-holmey",
+      "t1": 72,
+      "t2": 68,
+      "t3": 68,
+      "t4": null,
+      "statut": "c",
+      "cl": 8,
+      "gain": 1375.0,
+      "total": 208,
+      "par": -8
+     },
+     {
+      "slug": "alice-kong",
+      "t1": 74,
+      "t2": 67,
+      "t3": 70,
+      "t4": null,
+      "statut": "c",
+      "cl": 14,
+      "gain": 0.0,
+      "total": 211,
+      "par": -5
+     },
+     {
+      "slug": "marine-griffaut",
+      "t1": 73,
+      "t2": 66,
+      "t3": 74,
+      "t4": null,
+      "statut": "c",
+      "cl": 23,
+      "gain": 700.0,
+      "total": 213,
+      "par": -3
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 71,
+      "t2": 73,
+      "t3": 73,
+      "t4": null,
+      "statut": "c",
+      "cl": 42,
+      "gain": 318.0,
+      "total": 217,
+      "par": 1
+     },
+     {
+      "slug": "lucie-andre",
+      "t1": 74,
+      "t2": 75,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 149,
+      "par": 5
+     },
+     {
+      "slug": "lucie-malchirand",
+      "t1": 76,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 149,
+      "par": 5
+     },
+     {
+      "slug": "anais-meysonnier",
+      "t1": 74,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 147,
+      "par": 3
+     },
+     {
+      "slug": "anne-charlotte-mora",
+      "t1": 77,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 150,
+      "par": 6
      }
     ]
    }
