@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554392,
- "publie_le": "2026-12-06T11:53:12+01:00",
+ "version": 1796554396,
+ "publie_le": "2026-12-06T11:53:16+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -2435,6 +2435,85 @@
       "gain": 0.0,
       "total": 152,
       "par": 8
+     }
+    ]
+   },
+   {
+    "id": "let-2026-1917-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900016,
+     "slug": "hero-women-s-indian-open-2026",
+     "nom": "Hero Women's Indian Open",
+     "circuit": "Ladies European Tour",
+     "deb": "2026-10-22",
+     "fin": "2026-10-25",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Gurgaon, Inde",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "camille-chevalier",
+      "t1": 71,
+      "t2": 70,
+      "t3": 73,
+      "t4": 76,
+      "statut": "c",
+      "cl": 9,
+      "gain": 10245.53,
+      "total": 290,
+      "par": 2
+     },
+     {
+      "slug": "ariane-klotz",
+      "t1": 72,
+      "t2": 70,
+      "t3": 75,
+      "t4": 75,
+      "statut": "c",
+      "cl": 17,
+      "gain": 7461.43,
+      "total": 292,
+      "par": 4
+     },
+     {
+      "slug": "lois-lau",
+      "t1": 70,
+      "t2": 81,
+      "t3": 75,
+      "t4": 75,
+      "statut": "c",
+      "cl": 51,
+      "gain": 1960.02,
+      "total": 301,
+      "par": 13
+     },
+     {
+      "slug": "agathe-laisne",
+      "t1": 76,
+      "t2": 74,
+      "t3": 74,
+      "t4": 79,
+      "statut": "c",
+      "cl": 54,
+      "gain": 1692.74,
+      "total": 303,
+      "par": 15
+     },
+     {
+      "slug": "agathe-sauzon",
+      "t1": 75,
+      "t2": 77,
+      "t3": 79,
+      "t4": 73,
+      "statut": "c",
+      "cl": 56,
+      "gain": 1470.01,
+      "total": 304,
+      "par": 16
      }
     ]
    }
