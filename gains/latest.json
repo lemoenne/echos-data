@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554352,
- "publie_le": "2026-12-06T11:52:32+01:00",
+ "version": 1796554356,
+ "publie_le": "2026-12-06T11:52:36+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -1286,6 +1286,167 @@
       "gain": 0.0,
       "total": 147,
       "par": 3
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5024-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900024,
+     "slug": "hauts-de-france-pas-de-calais-golf-open-2026",
+     "nom": "Hauts de France Pas de Calais Golf Open",
+     "circuit": "LET Access Series",
+     "deb": "2026-09-10",
+     "fin": "2026-09-12",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Saint-Omer, France",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "lucie-malchirand",
+      "t1": 67,
+      "t2": 68,
+      "t3": 68,
+      "t4": null,
+      "statut": "c",
+      "cl": 1,
+      "gain": 6800.0,
+      "total": 203,
+      "par": -13
+     },
+     {
+      "slug": "lauren-holmey",
+      "t1": 70,
+      "t2": 72,
+      "t3": 72,
+      "t4": null,
+      "statut": "c",
+      "cl": 10,
+      "gain": 1046.11,
+      "total": 214,
+      "par": -2
+     },
+     {
+      "slug": "anne-charlotte-mora",
+      "t1": 74,
+      "t2": 69,
+      "t3": 72,
+      "t4": null,
+      "statut": "c",
+      "cl": 17,
+      "gain": 861.69,
+      "total": 215,
+      "par": -1
+     },
+     {
+      "slug": "alice-kong",
+      "t1": 74,
+      "t2": 70,
+      "t3": 72,
+      "t4": null,
+      "statut": "c",
+      "cl": 21,
+      "gain": 0.0,
+      "total": 216,
+      "par": 0
+     },
+     {
+      "slug": "lucie-andre",
+      "t1": 73,
+      "t2": 72,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 145,
+      "par": 1
+     },
+     {
+      "slug": "vanessa-bouvet",
+      "t1": 77,
+      "t2": 76,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 153,
+      "par": 9
+     },
+     {
+      "slug": "celeste-darloy",
+      "t1": 76,
+      "t2": 75,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 151,
+      "par": 7
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 72,
+      "t2": 76,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 148,
+      "par": 4
+     },
+     {
+      "slug": "lauriane-lambert",
+      "t1": 79,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 152,
+      "par": 8
+     },
+     {
+      "slug": "salome-lumbaca",
+      "t1": 72,
+      "t2": 78,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 150,
+      "par": 6,
+      "nouveau": true,
+      "prenom": "Salome",
+      "nom": "Lumbaca",
+      "sexe": "F",
+      "statut_joueur": "Amateur"
+     },
+     {
+      "slug": "julianne-pierrat",
+      "t1": 77,
+      "t2": 70,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 147,
+      "par": 3,
+      "nouveau": true,
+      "prenom": "Julianne",
+      "nom": "Pierrat",
+      "sexe": "F",
+      "statut_joueur": "Amateur"
      }
     ]
    }
