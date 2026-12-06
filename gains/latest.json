@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554307,
- "publie_le": "2026-12-06T11:51:47+01:00",
+ "version": 1796554312,
+ "publie_le": "2026-12-06T11:51:52+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -345,6 +345,97 @@
       "gain": 0.0,
       "total": 147,
       "par": 5
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5010-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900020,
+     "slug": "pitch-15-open-2026",
+     "nom": "Pitch 15 Open",
+     "circuit": "LET Access Series",
+     "deb": "2026-07-23",
+     "fin": "2026-07-25",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Hertfordshire, Angleterre",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "lauren-holmey",
+      "t1": 68,
+      "t2": 72,
+      "t3": 73,
+      "t4": null,
+      "statut": "c",
+      "cl": 17,
+      "gain": 775.0,
+      "total": 213,
+      "par": -3
+     },
+     {
+      "slug": "alice-kong",
+      "t1": 69,
+      "t2": 73,
+      "t3": 71,
+      "t4": null,
+      "statut": "c",
+      "cl": 17,
+      "gain": 0.0,
+      "total": 213,
+      "par": -3
+     },
+     {
+      "slug": "anais-meysonnier",
+      "t1": 69,
+      "t2": 74,
+      "t3": 71,
+      "t4": null,
+      "statut": "c",
+      "cl": 22,
+      "gain": 684.17,
+      "total": 214,
+      "par": -2
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 77,
+      "t2": 80,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 157,
+      "par": 13
+     },
+     {
+      "slug": "marine-griffaut",
+      "t1": 77,
+      "t2": 71,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 148,
+      "par": 4
+     },
+     {
+      "slug": "margot-rouquette",
+      "t1": 72,
+      "t2": 78,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 150,
+      "par": 6
      }
     ]
    }
