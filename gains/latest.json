@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554396,
- "publie_le": "2026-12-06T11:53:16+01:00",
+ "version": 1796554400,
+ "publie_le": "2026-12-06T11:53:20+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -2514,6 +2514,61 @@
       "gain": 1470.01,
       "total": 304,
       "par": 16
+     }
+    ]
+   },
+   {
+    "id": "let-2026-1216-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900017,
+     "slug": "wistron-ladies-open-2026",
+     "nom": "Wistron Ladies Open",
+     "circuit": "Ladies European Tour",
+     "deb": "2026-10-29",
+     "fin": "2026-11-01",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Taoyuan, Taïwan",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "celine-herbin",
+      "t1": 68,
+      "t2": 70,
+      "t3": 70,
+      "t4": 72,
+      "statut": "c",
+      "cl": 20,
+      "gain": 11311.52,
+      "total": 280,
+      "par": -8
+     },
+     {
+      "slug": "agathe-laisne",
+      "t1": 72,
+      "t2": 70,
+      "t3": 75,
+      "t4": 66,
+      "statut": "c",
+      "cl": 35,
+      "gain": 6900.64,
+      "total": 283,
+      "par": -5
+     },
+     {
+      "slug": "camille-chevalier",
+      "t1": 69,
+      "t2": 74,
+      "t3": 77,
+      "t4": 64,
+      "statut": "c",
+      "cl": 42,
+      "gain": 5970.82,
+      "total": 284,
+      "par": -4
      }
     ]
    }
