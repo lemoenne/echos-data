@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554412,
- "publie_le": "2026-12-06T11:53:32+01:00",
+ "version": 1796554416,
+ "publie_le": "2026-12-06T11:53:36+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -2866,6 +2866,73 @@
       "gain": 0.0,
       "total": 151,
       "par": 7
+     }
+    ]
+   },
+   {
+    "id": "let-2026-1918-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900019,
+     "slug": "andalucia-costa-del-sol-open-de-espana-2026",
+     "nom": "Andalucia Costa del Sol Open de Espana",
+     "circuit": "Ladies European Tour",
+     "deb": "2026-11-26",
+     "fin": "2026-11-29",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Mijas, Espagne",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "ariane-klotz",
+      "t1": 68,
+      "t2": 74,
+      "t3": 70,
+      "t4": 64,
+      "statut": "c",
+      "cl": 12,
+      "gain": 14000.0,
+      "total": 276,
+      "par": -8
+     },
+     {
+      "slug": "agathe-laisne",
+      "t1": 77,
+      "t2": 73,
+      "t3": 70,
+      "t4": 67,
+      "statut": "c",
+      "cl": 51,
+      "gain": 2905.0,
+      "total": 287,
+      "par": 3
+     },
+     {
+      "slug": "celine-herbin",
+      "t1": 72,
+      "t2": 70,
+      "t3": 73,
+      "t4": 74,
+      "statut": "c",
+      "cl": 57,
+      "gain": 2555.0,
+      "total": 289,
+      "par": 5
+     },
+     {
+      "slug": "camille-chevalier",
+      "t1": 74,
+      "t2": 72,
+      "t3": 73,
+      "t4": 74,
+      "statut": "c",
+      "cl": 66,
+      "gain": 2030.0,
+      "total": 293,
+      "par": 9
      }
     ]
    }
