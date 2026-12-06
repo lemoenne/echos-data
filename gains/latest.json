@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554348,
- "publie_le": "2026-12-06T11:52:28+01:00",
+ "version": 1796554352,
+ "publie_le": "2026-12-06T11:52:32+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -1183,6 +1183,109 @@
       "gain": 0.0,
       "total": 145,
       "par": 1
+     }
+    ]
+   },
+   {
+    "id": "let-2026-2028-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900012,
+     "slug": "kpmg-women-s-irish-open-2026",
+     "nom": "KPMG Women's Irish Open",
+     "circuit": "Ladies European Tour",
+     "deb": "2026-08-27",
+     "fin": "2026-08-30",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Straffan, Irlande",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "celine-herbin",
+      "t1": 72,
+      "t2": 68,
+      "t3": 72,
+      "t4": 70,
+      "statut": "c",
+      "cl": 30,
+      "gain": 4530.0,
+      "total": 282,
+      "par": -6
+     },
+     {
+      "slug": "lois-lau",
+      "t1": 72,
+      "t2": 71,
+      "t3": 71,
+      "t4": 68,
+      "statut": "c",
+      "cl": 30,
+      "gain": 4530.0,
+      "total": 282,
+      "par": -6
+     },
+     {
+      "slug": "agathe-sauzon",
+      "t1": 71,
+      "t2": 72,
+      "t3": 75,
+      "t4": 75,
+      "statut": "c",
+      "cl": 59,
+      "gain": 1395.0,
+      "total": 293,
+      "par": 5
+     },
+     {
+      "slug": "emma-falcher",
+      "t1": 79,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 152,
+      "par": 8
+     },
+     {
+      "slug": "ariane-klotz",
+      "t1": 77,
+      "t2": 71,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 148,
+      "par": 4
+     },
+     {
+      "slug": "agathe-laisne",
+      "t1": 72,
+      "t2": 76,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 148,
+      "par": 4
+     },
+     {
+      "slug": "charlotte-liautier",
+      "t1": 74,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 147,
+      "par": 3
      }
     ]
    }
