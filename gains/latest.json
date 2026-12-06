@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554404,
- "publie_le": "2026-12-06T11:53:24+01:00",
+ "version": 1796554408,
+ "publie_le": "2026-12-06T11:53:28+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -2624,6 +2624,133 @@
       "gain": 0.0,
       "total": 153,
       "par": 7
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5002-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900029,
+     "slug": "santander-golf-tour-girona-2026",
+     "nom": "Santander Golf Tour - Girona",
+     "circuit": "LET Access Series",
+     "deb": "2026-11-12",
+     "fin": "2026-11-14",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Gualta, Espagne",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "alice-kong",
+      "t1": 68,
+      "t2": 69,
+      "t3": 67,
+      "t4": null,
+      "statut": "c",
+      "cl": 2,
+      "gain": 0.0,
+      "total": 204,
+      "par": -9
+     },
+     {
+      "slug": "marine-griffaut",
+      "t1": 68,
+      "t2": 72,
+      "t3": 69,
+      "t4": null,
+      "statut": "c",
+      "cl": 15,
+      "gain": 795.0,
+      "total": 209,
+      "par": -4
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 70,
+      "t2": 68,
+      "t3": 73,
+      "t4": null,
+      "statut": "c",
+      "cl": 21,
+      "gain": 664.88,
+      "total": 211,
+      "par": -2
+     },
+     {
+      "slug": "anais-meysonnier",
+      "t1": 68,
+      "t2": 72,
+      "t3": 71,
+      "t4": null,
+      "statut": "c",
+      "cl": 21,
+      "gain": 664.88,
+      "total": 211,
+      "par": -2
+     },
+     {
+      "slug": "lucie-malchirand",
+      "t1": 72,
+      "t2": 72,
+      "t3": 70,
+      "t4": null,
+      "statut": "c",
+      "cl": 37,
+      "gain": 411.75,
+      "total": 214,
+      "par": 1
+     },
+     {
+      "slug": "lucie-andre",
+      "t1": 70,
+      "t2": 71,
+      "t3": 74,
+      "t4": null,
+      "statut": "c",
+      "cl": 41,
+      "gain": 307.5,
+      "total": 215,
+      "par": 2
+     },
+     {
+      "slug": "joanna-klatten",
+      "t1": 71,
+      "t2": 71,
+      "t3": 76,
+      "t4": null,
+      "statut": "c",
+      "cl": 48,
+      "gain": 261.0,
+      "total": 218,
+      "par": 5
+     },
+     {
+      "slug": "lauren-holmey",
+      "t1": 74,
+      "t2": 72,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 146,
+      "par": 4
+     },
+     {
+      "slug": "anne-charlotte-mora",
+      "t1": 76,
+      "t2": 69,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 145,
+      "par": 3
      }
     ]
    }
