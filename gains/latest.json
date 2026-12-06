@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554400,
- "publie_le": "2026-12-06T11:53:20+01:00",
+ "version": 1796554404,
+ "publie_le": "2026-12-06T11:53:24+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -2569,6 +2569,61 @@
       "gain": 5970.82,
       "total": 284,
       "par": -4
+     }
+    ]
+   },
+   {
+    "id": "let-2026-2019-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900018,
+     "slug": "aramco-china-championship-2026",
+     "nom": "Aramco China Championship",
+     "circuit": "Ladies European Tour",
+     "deb": "2026-11-05",
+     "fin": "2026-11-08",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Shenzhen, Chine",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "camille-chevalier",
+      "t1": 70,
+      "t2": 72,
+      "t3": 73,
+      "t4": 74,
+      "statut": "c",
+      "cl": 43,
+      "gain": 10002.93,
+      "total": 289,
+      "par": -3
+     },
+     {
+      "slug": "celine-herbin",
+      "t1": 71,
+      "t2": 73,
+      "t3": 72,
+      "t4": 74,
+      "statut": "c",
+      "cl": 48,
+      "gain": 7742.48,
+      "total": 290,
+      "par": -2
+     },
+     {
+      "slug": "agathe-laisne",
+      "t1": 76,
+      "t2": 77,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 153,
+      "par": 7
      }
     ]
    }
