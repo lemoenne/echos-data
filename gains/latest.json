@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554388,
- "publie_le": "2026-12-06T11:53:08+01:00",
+ "version": 1796554392,
+ "publie_le": "2026-12-06T11:53:12+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -2344,6 +2344,97 @@
       "gain": 0.0,
       "total": 150,
       "par": 6
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5011-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900028,
+     "slug": "super-bock-ladies-open-2026",
+     "nom": "Super Bock Ladies Open",
+     "circuit": "LET Access Series",
+     "deb": "2026-10-20",
+     "fin": "2026-10-22",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Vidago, Portugal",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "marine-griffaut",
+      "t1": 75,
+      "t2": 73,
+      "t3": 71,
+      "t4": null,
+      "statut": "c",
+      "cl": 21,
+      "gain": 702.5,
+      "total": 219,
+      "par": 3
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 75,
+      "t2": 73,
+      "t3": 73,
+      "t4": null,
+      "statut": "c",
+      "cl": 35,
+      "gain": 500.0,
+      "total": 221,
+      "par": 5
+     },
+     {
+      "slug": "anais-meysonnier",
+      "t1": 70,
+      "t2": 75,
+      "t3": 76,
+      "t4": null,
+      "statut": "c",
+      "cl": 35,
+      "gain": 500.0,
+      "total": 221,
+      "par": 5
+     },
+     {
+      "slug": "anne-charlotte-mora",
+      "t1": 76,
+      "t2": 72,
+      "t3": 76,
+      "t4": null,
+      "statut": "c",
+      "cl": 43,
+      "gain": 316.67,
+      "total": 224,
+      "par": 8
+     },
+     {
+      "slug": "lucie-andre",
+      "t1": 77,
+      "t2": 77,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 154,
+      "par": 10
+     },
+     {
+      "slug": "lucie-malchirand",
+      "t1": 76,
+      "t2": 76,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 152,
+      "par": 8
      }
     ]
    }
