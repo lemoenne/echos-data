@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554316,
- "publie_le": "2026-12-06T11:51:56+01:00",
+ "version": 1796554320,
+ "publie_le": "2026-12-06T11:52:00+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -467,6 +467,145 @@
       "gain": 0.0,
       "total": 152,
       "par": 10
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5018-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900021,
+     "slug": "women-s-irish-challenge-2026",
+     "nom": "Women's Irish Challenge",
+     "circuit": "LET Access Series",
+     "deb": "2026-07-29",
+     "fin": "2026-07-31",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Malahide, Irlande",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "lauren-holmey",
+      "t1": 70,
+      "t2": 75,
+      "t3": 67,
+      "t4": null,
+      "statut": "c",
+      "cl": 3,
+      "gain": 3375.0,
+      "total": 212,
+      "par": -4
+     },
+     {
+      "slug": "alice-kong",
+      "t1": 70,
+      "t2": 74,
+      "t3": 72,
+      "t4": null,
+      "statut": "c",
+      "cl": 8,
+      "gain": 0.0,
+      "total": 216,
+      "par": 0
+     },
+     {
+      "slug": "lucie-malchirand",
+      "t1": 72,
+      "t2": 71,
+      "t3": 75,
+      "t4": null,
+      "statut": "c",
+      "cl": 16,
+      "gain": 748.8,
+      "total": 218,
+      "par": 2
+     },
+     {
+      "slug": "anne-charlotte-mora",
+      "t1": 70,
+      "t2": 77,
+      "t3": 75,
+      "t4": null,
+      "statut": "c",
+      "cl": 39,
+      "gain": 352.5,
+      "total": 222,
+      "par": 6
+     },
+     {
+      "slug": "lucie-andre",
+      "t1": 77,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 150,
+      "par": 6
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 79,
+      "t2": 83,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 162,
+      "par": 18
+     },
+     {
+      "slug": "marine-griffaut",
+      "t1": 75,
+      "t2": 76,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 151,
+      "par": 7
+     },
+     {
+      "slug": "lauriane-lambert",
+      "t1": 76,
+      "t2": 78,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 154,
+      "par": 10
+     },
+     {
+      "slug": "maylis-lamoure",
+      "t1": 79,
+      "t2": 79,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 158,
+      "par": 14
+     },
+     {
+      "slug": "anais-meysonnier",
+      "t1": 71,
+      "t2": 79,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 150,
+      "par": 6
      }
     ]
    }
