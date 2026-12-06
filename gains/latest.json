@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554328,
- "publie_le": "2026-12-06T11:52:08+01:00",
+ "version": 1796554332,
+ "publie_le": "2026-12-06T11:52:12+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -776,6 +776,109 @@
       "gain": 1313.39,
       "total": 212,
       "par": -4
+     }
+    ]
+   },
+   {
+    "id": "let-2026-2014-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900010,
+     "slug": "pif-london-championship-2026",
+     "nom": "PIF London Championship",
+     "circuit": "Ladies European Tour",
+     "deb": "2026-08-06",
+     "fin": "2026-08-09",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "St Albans, Angleterre",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "celine-herbin",
+      "t1": 74,
+      "t2": 72,
+      "t3": 72,
+      "t4": 72,
+      "statut": "c",
+      "cl": 27,
+      "gain": 18136.12,
+      "total": 290,
+      "par": -2
+     },
+     {
+      "slug": "emma-falcher",
+      "t1": 78,
+      "t2": 71,
+      "t3": 73,
+      "t4": 69,
+      "statut": "c",
+      "cl": 31,
+      "gain": 15080.94,
+      "total": 291,
+      "par": -1
+     },
+     {
+      "slug": "agathe-sauzon",
+      "t1": 74,
+      "t2": 75,
+      "t3": 76,
+      "t4": 71,
+      "statut": "c",
+      "cl": 49,
+      "gain": 7453.8,
+      "total": 296,
+      "par": 4
+     },
+     {
+      "slug": "camille-chevalier",
+      "t1": 76,
+      "t2": 74,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 150,
+      "par": 4
+     },
+     {
+      "slug": "ariane-klotz",
+      "t1": 78,
+      "t2": 75,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 153,
+      "par": 7
+     },
+     {
+      "slug": "agathe-laisne",
+      "t1": 74,
+      "t2": 77,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 151,
+      "par": 5
+     },
+     {
+      "slug": "lois-lau",
+      "t1": 76,
+      "t2": 74,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 150,
+      "par": 4
      }
     ]
    }
