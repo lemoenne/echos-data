@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554356,
- "publie_le": "2026-12-06T11:52:36+01:00",
+ "version": 1796554360,
+ "publie_le": "2026-12-06T11:52:40+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -1447,6 +1447,37 @@
       "nom": "Pierrat",
       "sexe": "F",
       "statut_joueur": "Amateur"
+     }
+    ]
+   },
+   {
+    "id": "epson-2026-2026060-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900039,
+     "slug": "guardian-championship-2026",
+     "nom": "Guardian Championship",
+     "circuit": "Symetra Tour",
+     "deb": "2026-09-11",
+     "fin": "2026-09-14",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Prattville, États-Unis",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "emma-broze",
+      "t1": 72,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 145,
+      "par": 1
      }
     ]
    }
