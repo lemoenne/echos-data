@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554320,
- "publie_le": "2026-12-06T11:52:00+01:00",
+ "version": 1796554324,
+ "publie_le": "2026-12-06T11:52:04+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -606,6 +606,145 @@
       "gain": 0.0,
       "total": 150,
       "par": 6
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5026-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900022,
+     "slug": "csk-steel-women-s-open-2026",
+     "nom": "CSK Steel Women's Open",
+     "circuit": "LET Access Series",
+     "deb": "2026-08-05",
+     "fin": "2026-08-07",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Himmerland, Danemark",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "alice-kong",
+      "t1": 72,
+      "t2": 73,
+      "t3": 78,
+      "t4": null,
+      "statut": "c",
+      "cl": 5,
+      "gain": 0.0,
+      "total": 223,
+      "par": 7
+     },
+     {
+      "slug": "marine-griffaut",
+      "t1": 76,
+      "t2": 76,
+      "t3": 75,
+      "t4": null,
+      "statut": "c",
+      "cl": 19,
+      "gain": 810.0,
+      "total": 227,
+      "par": 11
+     },
+     {
+      "slug": "vanessa-bouvet",
+      "t1": 80,
+      "t2": 72,
+      "t3": 77,
+      "t4": null,
+      "statut": "c",
+      "cl": 25,
+      "gain": 698.75,
+      "total": 229,
+      "par": 13
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 74,
+      "t2": 83,
+      "t3": 75,
+      "t4": null,
+      "statut": "c",
+      "cl": 36,
+      "gain": 507.0,
+      "total": 232,
+      "par": 16
+     },
+     {
+      "slug": "chloe-salort",
+      "t1": 76,
+      "t2": 78,
+      "t3": 79,
+      "t4": null,
+      "statut": "c",
+      "cl": 41,
+      "gain": 412.5,
+      "total": 233,
+      "par": 17
+     },
+     {
+      "slug": "lucie-andre",
+      "t1": 76,
+      "t2": 81,
+      "t3": 78,
+      "t4": null,
+      "statut": "c",
+      "cl": 46,
+      "gain": 295.0,
+      "total": 235,
+      "par": 19
+     },
+     {
+      "slug": "ines-archer",
+      "t1": 74,
+      "t2": 83,
+      "t3": 83,
+      "t4": null,
+      "statut": "c",
+      "cl": 59,
+      "gain": 0.0,
+      "total": 240,
+      "par": 24
+     },
+     {
+      "slug": "anais-meysonnier",
+      "t1": 79,
+      "t2": 78,
+      "t3": 84,
+      "t4": null,
+      "statut": "c",
+      "cl": 60,
+      "gain": 200.0,
+      "total": 241,
+      "par": 25
+     },
+     {
+      "slug": "lauren-holmey",
+      "t1": null,
+      "t2": null,
+      "t3": null,
+      "t4": null,
+      "statut": "n",
+      "cl": null,
+      "gain": 0.0,
+      "total": null,
+      "par": null
+     },
+     {
+      "slug": "lucie-malchirand",
+      "t1": 77,
+      "t2": 81,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 158,
+      "par": 14
      }
     ]
    }
