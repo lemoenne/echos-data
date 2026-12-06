@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554408,
- "publie_le": "2026-12-06T11:53:28+01:00",
+ "version": 1796554412,
+ "publie_le": "2026-12-06T11:53:32+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -2751,6 +2751,121 @@
       "gain": 0.0,
       "total": 145,
       "par": 3
+     }
+    ]
+   },
+   {
+    "id": "letas-2026-5030-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900030,
+     "slug": "islantilla-open-2026",
+     "nom": "Islantilla Open",
+     "circuit": "LET Access Series",
+     "deb": "2026-11-18",
+     "fin": "2026-11-20",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Huelva, Espagne",
+     "sched": 3,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "alice-kong",
+      "t1": 74,
+      "t2": 70,
+      "t3": 70,
+      "t4": null,
+      "statut": "c",
+      "cl": 7,
+      "gain": 0.0,
+      "total": 214,
+      "par": -2
+     },
+     {
+      "slug": "lucie-malchirand",
+      "t1": 73,
+      "t2": 73,
+      "t3": 71,
+      "t4": null,
+      "statut": "c",
+      "cl": 15,
+      "gain": 1795.0,
+      "total": 217,
+      "par": 1
+     },
+     {
+      "slug": "gala-dumez",
+      "t1": 79,
+      "t2": 70,
+      "t3": 72,
+      "t4": null,
+      "statut": "c",
+      "cl": 33,
+      "gain": 1045.0,
+      "total": 221,
+      "par": 5
+     },
+     {
+      "slug": "anne-charlotte-mora",
+      "t1": 71,
+      "t2": 78,
+      "t3": 73,
+      "t4": null,
+      "statut": "c",
+      "cl": 37,
+      "gain": 838.0,
+      "total": 222,
+      "par": 6
+     },
+     {
+      "slug": "lauren-holmey",
+      "t1": 77,
+      "t2": 72,
+      "t3": 74,
+      "t4": null,
+      "statut": "c",
+      "cl": 42,
+      "gain": 660.0,
+      "total": 223,
+      "par": 7
+     },
+     {
+      "slug": "lucie-andre",
+      "t1": 78,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 151,
+      "par": 7
+     },
+     {
+      "slug": "marine-griffaut",
+      "t1": 79,
+      "t2": 77,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 156,
+      "par": 12
+     },
+     {
+      "slug": "anais-meysonnier",
+      "t1": 75,
+      "t2": 76,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 151,
+      "par": 7
      }
     ]
    }
