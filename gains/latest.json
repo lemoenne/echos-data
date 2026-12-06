@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796554304,
- "publie_le": "2026-12-06T11:51:44+01:00",
+ "version": 1796554307,
+ "publie_le": "2026-12-06T11:51:47+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -314,6 +314,37 @@
       "gain": 845.14,
       "total": 214,
       "par": -2
+     }
+    ]
+   },
+   {
+    "id": "epson-2026-2026045-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900034,
+     "slug": "greater-toledo-classic-2026",
+     "nom": "Greater Toledo Classic",
+     "circuit": "Symetra Tour",
+     "deb": "2026-07-17",
+     "fin": "2026-07-19",
+     "fin_connue": 1,
+     "saison": 2026,
+     "lieu": "Sylvania, États-Unis",
+     "sched": 2,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "emma-broze",
+      "t1": 77,
+      "t2": 70,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 147,
+      "par": 5
      }
     ]
    }
