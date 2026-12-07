@@ -1,101 +1,133 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1796538307,
- "publie_le": "2026-12-06T07:25:07+01:00",
+ "version": 1796624914,
+ "publie_le": "2026-12-07T07:28:34+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Dénouement de l'Open d'Australie et du JT Cup au Japon ; troisièmes tours du Hero World Challenge et du Nedbank Golf Challenge (samedi), derniers tours ce dimanche.",
+  "note": "Dénouements du Hero World Challenge aux Bahamas et du Nedbank Golf Challenge à Sun City (dimanche) ; deux sujets de préparation de la semaine.",
   "news": [
    {
-    "titre": "Niemann remporte l'Open d'Australie en play-off",
-    "texte": "Joaquin Niemann s'est offert un deuxième Open d'Australie à Kingston Heath, mais au bout du suspense. Le Chilien, qui a rendu un 70, a laissé filer son coup d'avance par un bogey à trois putts au 72e trou, avant de s'imposer d'un birdie au premier trou de play-off. Le vainqueur reçoit une invitation pour le Masters.",
+    "titre": "Scheffler s'offre un troisième Hero World Challenge",
+    "texte": "Le numéro 1 mondial Scottie Scheffler a conclu son année par un 64 (-8) sans bogey à Albany, pour s'imposer à -22 avec deux coups d'avance. Il devient le premier triple vainqueur du tournoi depuis son arrivée aux Bahamas en 2016 et termine la saison avec quatre victoires.",
     "sources": [
      {
-      "nom": "ESPN",
-      "url": "https://www.espn.com.au/golf/story/_/id/50690633/australian-open-golf-final-round-results-mcilroy-niemann"
+      "nom": "PGA Tour (AP)",
+      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/06/round-4-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
      },
      {
-      "nom": "Fox Sports",
-      "url": "https://www.foxsports.com.au/en-AU/news/golf/australian-open-round-4-live-updates-blog-joaquin-niemann-elvis-smylie-marc-leishman/156dvhs7yw2dz1pz95fvwc9itw"
+      "nom": "Golf Channel",
+      "url": "https://www.golfchannel.com/watch/pga-tour/scheffler-wins-third-hero-crown-after-dominant-sunday-performance"
      }
     ]
    },
    {
-    "titre": "Hisatsune pulvérise le record du parcours",
-    "texte": "Le Japonais Ryo Hisatsune a signé un 63 (-8), nouveau record de Kingston Heath, avec un aller en 30 et six birdies sur les neuf premiers trous. Revenu à -14, il a arraché le play-off avant de s'incliner face à Niemann et termine 2e.",
+    "titre": "Cameron Young 2e, Burns décroche",
+    "texte": "Cameron Young, numéro 3 mondial, a enchaîné 64 et 65 le week-end mais finit 2e à -20. Co-leader au départ, Sam Burns n'a rendu qu'un 72 et se partage la 3e place à -14 avec Xander Schauffele et Si Woo Kim ; Matt Fitzpatrick est 6e à -13.",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/leaderboard"
+   },
+   {
+    "titre": "Tiger Woods dernier mais au bout des 72 trous",
+    "texte": "Pour son retour à la compétition, Tiger Woods a terminé par un 75 et finit 19e et dernier à +12, à 34 coups de Scheffler. L'Américain de 50 ans bouclait ses premiers 72 trous depuis le Masters 2024 et juge que son retour se fera « pièce par pièce », en citant le chipping, le putting et sa condition physique.",
     "sources": [
      {
-      "nom": "Fox Sports",
-      "url": "https://www.foxsports.com.au/en-AU/news/golf/australian-open-round-4-live-updates-blog-joaquin-niemann-elvis-smylie-marc-leishman/156dvhs7yw2dz1pz95fvwc9itw"
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.com/sport/golf/articles/c6zjrw31nprgo"
      },
      {
-      "nom": "ESPN",
-      "url": "https://www.espn.com.au/golf/story/_/id/50690633/australian-open-golf-final-round-results-mcilroy-niemann"
+      "nom": "PGA Tour (AP)",
+      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/06/round-4-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
      }
     ]
    },
    {
-    "titre": "Min Woo Lee 3e, Leishman 4e",
-    "texte": "Derrière le duo de tête, l'Australien Min Woo Lee prend la 3e place à -13, devant son compatriote Marc Leishman (-12). Elvis Smylie, partenaire de Niemann dans la dernière partie, et le Coréen Byeong Hun An se partagent la 5e place à -11.",
-    "source_nom": "Tableau officiel de l'Open d'Australie",
-    "source_url": "https://pga-live.pga-tic.com/tic/tmscores.cgi?tourn=auto"
+    "titre": "David Puig devance Justin Rose à Sun City",
+    "texte": "L'Espagnol David Puig a remporté le Nedbank Golf Challenge avec un dernier tour de 69 (-3), à -8, pour son deuxième titre sur le DP World Tour. Justin Rose, qui avait besoin d'un birdie au 18 pour un play-off, a fait le par et termine 2e à -7. Le Néerlandais Joost Luiten complète le podium à -6.",
+    "sources": [
+     {
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.com/sport/golf/articles/cmy0x1rd2yr4o"
+     },
+     {
+      "nom": "Ouest-France",
+      "url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-david-puig-simpose-au-nedbank-golf-challenge-justin-rose-a-un-coup-frederic-lacroix-11e-b350b5f4-f185-11f1-92a4-d1a3d49e8576"
+     }
+    ]
    },
    {
-    "titre": "Dernier tour difficile pour McIlroy",
-    "texte": "Le numéro 2 mondial Rory McIlroy a fini par un 73 (+2) et recule au 34e rang à -2, à douze coups des vainqueurs. Il avait enchaîné 71, 69 et 69 sur les trois premiers tours.",
-    "source_nom": "Tableau officiel de l'Open d'Australie",
-    "source_url": "https://pga-live.pga-tic.com/tic/tmscores.cgi?tourn=auto"
+    "titre": "Bryant craque, DeChambeau 5e",
+    "texte": "Leader au départ du dernier tour, l'Américain Davis Bryant a rendu un 74 et recule au 4e rang à -5. Bryson DeChambeau (70) et Wyndham Clark (73) se partagent la 5e place à -4, quatre coups derrière le vainqueur.",
+    "sources": [
+     {
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.com/sport/golf/articles/cmy0x1rd2yr4o"
+     },
+     {
+      "nom": "Sky Sports",
+      "url": "https://www.skysports.com/golf/news/13620650/dp-world-tour-david-puig-pips-justin-rose-to-nedbank-golf-challenge-win-as-bryson-dechambeau-finishes-four-back"
+     }
+    ]
    },
    {
-    "titre": "Sale et Langasque 25e à Kingston Heath",
-    "texte": "Julien Sale (72 dimanche) et Romain Langasque terminent ensemble au 25e rang à -4, meilleurs Français de la semaine. Ugo Coussaud est 45e à +1, Maxence Giboudot et Oihan Guillamoundeguy 59e à +4.",
-    "source_nom": "Tableau officiel de l'Open d'Australie",
-    "source_url": "https://pga-live.pga-tic.com/tic/tmscores.cgi?tourn=auto"
-   },
-   {
-    "titre": "Scheffler et Burns en tête aux Bahamas",
-    "texte": "Scottie Scheffler (68) et Sam Burns, auteur d'un 64 sans bogey, partagent la tête du Hero World Challenge à -14 avant le dernier tour. Cameron Young, Xander Schauffele et Matt Fitzpatrick suivent à un coup, et sept joueurs se tiennent en deux coups.",
-    "source_nom": "PGA Tour (AP)",
-    "source_url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/05/round-3-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
-   },
-   {
-    "titre": "Young gâche un 64 par quatre putts",
-    "texte": "Cameron Young a égalé la meilleure carte du jour avec un 64, malgré un double bogey au 18 où il a utilisé quatre putts, dont les trois derniers depuis moins de 70 cm. Il avait auparavant rentré un eagle de plus de 22 mètres.",
-    "source_nom": "PGA Tour (AP)",
-    "source_url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/05/round-3-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
-   },
-   {
-    "titre": "Tiger Woods signe sa meilleure carte de la semaine",
-    "texte": "Pour son retour à la compétition, Tiger Woods a rendu un 73, son meilleur score de la semaine, et reste dernier, à 23 coups de la tête. Il enchaîne dix trous sans bogey et jouera seul dimanche après le forfait de Justin Thomas.",
-    "source_nom": "PGA Tour (AP)",
-    "source_url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/05/round-3-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
-   },
-   {
-    "titre": "Bryant garde la tête malgré une pénalité",
-    "texte": "Au Nedbank Golf Challenge, l'Américain Davis Bryant s'est infligé une pénalité d'un coup au 6, sa balle ayant bougé à l'adresse, et a rendu un 73 (+1). À -7, il conserve un coup d'avance sur Justin Rose (70), tandis que Kristoffer Reitan, tenant du titre, David Puig et Wyndham Clark sont 3e à -5.",
-    "source_nom": "Golf Today",
-    "source_url": "https://golftoday.co.uk/nedbank-golf-challenge-2026-r3-davis-bryant-overcomes-penalty-to-lead/"
-   },
-   {
-    "titre": "Lacroix 9e avant le dernier tour à Sun City",
-    "texte": "Frédéric Lacroix a rendu un 73 (+1) lors du troisième tour du Nedbank Golf Challenge et pointe au 9e rang à -3, à quatre coups de Davis Bryant.",
+    "titre": "Lacroix 11e, meilleur Français au Nedbank",
+    "texte": "Frédéric Lacroix termine 11e à -3 après un dernier tour dans le par, juste devant Julien Guerrier, 13e à -2. Antoine Rozner (70 dimanche) est 16e au par, Adrien Saddier 46e et Martin Couvra 49e. Victor Perez a abandonné après cinq trous du dernier tour.",
     "source_nom": "Ouest-France",
-    "source_url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-nedbank-golf-challenge-davis-bryant-garde-la-tete-du-nedbank-justin-rose-en-embuscade-lacroix-9e-aca9acaa-f0b9-11f1-bc2f-c3f38f7e51a5"
+    "source_url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-david-puig-simpose-au-nedbank-golf-challenge-justin-rose-a-un-coup-frederic-lacroix-11e-b350b5f4-f185-11f1-92a4-d1a3d49e8576"
    },
    {
-    "titre": "Japon : Katsumata s'offre le JT Cup",
-    "texte": "Ryo Katsumata a remporté le Golf Nippon Series JT Cup, finale du circuit japonais, grâce à un 65 qui le porte à -14. Le nouveau numéro un du circuit, Yusaku Hosono, parti en tête, termine 2e à -12, devant Yuta Ikeda (-9).",
-    "source_nom": "GDO (Golf Digest Online)",
-    "source_url": "https://news.golfdigest.co.jp/news/results/jgto/article/197833/1/"
+    "titre": "Niemann suspendu au lendemain de son sacre",
+    "texte": "Vainqueur de l'Open d'Australie dimanche, Joaquin Niemann purge immédiatement une suspension du DP World Tour pour avoir enfreint, lors de son passage au LIV, le règlement sur les tournois concurrents. Il manquera l'Open de Maurice cette semaine et le Dubai Desert Classic en janvier ; sa victoire lui rouvre toutefois deux ans de carte sur le circuit européen.",
+    "sources": [
+     {
+      "nom": "Golf Digest",
+      "url": "https://www.golfdigest.com/story/joaquin-niemann-suspended-dp-world-tour-2026"
+     },
+     {
+      "nom": "news.com.au",
+      "url": "https://www.news.com.au/sport/golf/australian-open-winner-joaquin-niemann-issued-ban-hours-after-victory/news-story/528e9052b5ea1de7053096c9a712e6ea"
+     }
+    ]
    },
    {
-    "titre": "Grant Thornton : Blades Brown et Chacarra repêchés",
-    "texte": "Après les forfaits de Jason Day et Jake Knapp, Blades Brown, 19 ans, et Eugenio Chacarra intègrent le Grant Thornton Invitational, l'épreuve mixte PGA Tour-LPGA de Naples la semaine prochaine. Brown fera équipe avec Lydia Ko, Chacarra avec Patty Tavatanakit.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/05/blades-brown-eugenio-chacarra-added-grant-thornton-2026/93102671007/"
+    "titre": "Doublé des anciens du LIV en Europe",
+    "texte": "Avec Niemann à Melbourne et Puig à Sun City, deux anciens joueurs du LIV Golf ont remporté le même dimanche les deux tournois du DP World Tour. Une première vitrine pour ces joueurs en pleine réintégration sur le circuit européen après la fermeture de la ligue.",
+    "sources": [
+     {
+      "nom": "Golf Digest",
+      "url": "https://www.golfdigest.com/post/david-puig-wins-nedbank-golf-challenge-big-day-for-former-liv-golfers"
+     },
+     {
+      "nom": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/former-liv-golfers-dominate-on-dp-world-tour-with-two-wins-in-one-day"
+     }
+    ]
+   },
+   {
+    "titre": "Rozner et Saddier attendus à Maurice",
+    "texte": "Le DP World Tour enchaîne avec l'AfrAsia Bank Mauritius Open (10-13 décembre) à Mont Choisy, co-organisé avec le Sunshine Tour. Antoine Rozner retrouve le parcours où il s'était imposé en 2022 avec un record de cinq coups d'avance ; Adrien Saddier, Jayden Schaper, tenant du titre, et Bubba Watson figurent aussi dans le champ de 156 joueurs.",
+    "sources": [
+     {
+      "nom": "DP World Tour",
+      "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/jayden-schaper-casey-jarvis-antoine-rozner-and-dean-burmester-headline-10th-anniversary-of-afrasia-bank-mauritius-open/"
+     },
+     {
+      "nom": "Golf News Net",
+      "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-afrasia-bank-mauritius-open-field-dp-world-tour-players-rankings-145835/"
+     }
+    ]
+   },
+   {
+    "titre": "Q-School du PGA Tour : finale à Sawgrass",
+    "texte": "Le dernier stade des cartes du PGA Tour se dispute du 10 au 13 décembre à Ponte Vedra Beach, sur le Dye's Valley Course et au Sawgrass Country Club. Sur 72 trous sans cut, seuls les cinq premiers obtiendront leur carte pour 2027.",
+    "sources": [
+     {
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/how-it-works/how-it-works-2026-pga-tour-q-school-presented-by-korn-ferry"
+     }
+    ]
    }
   ],
-  "maj": "2026-12-06T07:25:07+01:00"
+  "maj": "2026-12-07T07:28:34+01:00"
  }
 }
