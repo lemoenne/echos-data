@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "kind": "semaine",
+ "version": 1796656842,
+ "publie_le": "2026-12-07T16:20:42+01:00",
+ "edition": {
+  "semaine": "2026-12-08",
+  "libelle": "8-14 décembre 2026",
+  "tournois": [
+   {
+    "id": "mena-2027-2703",
+    "nom": "Egyptian Open",
+    "circuit": "MENA Tour",
+    "circuit_court": "MENA Tour",
+    "deb": "2026-12-08",
+    "fin": "2026-12-10",
+    "lieu": "Madinaty Golf Club, Le Caire, Égypte",
+    "url": "https://menagolftour.com/tournament/2703/2027",
+    "n_francais": 8,
+    "francais": [
+     {
+      "nom": "Bastien Amat",
+      "slug": "bastien-amat"
+     },
+     {
+      "nom": "Guillaume Chevalier",
+      "slug": "guillaume-chevalier"
+     },
+     {
+      "nom": "Augustin Hole",
+      "slug": "augustin-hole"
+     },
+     {
+      "nom": "Aymeric Laussot",
+      "slug": "aymeric-laussot"
+     },
+     {
+      "nom": "Damien Perrier",
+      "slug": "damien-perrier"
+     },
+     {
+      "nom": "Pierre Pineau",
+      "slug": "pierre-pineau"
+     },
+     {
+      "nom": "Robin Roussel",
+      "slug": "robin-roussel"
+     },
+     {
+      "nom": "Clément Sordet",
+      "slug": "clement-sordet"
+     }
+    ]
+   },
+   {
+    "id": "dpwt-2027-2027103",
+    "nom": "AfrAsia Bank Mauritius Open",
+    "circuit": "DP World Tour",
+    "circuit_court": "DP World Tour",
+    "co_sanction": "Sunshine Tour",
+    "deb": "2026-12-10",
+    "fin": "2026-12-13",
+    "lieu": "Mont Choisy Le Golf, Grand Baie, Maurice",
+    "url": "https://www.europeantour.com/dpworld-tour/afrasia-bank-mauritius-open-2026/",
+    "n_francais": 14,
+    "francais": [
+     {
+      "nom": "Paul Beauvy",
+      "slug": "paul-beauvy"
+     },
+     {
+      "nom": "Martin Couvra",
+      "slug": "martin-couvra"
+     },
+     {
+      "nom": "Maxence Giboudot",
+      "slug": "maxence-giboudot"
+     },
+     {
+      "nom": "Julien Guerrier",
+      "slug": "julien-guerrier"
+     },
+     {
+      "nom": "Oihan Guillamoundeguy",
+      "slug": "oihan-guillamoundeguy"
+     },
+     {
+      "nom": "Benjamin Kedochim",
+      "slug": "benjamin-kedochim"
+     },
+     {
+      "nom": "Romain Langasque",
+      "slug": "romain-langasque"
+     },
+     {
+      "nom": "Alexander Levy",
+      "slug": "alexander-levy"
+     },
+     {
+      "nom": "David Ravetto",
+      "slug": "david-ravetto"
+     },
+     {
+      "nom": "Antoine Rozner",
+      "slug": "antoine-rozner"
+     },
+     {
+      "nom": "Adrien Saddier",
+      "slug": "adrien-saddier"
+     },
+     {
+      "nom": "Julien Sale",
+      "slug": "julien-sale"
+     },
+     {
+      "nom": "Tom Vaillant",
+      "slug": "tom-vaillant"
+     },
+     {
+      "nom": "Pierre Viallaneix",
+      "slug": "pierre-viallaneix"
+     }
+    ]
+   },
+   {
+    "id": "pga-qschool-finale-2026",
+    "nom": "Q-School du PGA Tour — finale",
+    "circuit": "PGA Tour",
+    "circuit_court": "PGA Tour",
+    "deb": "2026-12-10",
+    "fin": "2026-12-13",
+    "lieu": "TPC Sawgrass (Dye's Valley) et Sawgrass Country Club, Ponte Vedra Beach, Floride",
+    "url": "https://www.pgatour.com/tournaments/2026/pga-tour-q-school-presented-by-korn-ferry/R2026088",
+    "n_francais": 2,
+    "francais": [
+     {
+      "nom": "Quentin Debove",
+      "slug": "quentin-debove"
+     },
+     {
+      "nom": "Matthieu Pavon",
+      "slug": "matthieu-pavon"
+     }
+    ]
+   }
+  ]
+ }
+}
