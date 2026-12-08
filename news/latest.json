@@ -1,133 +1,103 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1796624914,
- "publie_le": "2026-12-07T07:28:34+01:00",
+ "version": 1796711069,
+ "publie_le": "2026-12-08T07:24:29+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Dénouements du Hero World Challenge aux Bahamas et du Nedbank Golf Challenge à Sun City (dimanche) ; deux sujets de préparation de la semaine.",
+  "note": "Fenêtre élargie à la journée du lundi 7 décembre, plutôt calme au lendemain des trois tournois du week-end ; un sujet du 6 décembre est daté.",
   "news": [
    {
-    "titre": "Scheffler s'offre un troisième Hero World Challenge",
-    "texte": "Le numéro 1 mondial Scottie Scheffler a conclu son année par un 64 (-8) sans bogey à Albany, pour s'imposer à -22 avec deux coups d'avance. Il devient le premier triple vainqueur du tournoi depuis son arrivée aux Bahamas en 2016 et termine la saison avec quatre victoires.",
-    "sources": [
-     {
-      "nom": "PGA Tour (AP)",
-      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/06/round-4-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
-     },
-     {
-      "nom": "Golf Channel",
-      "url": "https://www.golfchannel.com/watch/pga-tour/scheffler-wins-third-hero-crown-after-dominant-sunday-performance"
-     }
-    ]
+    "titre": "Scheffler creuse encore l'écart au classement mondial",
+    "texte": "Sa troisième victoire au Hero World Challenge rapporte à Scottie Scheffler une trentaine de points au classement mondial. Avec une moyenne de 15,53 points, le numéro 1 mondial compte désormais plus du double de Rory McIlroy, 2e avec 7,50. L'Américain assure qu'il se sent « encore en progrès » malgré une saison 2026 sans titre majeur, qu'il juge « frustrante ».",
+    "source_nom": "The Irish Times",
+    "source_url": "https://www.irishtimes.com/sport/golf/2026/12/08/i-feel-like-im-getting-better-scottie-scheffler-extends-rankings-lead-over-rory-mcilroy/"
    },
    {
-    "titre": "Cameron Young 2e, Burns décroche",
-    "texte": "Cameron Young, numéro 3 mondial, a enchaîné 64 et 65 le week-end mais finit 2e à -20. Co-leader au départ, Sam Burns n'a rendu qu'un 72 et se partage la 3e place à -14 avec Xander Schauffele et Si Woo Kim ; Matt Fitzpatrick est 6e à -13.",
-    "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/leaderboard"
+    "titre": "Puig entre dans le top 50, Young passe 3e",
+    "texte": "Vainqueur du Nedbank Golf Challenge, David Puig gagne 27 places et entre au 50e rang mondial, seul nouveau venu du top 50. Cameron Young, 2e aux Bahamas, double Matt Fitzpatrick pour s'installer au 3e rang. Joaquin Niemann, sacré à l'Open d'Australie, remonte de la 36e à la 25e place et Ryo Hisatsune gagne 15 rangs (67e).",
+    "source_nom": "Golf Post",
+    "source_url": "https://www.golfpost.com/david-puig-jumps-into-the-top-50-as-cameron-young-takes-no-3-from-matt-fitzpatrick-888234606/"
    },
    {
-    "titre": "Tiger Woods dernier mais au bout des 72 trous",
-    "texte": "Pour son retour à la compétition, Tiger Woods a terminé par un 75 et finit 19e et dernier à +12, à 34 coups de Scheffler. L'Américain de 50 ans bouclait ses premiers 72 trous depuis le Masters 2024 et juge que son retour se fera « pièce par pièce », en citant le chipping, le putting et sa condition physique.",
-    "sources": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.com/sport/golf/articles/c6zjrw31nprgo"
-     },
-     {
-      "nom": "PGA Tour (AP)",
-      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/06/round-4-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
-     }
-    ]
-   },
-   {
-    "titre": "David Puig devance Justin Rose à Sun City",
-    "texte": "L'Espagnol David Puig a remporté le Nedbank Golf Challenge avec un dernier tour de 69 (-3), à -8, pour son deuxième titre sur le DP World Tour. Justin Rose, qui avait besoin d'un birdie au 18 pour un play-off, a fait le par et termine 2e à -7. Le Néerlandais Joost Luiten complète le podium à -6.",
-    "sources": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.com/sport/golf/articles/cmy0x1rd2yr4o"
-     },
-     {
-      "nom": "Ouest-France",
-      "url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-david-puig-simpose-au-nedbank-golf-challenge-justin-rose-a-un-coup-frederic-lacroix-11e-b350b5f4-f185-11f1-92a4-d1a3d49e8576"
-     }
-    ]
-   },
-   {
-    "titre": "Bryant craque, DeChambeau 5e",
-    "texte": "Leader au départ du dernier tour, l'Américain Davis Bryant a rendu un 74 et recule au 4e rang à -5. Bryson DeChambeau (70) et Wyndham Clark (73) se partagent la 5e place à -4, quatre coups derrière le vainqueur.",
-    "sources": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.com/sport/golf/articles/cmy0x1rd2yr4o"
-     },
-     {
-      "nom": "Sky Sports",
-      "url": "https://www.skysports.com/golf/news/13620650/dp-world-tour-david-puig-pips-justin-rose-to-nedbank-golf-challenge-win-as-bryson-dechambeau-finishes-four-back"
-     }
-    ]
-   },
-   {
-    "titre": "Lacroix 11e, meilleur Français au Nedbank",
-    "texte": "Frédéric Lacroix termine 11e à -3 après un dernier tour dans le par, juste devant Julien Guerrier, 13e à -2. Antoine Rozner (70 dimanche) est 16e au par, Adrien Saddier 46e et Martin Couvra 49e. Victor Perez a abandonné après cinq trous du dernier tour.",
-    "source_nom": "Ouest-France",
-    "source_url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-david-puig-simpose-au-nedbank-golf-challenge-justin-rose-a-un-coup-frederic-lacroix-11e-b350b5f4-f185-11f1-92a4-d1a3d49e8576"
-   },
-   {
-    "titre": "Niemann suspendu au lendemain de son sacre",
-    "texte": "Vainqueur de l'Open d'Australie dimanche, Joaquin Niemann purge immédiatement une suspension du DP World Tour pour avoir enfreint, lors de son passage au LIV, le règlement sur les tournois concurrents. Il manquera l'Open de Maurice cette semaine et le Dubai Desert Classic en janvier ; sa victoire lui rouvre toutefois deux ans de carte sur le circuit européen.",
-    "sources": [
-     {
-      "nom": "Golf Digest",
-      "url": "https://www.golfdigest.com/story/joaquin-niemann-suspended-dp-world-tour-2026"
-     },
-     {
-      "nom": "news.com.au",
-      "url": "https://www.news.com.au/sport/golf/australian-open-winner-joaquin-niemann-issued-ban-hours-after-victory/news-story/528e9052b5ea1de7053096c9a712e6ea"
-     }
-    ]
-   },
-   {
-    "titre": "Doublé des anciens du LIV en Europe",
-    "texte": "Avec Niemann à Melbourne et Puig à Sun City, deux anciens joueurs du LIV Golf ont remporté le même dimanche les deux tournois du DP World Tour. Une première vitrine pour ces joueurs en pleine réintégration sur le circuit européen après la fermeture de la ligue.",
-    "sources": [
-     {
-      "nom": "Golf Digest",
-      "url": "https://www.golfdigest.com/post/david-puig-wins-nedbank-golf-challenge-big-day-for-former-liv-golfers"
-     },
-     {
-      "nom": "Golf Monthly",
-      "url": "https://www.golfmonthly.com/news/former-liv-golfers-dominate-on-dp-world-tour-with-two-wins-in-one-day"
-     }
-    ]
-   },
-   {
-    "titre": "Rozner et Saddier attendus à Maurice",
-    "texte": "Le DP World Tour enchaîne avec l'AfrAsia Bank Mauritius Open (10-13 décembre) à Mont Choisy, co-organisé avec le Sunshine Tour. Antoine Rozner retrouve le parcours où il s'était imposé en 2022 avec un record de cinq coups d'avance ; Adrien Saddier, Jayden Schaper, tenant du titre, et Bubba Watson figurent aussi dans le champ de 156 joueurs.",
-    "sources": [
-     {
-      "nom": "DP World Tour",
-      "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/jayden-schaper-casey-jarvis-antoine-rozner-and-dean-burmester-headline-10th-anniversary-of-afrasia-bank-mauritius-open/"
-     },
-     {
-      "nom": "Golf News Net",
-      "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-afrasia-bank-mauritius-open-field-dp-world-tour-players-rankings-145835/"
-     }
-    ]
-   },
-   {
-    "titre": "Q-School du PGA Tour : finale à Sawgrass",
-    "texte": "Le dernier stade des cartes du PGA Tour se dispute du 10 au 13 décembre à Ponte Vedra Beach, sur le Dye's Valley Course et au Sawgrass Country Club. Sur 72 trous sans cut, seuls les cinq premiers obtiendront leur carte pour 2027.",
+    "titre": "Pavon et Debove jouent leur carte à Sawgrass",
+    "texte": "La finale de la Q-School du PGA Tour se dispute du 10 au 13 décembre à Ponte Vedra Beach (Floride), sur le Dye's Valley de TPC Sawgrass et au Sawgrass Country Club. Seuls les cinq premiers des 161 joueurs décrocheront une carte pour 2027. Matthieu Pavon, qui a perdu sa carte pleine à l'issue de la FedExCup Fall, et Quentin Debove figurent au départ.",
     "sources": [
      {
       "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/how-it-works/how-it-works-2026-pga-tour-q-school-presented-by-korn-ferry"
+      "url": "https://www.pgatour.com/article/news/the-first-look/2026/12/07/q-school-presented-by-korn-ferry-storylines-preview-tpc-sawgrass-dyes-valley-field-tee-times-how-to-watch"
+     },
+     {
+      "nom": "le19.golf",
+      "url": "https://le19.golf/article/open-maurice-2026-quinze-francais-pavon-debove-finale-q-school-pga-tour"
      }
     ]
+   },
+   {
+    "titre": "Une forte délégation française à l'Open de Maurice",
+    "texte": "Le DP World Tour boucle son année 2026 du 10 au 13 décembre à Mont Choisy Le Golf avec l'AfrAsia Bank Mauritius Open, co-organisé avec le Sunshine Tour. Antoine Rozner, vainqueur sur ce parcours en 2022 et 16e à Sun City dimanche, mène une quinzaine de Français, dont Adrien Saddier. Le Sud-Africain Jayden Schaper défend son titre.",
+    "sources": [
+     {
+      "nom": "DP World Tour",
+      "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/trio-of-former-champions-return-for-tenth-edition-of-afrasia-bank-mauritius-open/"
+     },
+     {
+      "nom": "le19.golf",
+      "url": "https://le19.golf/article/open-maurice-2026-quinze-francais-pavon-debove-finale-q-school-pga-tour"
+     }
+    ]
+   },
+   {
+    "titre": "Furyk et Inbee Park au Hall of Fame",
+    "texte": "Le World Golf Hall of Fame a dévoilé lundi sa promotion 2027 : Jim Furyk, Inbee Park, Dottie Pepper, l'amateur Jay Sigel (à titre posthume), l'architecte Harry Colt et le coach Butch Harmon. La cérémonie aura lieu le lundi 12 juillet 2027 à St Andrews, pendant la semaine du 155e Open.",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/07/2027-world-golf-hall-of-fame-inductees-jim-furyk-inbee-park-butch-harmon-dottie-pepper-jay-sigel-harry-colt"
+   },
+   {
+    "titre": "Tiger Woods veut « grimper à nouveau »",
+    "texte": "Dernier du Hero World Challenge, Tiger Woods n'a fixé aucune date pour son prochain tournoi, mais assure que ce retour n'est pas un one-shot : « Je veux grimper à nouveau. » L'Américain de 50 ans évoque les majeurs, les signature events et des débuts sur le PGA Tour Champions en 2027, selon la réaction de son corps.",
+    "source_nom": "USA Today",
+    "source_url": "https://www.usatoday.com/story/sports/golf/2026/12/07/tiger-woods-2027-schedule-comeback-plans-next-tournament/93128721007/"
+   },
+   {
+    "titre": "McIlroy en lice pour un deuxième trophée BBC",
+    "texte": "Rory McIlroy figure parmi les six nommés pour le titre de personnalité sportive de l'année de la BBC, qu'il avait remporté l'an dernier. Il doit cette nomination à son deuxième Masters consécutif et à un huitième Race to Dubai, record de Colin Montgomerie égalé. Le vainqueur sera désigné par le public dimanche 13 décembre.",
+    "source_nom": "SportsJoe",
+    "source_url": "https://www.sportsjoe.ie/golf/rory-mcilroy-sports-personality-year-2026-366751"
+   },
+   {
+    "titre": "(6 déc.) McIlroy songe à une pause après la Ryder Cup",
+    "texte": "À Melbourne, Rory McIlroy a confié envisager de disparaître quelques mois après la Ryder Cup de septembre 2027 à Adare Manor, pour ne revenir qu'en 2028. Il veut d'ici là concentrer sa saison sur les quatre majeurs, dont un troisième Masters de rang, et la Ryder Cup à domicile.",
+    "source_nom": "BBC Sport",
+    "source_url": "https://www.bbc.com/sport/golf/articles/cxyvd9zp5eqyo"
+   },
+   {
+    "titre": "Scheffler en tête d'affiche de l'American Express",
+    "texte": "Tenant du titre, Scottie Scheffler fait partie des premiers engagés de l'American Express 2027, avec Wyndham Clark, Collin Morikawa, Max Homa ou Ben Griffin. Le tournoi californien ouvrira la saison du PGA Tour pour la première fois depuis 1985.",
+    "source_nom": "KESQ",
+    "source_url": "https://kesq.com/news/2026/12/07/world-no-1-scottie-scheffler-to-headline-2027-american-express/"
+   },
+   {
+    "titre": "LIV Golf : toujours ni accord ni liquidation",
+    "texte": "Aucun accord ni demande de conversion en Chapter 7 n'a été déposé après l'échéance du 4 décembre dans la faillite de LIV Golf. Le plan en cours rembourse d'abord le prêt d'environ 495 millions de dollars du PIF, tandis que les créanciers non garantis, dont des joueurs, se partageraient 2 millions. Les votes sont attendus pour le 28 décembre, avant l'audience de confirmation du 7 janvier.",
+    "sources": [
+     {
+      "nom": "ElevenFlo",
+      "url": "https://elevenflo.com/cases/liv-golf-new-jersey-llc-19314/analysis"
+     },
+     {
+      "nom": "Vivasport",
+      "url": "https://vivasport.com/golf/stories/liv-golf-creditors-offered-just-2m-proposed-wind-down"
+     }
+    ]
+   },
+   {
+    "titre": "Nordqvist en tête des retraites LPGA 2026",
+    "texte": "Golfweek dresse la liste des joueuses qui ont quitté le LPGA cette saison : la Suédoise Anna Nordqvist, triple gagnante en majeur et capitaine victorieuse de la Solheim Cup, la Finlandaise Matilda Castren, la Malaisienne Kelly Tan et l'Américaine Annie Park, désormais entraîneuse.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/07/list-of-lpga-players-who-retired-in-2026-includes-3-time-major-winner/93132638007/"
    }
   ],
-  "maj": "2026-12-07T07:28:34+01:00"
+  "maj": "2026-12-08T07:24:29+01:00"
  }
 }
