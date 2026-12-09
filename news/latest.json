@@ -1,103 +1,91 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1796711069,
- "publie_le": "2026-12-08T07:24:29+01:00",
+ "version": 1796797439,
+ "publie_le": "2026-12-09T07:23:59+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie à la journée du lundi 7 décembre, plutôt calme au lendemain des trois tournois du week-end ; un sujet du 6 décembre est daté.",
+  "note": "Fenêtre élargie à la journée du mardi 8 décembre, calme à la veille de l'Open de Maurice, de la Q-School du PGA Tour et du Grant Thornton Invitational ; les sujets plus anciens sont datés.",
   "news": [
    {
-    "titre": "Scheffler creuse encore l'écart au classement mondial",
-    "texte": "Sa troisième victoire au Hero World Challenge rapporte à Scottie Scheffler une trentaine de points au classement mondial. Avec une moyenne de 15,53 points, le numéro 1 mondial compte désormais plus du double de Rory McIlroy, 2e avec 7,50. L'Américain assure qu'il se sent « encore en progrès » malgré une saison 2026 sans titre majeur, qu'il juge « frustrante ».",
-    "source_nom": "The Irish Times",
-    "source_url": "https://www.irishtimes.com/sport/golf/2026/12/08/i-feel-like-im-getting-better-scottie-scheffler-extends-rankings-lead-over-rory-mcilroy/"
+    "titre": "Team Cup : Lowry et Molinari dévoilent leurs équipes",
+    "texte": "Les capitaines-joueurs Shane Lowry (Grande-Bretagne et Irlande) et Francesco Molinari (Europe continentale) ont annoncé leurs équipes pour la Team Cup, du 15 au 17 janvier à Abu Dhabi, en concertation avec Luke Donald. Tommy Fleetwood, Tyrrell Hatton et Aaron Rai, vainqueur du PGA Championship, défendront le titre côté britannique. En face, Viktor Hovland, Eugenio Chacarra, Nicolai Højgaard et David Puig figurent dans l'équipe continentale, sans Français.",
+    "source_nom": "Sky Sports",
+    "source_url": "https://www.skysports.com/golf/news/13621625/ryder-cup-stars-named-in-2027-team-cup-squad-as-shane-lowry-and-francesco-molinari-captain-europe-vs-gb-and-i-warm-up-event"
    },
    {
-    "titre": "Puig entre dans le top 50, Young passe 3e",
-    "texte": "Vainqueur du Nedbank Golf Challenge, David Puig gagne 27 places et entre au 50e rang mondial, seul nouveau venu du top 50. Cameron Young, 2e aux Bahamas, double Matt Fitzpatrick pour s'installer au 3e rang. Joaquin Niemann, sacré à l'Open d'Australie, remonte de la 36e à la 25e place et Ryo Hisatsune gagne 15 rangs (67e).",
-    "source_nom": "Golf Post",
-    "source_url": "https://www.golfpost.com/david-puig-jumps-into-the-top-50-as-cameron-young-takes-no-3-from-matt-fitzpatrick-888234606/"
+    "titre": "WTGL : Atlanta Drive file en demi-finales",
+    "texte": "Menée par Minjee Lee et Charley Hull, l'équipe d'Atlanta Drive a écrasé New York GC 11-2 mardi soir au SoFi Center de Palm Beach Gardens. Après avoir été menée 2-0, elle a enchaîné onze points sans réponse, Hull et Nataliya Guseva remportant leurs deux trous en simple face à Yana Wilson et Lydia Ko. Atlanta rejoint Motor City en demi-finales, programmées les 20 et 21 décembre.",
+    "source_nom": "Philstar",
+    "source_url": "https://www.philstar.com/sports/2026/12/09/2575685/atlanta-drive-dominates-new-york-gc-enter-wtgl-playoffs"
    },
    {
-    "titre": "Pavon et Debove jouent leur carte à Sawgrass",
-    "texte": "La finale de la Q-School du PGA Tour se dispute du 10 au 13 décembre à Ponte Vedra Beach (Floride), sur le Dye's Valley de TPC Sawgrass et au Sawgrass Country Club. Seuls les cinq premiers des 161 joueurs décrocheront une carte pour 2027. Matthieu Pavon, qui a perdu sa carte pleine à l'issue de la FedExCup Fall, et Quentin Debove figurent au départ.",
+    "titre": "Le John Deere Classic bascule en Challenger Series",
+    "texte": "Le John Deere Classic fera partie de la PGA Tour Challenger Series à partir de 2028, dans le cadre du nouveau modèle de compétition du circuit américain. Cette deuxième division comptera 20 tournois et les 20 premiers de la saison monteront dans la Championship Series l'année suivante. L'épreuve de Silvis (Illinois) sera l'un des sept tournois de cette série diffusés sur une chaîne nationale.",
     "sources": [
      {
       "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/the-first-look/2026/12/07/q-school-presented-by-korn-ferry-storylines-preview-tpc-sawgrass-dyes-valley-field-tee-times-how-to-watch"
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/08/john-deere-classic-to-join-pga-tour-challenger-series-in-2028"
      },
      {
-      "nom": "le19.golf",
-      "url": "https://le19.golf/article/open-maurice-2026-quinze-francais-pavon-debove-finale-q-school-pga-tour"
+      "nom": "Golf Digest",
+      "url": "https://www.golfdigest.com/post/john-deere-classic-2028-series"
      }
     ]
    },
    {
-    "titre": "Une forte délégation française à l'Open de Maurice",
-    "texte": "Le DP World Tour boucle son année 2026 du 10 au 13 décembre à Mont Choisy Le Golf avec l'AfrAsia Bank Mauritius Open, co-organisé avec le Sunshine Tour. Antoine Rozner, vainqueur sur ce parcours en 2022 et 16e à Sun City dimanche, mène une quinzaine de Français, dont Adrien Saddier. Le Sud-Africain Jayden Schaper défend son titre.",
+    "titre": "Q-School : 161 joueurs pour cinq cartes",
+    "texte": "La finale de la Q-School du PGA Tour démarre jeudi à Ponte Vedra Beach, sur le Dye's Valley (par 70) et au Sawgrass Country Club (par 70). Les cinq premiers obtiendront leur carte pour 2027 et les 40 suivants un statut sur le Korn Ferry Tour. Parmi les noms à suivre : Luke Clanton, ancien prodige amateur en quête d'un retour, et William Love, seul rescapé des 677 inscrits au pré-qualificatif. La pluie est attendue pour le premier tour.",
     "sources": [
      {
-      "nom": "DP World Tour",
-      "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/trio-of-former-champions-return-for-tenth-edition-of-afrasia-bank-mauritius-open/"
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/needtoknow/2026/12/08/the-five-names-to-know-heading-to-pga-tour-q-school-presented-by-korn-ferry-dyes-valley-sawgrass-country-club"
      },
      {
-      "nom": "le19.golf",
-      "url": "https://le19.golf/article/open-maurice-2026-quinze-francais-pavon-debove-finale-q-school-pga-tour"
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/08/pga-tour-q-school-presented-by-korn-ferry-facts-and-figures-dyes-valley-course-ponte-vedra-beach-florida-2026"
      }
     ]
    },
    {
-    "titre": "Furyk et Inbee Park au Hall of Fame",
-    "texte": "Le World Golf Hall of Fame a dévoilé lundi sa promotion 2027 : Jim Furyk, Inbee Park, Dottie Pepper, l'amateur Jay Sigel (à titre posthume), l'architecte Harry Colt et le coach Butch Harmon. La cérémonie aura lieu le lundi 12 juillet 2027 à St Andrews, pendant la semaine du 155e Open.",
-    "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/07/2027-world-golf-hall-of-fame-inductees-jim-furyk-inbee-park-butch-harmon-dottie-pepper-jay-sigel-harry-colt"
+    "titre": "Bubba Watson découvre l'île Maurice",
+    "texte": "Double vainqueur du Masters, Bubba Watson dispute cette semaine pour la première fois l'AfrAsia Bank Mauritius Open, dernier tournoi de l'année du DP World Tour, du 10 au 13 décembre. L'Américain a partagé mardi la conférence de presse avec Antoine Rozner, vainqueur ici en 2022, et le tenant du titre Jayden Schaper. Le tournoi fête sa dixième édition.",
+    "source_nom": "Business Day",
+    "source_url": "https://www.businessday.co.za/sport/golf/2026-12-08-watsons-dodo-joke-and-pink-pigeon-love-set-the-tone-for-mauritius-debut/"
    },
    {
-    "titre": "Tiger Woods veut « grimper à nouveau »",
-    "texte": "Dernier du Hero World Challenge, Tiger Woods n'a fixé aucune date pour son prochain tournoi, mais assure que ce retour n'est pas un one-shot : « Je veux grimper à nouveau. » L'Américain de 50 ans évoque les majeurs, les signature events et des débuts sur le PGA Tour Champions en 2027, selon la réaction de son corps.",
-    "source_nom": "USA Today",
-    "source_url": "https://www.usatoday.com/story/sports/golf/2026/12/07/tiger-woods-2027-schedule-comeback-plans-next-tournament/93128721007/"
-   },
-   {
-    "titre": "McIlroy en lice pour un deuxième trophée BBC",
-    "texte": "Rory McIlroy figure parmi les six nommés pour le titre de personnalité sportive de l'année de la BBC, qu'il avait remporté l'an dernier. Il doit cette nomination à son deuxième Masters consécutif et à un huitième Race to Dubai, record de Colin Montgomerie égalé. Le vainqueur sera désigné par le public dimanche 13 décembre.",
-    "source_nom": "SportsJoe",
-    "source_url": "https://www.sportsjoe.ie/golf/rory-mcilroy-sports-personality-year-2026-366751"
-   },
-   {
-    "titre": "(6 déc.) McIlroy songe à une pause après la Ryder Cup",
-    "texte": "À Melbourne, Rory McIlroy a confié envisager de disparaître quelques mois après la Ryder Cup de septembre 2027 à Adare Manor, pour ne revenir qu'en 2028. Il veut d'ici là concentrer sa saison sur les quatre majeurs, dont un troisième Masters de rang, et la Ryder Cup à domicile.",
-    "source_nom": "BBC Sport",
-    "source_url": "https://www.bbc.com/sport/golf/articles/cxyvd9zp5eqyo"
-   },
-   {
-    "titre": "Scheffler en tête d'affiche de l'American Express",
-    "texte": "Tenant du titre, Scottie Scheffler fait partie des premiers engagés de l'American Express 2027, avec Wyndham Clark, Collin Morikawa, Max Homa ou Ben Griffin. Le tournoi californien ouvrira la saison du PGA Tour pour la première fois depuis 1985.",
-    "source_nom": "KESQ",
-    "source_url": "https://kesq.com/news/2026/12/07/world-no-1-scottie-scheffler-to-headline-2027-american-express/"
-   },
-   {
-    "titre": "LIV Golf : toujours ni accord ni liquidation",
-    "texte": "Aucun accord ni demande de conversion en Chapter 7 n'a été déposé après l'échéance du 4 décembre dans la faillite de LIV Golf. Le plan en cours rembourse d'abord le prêt d'environ 495 millions de dollars du PIF, tandis que les créanciers non garantis, dont des joueurs, se partageraient 2 millions. Les votes sont attendus pour le 28 décembre, avant l'audience de confirmation du 7 janvier.",
-    "sources": [
-     {
-      "nom": "ElevenFlo",
-      "url": "https://elevenflo.com/cases/liv-golf-new-jersey-llc-19314/analysis"
-     },
-     {
-      "nom": "Vivasport",
-      "url": "https://vivasport.com/golf/stories/liv-golf-creditors-offered-just-2m-proposed-wind-down"
-     }
-    ]
-   },
-   {
-    "titre": "Nordqvist en tête des retraites LPGA 2026",
-    "texte": "Golfweek dresse la liste des joueuses qui ont quitté le LPGA cette saison : la Suédoise Anna Nordqvist, triple gagnante en majeur et capitaine victorieuse de la Solheim Cup, la Finlandaise Matilda Castren, la Malaisienne Kelly Tan et l'Américaine Annie Park, désormais entraîneuse.",
+    "titre": "(6 déc.) Niemann suspendu à Maurice et à Dubaï",
+    "texte": "Redevenu membre du DP World Tour grâce à sa victoire à l'Open d'Australie, Joaquin Niemann doit purger une suspension liée à ses participations au LIV Golf, qu'il n'avait pas effectuée avant de perdre son statut en 2025. Le Chilien manquera l'Open de Maurice cette semaine puis le Hero Dubai Desert Classic (21-24 janvier). Il prévoit un programme complet en Europe en 2027.",
     "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/07/list-of-lpga-players-who-retired-in-2026-includes-3-time-major-winner/93132638007/"
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/dpworldtour/2026/12/06/dp-world-tour-suspends-joaquin-niemann/93119934007/"
+   },
+   {
+    "titre": "LIV Golf : cap sur la liquidation",
+    "texte": "Aucun accord n'a été déposé avant l'échéance du 4 décembre, et le circuit dissident reste sur la voie d'une liquidation ordonnée. Le plan soumis au tribunal du New Jersey prévoit seulement 2 millions de dollars, financés par le PIF, pour les créanciers non garantis, dont le comité estime que le texte ne profite qu'aux dirigeants et au fonds saoudien. Ces créanciers ont jusqu'au 28 décembre pour voter.",
+    "sources": [
+     {
+      "nom": "Zawaya24",
+      "url": "https://zawaya24.com/en/liv-golf-shut-down-rescue-deal-fails/"
+     },
+     {
+      "nom": "Tribunal des faillites du New Jersey (Omni)",
+      "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47610/53cdf991-9014-429e-8e22-afa78ec48858_LIV_Solicitation_Procedures.pdf"
+     }
+    ]
+   },
+   {
+    "titre": "TaylorMade proche d'être revendu",
+    "texte": "Le fonds coréen Centroid a accepté de céder TaylorMade à Entrada Partners et à un groupe mené par Dave Checketts pour 2,85 milliards de dollars, selon la presse économique coréenne. Mais F&F, qui avait financé près de la moitié du rachat de 2021, conteste la vente et disposerait de deux semaines pour s'aligner sur l'offre.",
+    "source_nom": "Golf Digest",
+    "source_url": "https://www.golfdigest.com/post/taylormade-could-have-new-owners--again--"
+   },
+   {
+    "titre": "(4 déc.) Korda, Ko et Thompson au Grant Thornton",
+    "texte": "Seize équipes mixtes PGA Tour-LPGA disputent du 11 au 13 décembre le Grant Thornton Invitational à Tiburón (Naples, Floride), avec une dotation de 4,1 millions de dollars. Nelly Korda fait équipe avec Michael Brennan, Lydia Ko avec Blades Brown, Lexi Thompson avec Harris English et Lottie Woad avec Alex Fitzpatrick. Lauren Coughlin et Andrew Novak défendent leur titre, sur trois formules différentes : scramble, foursome et four-ball modifié.",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/article/news/inside-the-field/2026/12/04/grant-thornton-invitational-2026-final-teams-announced"
    }
   ],
-  "maj": "2026-12-08T07:24:29+01:00"
+  "maj": "2026-12-09T07:23:59+01:00"
  }
 }
