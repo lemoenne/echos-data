@@ -1,19 +1,19 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1796970681,
- "publie_le": "2026-12-11T07:31:21+01:00",
+ "version": 1797057023,
+ "publie_le": "2026-12-12T07:30:23+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre légèrement élargie à la journée du jeudi 10 décembre pour intégrer les résultats du premier tour à l'île Maurice, en Floride et au Maroc, ainsi que la fin de l'Open d'Égypte ; les sujets plus anciens sont datés.",
+  "note": "Fenêtre légèrement élargie à la journée du vendredi 11 décembre pour intégrer les résultats du deuxième tour à l'île Maurice et en Floride ; les sujets plus anciens sont datés.",
   "news": [
    {
-    "titre": "Maurice : un podium 100 % français après un tour",
-    "texte": "Julien Sale et Oihan Guillamoundeguy partagent la tête de l'AfrAsia Bank Mauritius Open après le premier tour, avec deux cartes de 63 (-9) à Mont Choisy, à un coup du record du parcours. Sale a terminé par un eagle, Guillamoundeguy a signé un tour sans bogey. Leur compatriote Maxence Giboudot est seul 3e avec un 64 (-8), malgré un double bogey au 5.",
+    "titre": "Maurice : Guillamoundeguy seul en tête à mi-parcours",
+    "texte": "Oihan Guillamoundeguy a ajouté un 66 (-6) à son 63 d'ouverture pour prendre seul la tête de l'AfrAsia Bank Mauritius Open à -15. Le Landais de 22 ans a lancé sa journée par deux birdies sur des approches au wedge à moins d'un mètre, avant de concéder deux bogeys au 16 et au 17 puis de se reprendre au 18. Il mènera un week-end sur le DP World Tour pour la première fois, avec deux coups d'avance sur Julien Sale et le Sud-Africain George Coetzee.",
     "sources": [
      {
       "nom": "DP World Tour",
-      "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/sale-and-guillamoundeguy-share-first-round-lead-in-mauritius/"
+      "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/oihan-guillamoundeguy-excited-to-be-in-new-position-as-he-takes-two-shot-lead-into-mauritius-weekend/"
      },
      {
       "nom": "ffgolf",
@@ -22,12 +22,26 @@
     ]
    },
    {
-    "titre": "Maurice : Guerrier, Langasque et Couvra bien placés",
-    "texte": "Derrière le trio de tête, Julien Guerrier occupe la 9e place avec un 66 (-6), grâce à un birdie au 18. Romain Langasque est 14e après un 67 (-5) et Martin Couvra 22e avec un 68 (-4), lancé par un eagle au 5. Cinq des quatorze Français engagés figurent ainsi dans le top 15 de ce dernier tournoi de l'année civile sur le circuit européen.",
+    "titre": "Maurice : Sale 2e, Giboudot 4e avec un trou-en-un",
+    "texte": "Julien Sale, vainqueur cette année du Grand Final du HotelPlanner Tour, a rendu un 68 (-4) avec un eagle au 7 et pointe 2e à -13. Maxence Giboudot a signé le même score, agrémenté d'un trou-en-un au 15 récompensé par cinq ans de vacances offertes, et se retrouve 4e à -12 avec Hennie Du Plessis. Trois Français figurent ainsi dans le top 5 avant le week-end.",
     "sources": [
      {
-      "nom": "Golf Planète",
-      "url": "https://www.golfplanete.com/actualites/julien-sale-et-oihan-guillamoundeguy-frappent-tres-fort-giboudot-les-suit-superbe-entame-francaise-a-lile-maurice/"
+      "nom": "ffgolf",
+      "url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
+     },
+     {
+      "nom": "Golf Post",
+      "url": "https://www.golfpost.com/mauritius-open-guillamoundeguy-leads-by-two-at-halfway-888234688/"
+     }
+    ]
+   },
+   {
+    "titre": "Maurice : Langasque et Guerrier 12e",
+    "texte": "Romain Langasque (67-68) et Julien Guerrier (66-69) sont 12e à -9, à six coups de la tête. Martin Couvra, Alexander Levy, Adrien Saddier et Pierre Viallaneix suivent à -7, tandis que Tom Vaillant est à -4 après un 66 vendredi.",
+    "sources": [
+     {
+      "nom": "AP / WTOP",
+      "url": "https://wtop.com/sports/2026/12/afrasia-bank-mauritius-open-scores-2/"
      },
      {
       "nom": "ffgolf",
@@ -36,96 +50,80 @@
     ]
    },
    {
-    "titre": "Q-School : Pavon 14e, Debove 73e",
-    "texte": "Matthieu Pavon a bien lancé la finale de la Q-School du PGA Tour avec un 67 (-3) sur le Dye's Valley Course. Le Bordelais est 14e, à trois coups des leaders et à deux longueurs du top 5, seul synonyme de carte complète pour 2027. Quentin Debove, auteur d'un 70 dans le par sur le même parcours, est 73e après un aller à +1 et un retour sans faute.",
+    "titre": "Q-School : Debove remonte 25e, Pavon recule 37e",
+    "texte": "Quentin Debove a rendu un 67 (-3) vendredi et gagne une cinquantaine de places pour pointer 25e à -3 à mi-parcours de la finale des cartes du PGA Tour. Matthieu Pavon, 14e la veille, n'a pas fait mieux que 71 (+1) au Sawgrass Country Club et se retrouve 37e à -2. Les deux Français sont respectivement à trois et quatre coups de la ligne des cinq cartes, fixée pour l'instant à -6.",
     "sources": [
      {
       "nom": "Golf Planète",
-      "url": "https://www.golfplanete.com/actualites/matthieu-pavon-aux-avant-postes-a-lissue-du-premier-tour-des-pga-tour-q-school-quentin-debove-en-retrait/"
+      "url": "https://www.golfplanete.com/tag/qschool/"
+     },
+     {
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/11/round-2-pga-tour-q-school-recap-2027-cards-top-five-korn-ferry-tour-bubble-notables-tpc-sawgrass-dyes-valley-course"
      }
     ]
    },
    {
-    "titre": "Q-School : trois leaders à -6 en Floride",
-    "texte": "Travis Trace et John Pak, avec des 64 au Sawgrass Country Club, et le Belge Adrien Dumont de Chassart, auteur du même score au Dye's Valley, partagent la tête après le premier tour. Dumont de Chassart, résident de Ponte Vedra Beach, a commencé par un eagle au 10 malgré un double bogey au 17. Noah Goodwin, Charlie Crockett et Luke Potter suivent à -5, tandis que Chris Kirk est 145e après un 74.",
+    "titre": "Q-School : Riley et Trace devant, Burgoon signe un trou-en-un",
+    "texte": "Davis Riley, double vainqueur sur le PGA Tour, et Travis Trace, enfant de Jacksonville, partagent la tête à -8 après 36 trous, devant Rico Hoey (-7). Six joueurs, dont le Belge Adrien Dumont de Chassart, sont 4e à -6. Bronson Burgoon, pour son premier tournoi depuis une opération du poignet en mai, a réussi un trou-en-un au 11 du Dye's Valley et n'est qu'à un coup du top 5.",
     "sources": [
      {
       "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/10/round-1-pga-tour-q-school-2027-cards-top-five-korn-ferry-tour-bubble-notables-tpc-sawgrass-dyes-valley-course"
-     },
-     {
-      "nom": "Golf Planète",
-      "url": "https://www.golfplanete.com/actualites/matthieu-pavon-aux-avant-postes-a-lissue-du-premier-tour-des-pga-tour-q-school-quentin-debove-en-retrait/"
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/11/round-2-pga-tour-q-school-recap-2027-cards-top-five-korn-ferry-tour-bubble-notables-tpc-sawgrass-dyes-valley-course"
      }
     ]
    },
    {
-    "titre": "Open d'Égypte : Amat termine 2e derrière Foley",
-    "texte": "Le Suisse Robert Foley a remporté l'Open d'Égypte, sur le Mena Golf Tour, en s'imposant de bout en bout à -16 après un dernier tour en 68 à Madinaty. Bastien Amat finit 2e à -13, également avec un 68, et a scellé sa place avec un birdie au 17. L'Irlandais Alex Maguire est 3e grâce à un 61 final ; Robin Roussel (13e, -8) et Pierre Pineau (16e, -7) terminent dans le top 20.",
+    "titre": "Grant Thornton : deux équipes à 58 en scramble",
+    "texte": "Jackson Koivun et Kiara Romero, amis d'enfance, ont terminé par sept birdies consécutifs pour un 58 (-14) lors du premier tour du Grant Thornton Invitational, l'épreuve mixte PGA Tour-LPGA de Naples. Jacob Bridgeman et Esther Henseleit ont réussi la même série pour les rejoindre. Nelly Korda et Michael Brennan font partie des cinq équipes à 59 ; le format passe au foursome samedi.",
     "sources": [
      {
-      "nom": "ffgolf",
-      "url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
-     },
-     {
-      "nom": "Golf, by TourMiss",
-      "url": "https://www.golfbytourmiss.com/2026/12/foley-has-swiss-flag-flying-high-as-frenchman-amat-runner-up-irelands-maguire-third-in-egyptian-open/"
+      "nom": "PGA Tour (AP)",
+      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/11/round-1-grant-thornton-invitational-scramble-recap-mixed-team-event-michael-brennan-nelly-korda-blades-brown-lydia-ko-tiburon-golf-club"
      }
     ]
    },
    {
-    "titre": "Cartes du LET : Bouvet meilleure Française au Maroc",
-    "texte": "Dix Françaises disputent depuis jeudi la première étape des cartes du Ladies European Tour, réparties sur quatre parcours autour de Marrakech. Au soir du premier tour, Vanessa Bouvet, à Samanah, est la mieux placée des Bleues, en 10e position. Les qualifiées de cette épreuve en trois tours rejoindront la finale, prévue du 16 au 20 décembre, toujours au Maroc.",
+    "titre": "LIV : le PIF porterait son offre aux créanciers à 30 millions",
+    "texte": "Selon des informations relayées vendredi, le fonds souverain saoudien PIF a relevé de 2 à 30 millions de dollars la somme proposée aux créanciers non garantis de LIV Golf, en faillite. Ces créanciers, parmi lesquels d'anciens joueurs et des fournisseurs britanniques impayés, réclameraient environ 550 millions de dollars.",
+    "sources": [
+     {
+      "nom": "Reuters",
+      "url": "https://www.reuters.com/sports/golf/report-pif-ups-liv-golf-bankruptcy-settlement-offer-2m-30m--flm-2026-12-11/"
+     },
+     {
+      "nom": "GolfMagic",
+      "url": "https://www.golfmagic.com/tour/liv-golf/pif-boosts-liv-golf-bankruptcy-payout-2m-30m-report"
+     }
+    ]
+   },
+   {
+    "titre": "McIlroy reçoit le trophée de l'AGW pour la 7e fois",
+    "texte": "Rory McIlroy a été désigné lauréat du trophée de l'Association of Golf Writers pour 2026, un record porté à sept distinctions et une troisième d'affilée. Le Nord-Irlandais a conservé cette année sa veste verte au Masters et remporté une huitième Race to Dubai, égalant Colin Montgomerie.",
+    "source_nom": "GolfMagic",
+    "source_url": "https://www.golfmagic.com/tour/pga-tour/rory-mcilroys-incredibly-special-2026-capped-record-seventh-honour"
+   },
+   {
+    "titre": "Japon : Jeong Han-mil remporte les cartes du JGTO",
+    "texte": "Le Coréen Jeong Han-mil, 35 ans, a terminé premier de la finale des cartes du circuit japonais à -14, après avoir mené les quatre tours au Chiba Isumi. Il devance de deux coups le jeune Japonais Mao Matsuyama et obtient une carte complète pour 2027, saison où le circuit sera rebaptisé J-Tour.",
+    "sources": [
+     {
+      "nom": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/sports/2026/12/11/jeong-han-mil-tops-japan-tour-qualifier-secures-full-2027"
+     },
+     {
+      "nom": "Nikkan Sports",
+      "url": "https://www.nikkansports.com/sports/golf/news/202612110001710.html"
+     }
+    ]
+   },
+   {
+    "titre": "(10 déc.) ffgolf et Muséum : dix ans pour la biodiversité",
+    "texte": "La ffgolf et le Muséum national d'Histoire naturelle ont fêté au Jardin des Plantes les dix ans de leur partenariat sur la biodiversité dans les golfs français. Né de cette collaboration en 2018, le label Golf pour la biodiversité réunit aujourd'hui près de 250 golfs, soit plus du tiers des clubs français.",
     "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
-   },
-   {
-    "titre": "Japon : la lycéenne Miyu Shimizu en tête chez les rookies",
-    "texte": "À la JLPGA Rookie Tournament (Kaga Electronics Cup), réservée aux nouvelles professionnelles, la lycéenne de 17 ans Miyu Shimizu a pris seule la tête après deux tours, à -8, grâce à un 67 sans bogey jeudi sous la pluie au Great Island Club, dans la préfecture de Chiba. Anna Iwanaga et Seara Ito sont 2e à -5. Shimizu vise le premier succès d'une lycéenne encore en cours de scolarité depuis l'ouverture du test professionnel aux lycéennes en 2019.",
-    "source_nom": "Golf Digest Online",
-    "source_url": "https://news.golfdigest.co.jp/news/results/jlpga/article/197920/1/"
-   },
-   {
-    "titre": "Jon Rahm sera à Dubaï en janvier",
-    "texte": "Jon Rahm disputera le Hero Dubai Desert Classic 2027, du 21 au 24 janvier à l'Emirates Golf Club, sa deuxième participation à l'épreuve. Le double vainqueur de Majeur, 6e mondial, y retrouvera notamment Rory McIlroy, Ryan Fox et Viktor Hovland. Il reste sur une victoire à l'Abu Dhabi Championship en novembre, son 11e titre sur le DP World Tour.",
-    "source_nom": "DP World Tour",
-    "source_url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/two-time-major-champion-jon-rahm-confirmed-for-2027-hero-dubai-desert-classic/"
-   },
-   {
-    "titre": "Distances : Tiger Woods veut agir sur les clubs",
-    "texte": "Dans un entretien à Golfweek, Tiger Woods estime que le golf a « laissé passer le bon moment » pour intervenir sur la balle afin de limiter les distances. Il suggère de fixer un plafond de vitesse pour le matériel. L'USGA et le R&A ont repoussé à 2030 l'entrée en vigueur de la nouvelle réglementation sur les distances, tout en étudiant des mesures supplémentaires sur les balles et les drivers.",
-    "sources": [
-     {
-      "nom": "Golf Planète",
-      "url": "https://www.golfplanete.com/actualites/distances-tiger-woods-veut-deplacer-le-debat-sur-les-clubs/"
-     },
-     {
-      "nom": "GOLF.com",
-      "url": "https://golf.com/news/tiger-woods-calls-for-new-rules-combat-distance/"
-     }
-    ]
-   },
-   {
-    "titre": "Troon, dont McIlroy est actionnaire, vendu près de 2 milliards",
-    "texte": "Selon le Wall Street Journal, le fonds Clearlake Capital a trouvé un accord pour racheter Troon, l'un des premiers gestionnaires de parcours au monde avec environ 630 sites, dans une opération valorisant l'entreprise à près de 2 milliards de dollars. Rory McIlroy, actionnaire minoritaire via son fonds Symphony Ventures, entend conserver sa participation. Ni Troon ni Clearlake n'avaient officialisé l'opération lors des premières publications.",
-    "sources": [
-     {
-      "nom": "Golf Planète",
-      "url": "https://www.golfplanete.com/actualites/rory-mcilroy-un-beau-geste-en-australie-et-une-belle-affaire-en-perspective/"
-     },
-     {
-      "nom": "MyGolfSpy",
-      "url": "https://mygolfspy.com/news-opinion/clearlake-buys-troon-golf-for-2-billion-golfs-pe-merry-go-round-keeps-spinning/"
-     }
-    ]
-   },
-   {
-    "titre": "Maurice : le youtubeur Peter Finch démarre par un 75",
-    "texte": "Invité par le sponsor à l'AfrAsia Bank Mauritius Open, le créateur de contenus Peter Finch a rendu un 75 (+3) lors du premier tour, après un aller en 40. Il pointe à la 146e place, à douze coups de la tête. Sur Instagram, il a décrit « le moment le plus inconfortable » qu'il ait vécu sur un parcours.",
-    "source_nom": "GOLF.com",
-    "source_url": "https://golf.com/news/youtuber-controversial-tour-invite-reality/"
+    "source_url": "https://www.ffgolf.org/transition-ecologique/toute-l-actualite/golf-et-biodiversite-la-ffgolf-et-le-museum-celebrent-dix-ans-de-partenariat"
    }
   ],
-  "maj": "2026-12-11T07:31:21+01:00"
+  "maj": "2026-12-12T07:30:23+01:00"
  }
 }
