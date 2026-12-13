@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "gains",
- "version": 1796917102,
- "publie_le": "2026-12-10T16:38:22+01:00",
+ "version": 1797167848,
+ "publie_le": "2026-12-13T14:17:28+01:00",
  "edition": {
   "schema_gains": 1,
   "updates": [
@@ -3321,6 +3321,193 @@
       "gain": 0.0,
       "total": 140,
       "par": 0
+     }
+    ]
+   },
+   {
+    "id": "dpwt-2027-2027103-r1",
+    "mode": "ajout",
+    "epreuve": {
+     "id": 900105,
+     "slug": "afrasia-bank-mauritius-open-2027",
+     "nom": "AfrAsia Bank Mauritius Open",
+     "circuit": "DP World Tour",
+     "deb": "2026-12-10",
+     "fin": "2026-12-13",
+     "fin_connue": 1,
+     "saison": 2027,
+     "lieu": "Mont Choisy Le Golf, Grand Baie, Mauritius",
+     "sched": 4,
+     "live": 1
+    },
+    "resultats": [
+     {
+      "slug": "julien-sale",
+      "t1": 63,
+      "t2": 68,
+      "t3": 71,
+      "t4": 66,
+      "statut": "c",
+      "cl": 1,
+      "gain": 236579.56,
+      "total": 268,
+      "par": -20
+     },
+     {
+      "slug": "oihan-guillamoundeguy",
+      "t1": 63,
+      "t2": 66,
+      "t3": 71,
+      "t4": 73,
+      "statut": "c",
+      "cl": 6,
+      "gain": 45228.45,
+      "total": 273,
+      "par": -15
+     },
+     {
+      "slug": "maxence-giboudot",
+      "t1": 64,
+      "t2": 68,
+      "t3": 74,
+      "t4": 69,
+      "statut": "c",
+      "cl": 10,
+      "gain": 22492.45,
+      "total": 275,
+      "par": -13
+     },
+     {
+      "slug": "tom-vaillant",
+      "t1": 74,
+      "t2": 66,
+      "t3": 68,
+      "t4": 68,
+      "statut": "c",
+      "cl": 18,
+      "gain": 16514.18,
+      "total": 276,
+      "par": -12
+     },
+     {
+      "slug": "romain-langasque",
+      "t1": 67,
+      "t2": 68,
+      "t3": 73,
+      "t4": 69,
+      "statut": "c",
+      "cl": 24,
+      "gain": 14264.36,
+      "total": 277,
+      "par": -11
+     },
+     {
+      "slug": "martin-couvra",
+      "t1": 68,
+      "t2": 69,
+      "t3": 71,
+      "t4": 71,
+      "statut": "c",
+      "cl": 34,
+      "gain": 9370.41,
+      "total": 279,
+      "par": -9
+     },
+     {
+      "slug": "julien-guerrier",
+      "t1": 66,
+      "t2": 69,
+      "t3": 71,
+      "t4": 73,
+      "statut": "c",
+      "cl": 34,
+      "gain": 9370.41,
+      "total": 279,
+      "par": -9
+     },
+     {
+      "slug": "alexander-levy",
+      "t1": 70,
+      "t2": 67,
+      "t3": 74,
+      "t4": 68,
+      "statut": "c",
+      "cl": 34,
+      "gain": 9370.41,
+      "total": 279,
+      "par": -9
+     },
+     {
+      "slug": "pierre-viallaneix",
+      "t1": 69,
+      "t2": 68,
+      "t3": 74,
+      "t4": 68,
+      "statut": "c",
+      "cl": 34,
+      "gain": 9370.41,
+      "total": 279,
+      "par": -9
+     },
+     {
+      "slug": "adrien-saddier",
+      "t1": 71,
+      "t2": 66,
+      "t3": 74,
+      "t4": 74,
+      "statut": "c",
+      "cl": 54,
+      "gain": 4592.43,
+      "total": 285,
+      "par": -3
+     },
+     {
+      "slug": "antoine-rozner",
+      "t1": 70,
+      "t2": 73,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 143,
+      "par": -1
+     },
+     {
+      "slug": "benjamin-kedochim",
+      "t1": 70,
+      "t2": 74,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 144,
+      "par": 0
+     },
+     {
+      "slug": "david-ravetto",
+      "t1": 71,
+      "t2": 77,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 148,
+      "par": 4
+     },
+     {
+      "slug": "paul-beauvy",
+      "t1": 74,
+      "t2": 76,
+      "t3": null,
+      "t4": null,
+      "statut": "k",
+      "cl": null,
+      "gain": 0.0,
+      "total": 150,
+      "par": 6
      }
     ]
    }
