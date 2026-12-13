@@ -1,19 +1,19 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797057023,
- "publie_le": "2026-12-12T07:30:23+01:00",
+ "version": 1797143074,
+ "publie_le": "2026-12-13T07:24:34+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre légèrement élargie à la journée du vendredi 11 décembre pour intégrer les résultats du deuxième tour à l'île Maurice et en Floride ; les sujets plus anciens sont datés.",
+  "note": "Fenêtre élargie à la journée du samedi 12 décembre pour intégrer les troisièmes tours à l'île Maurice et en Floride ; les sujets plus anciens sont datés. Le dernier tour à Maurice et le Hitachi 3Tours au Japon sont en cours ce dimanche matin.",
   "news": [
    {
-    "titre": "Maurice : Guillamoundeguy seul en tête à mi-parcours",
-    "texte": "Oihan Guillamoundeguy a ajouté un 66 (-6) à son 63 d'ouverture pour prendre seul la tête de l'AfrAsia Bank Mauritius Open à -15. Le Landais de 22 ans a lancé sa journée par deux birdies sur des approches au wedge à moins d'un mètre, avant de concéder deux bogeys au 16 et au 17 puis de se reprendre au 18. Il mènera un week-end sur le DP World Tour pour la première fois, avec deux coups d'avance sur Julien Sale et le Sud-Africain George Coetzee.",
+    "titre": "Maurice : Forrest passe devant, Guillamoundeguy 2e à un coup",
+    "texte": "Grant Forrest a signé un 65 (-7) dans le vent samedi, conclu par un birdie au 18, pour prendre la tête de l'AfrAsia Bank Mauritius Open à -17. Oihan Guillamoundeguy, leader à mi-parcours, a rendu un 71 (-1) : revenu à hauteur de l'Écossais à trois trous de la fin, il a de nouveau enchaîné bogeys au 16 et au 17 avant un birdie au 18. Le Landais partira 2e à -16 avec le Sud-Africain Malan Potgieter, débutant sur le DP World Tour, avec une première victoire sur le circuit en ligne de mire.",
     "sources": [
      {
-      "nom": "DP World Tour",
-      "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/oihan-guillamoundeguy-excited-to-be-in-new-position-as-he-takes-two-shot-lead-into-mauritius-weekend/"
+      "nom": "Golf Today",
+      "url": "https://golftoday.co.uk/mauritius-open-2026-r3-grant-forrest-leads/"
      },
      {
       "nom": "ffgolf",
@@ -22,108 +22,100 @@
     ]
    },
    {
-    "titre": "Maurice : Sale 2e, Giboudot 4e avec un trou-en-un",
-    "texte": "Julien Sale, vainqueur cette année du Grand Final du HotelPlanner Tour, a rendu un 68 (-4) avec un eagle au 7 et pointe 2e à -13. Maxence Giboudot a signé le même score, agrémenté d'un trou-en-un au 15 récompensé par cinq ans de vacances offertes, et se retrouve 4e à -12 avec Hennie Du Plessis. Trois Français figurent ainsi dans le top 5 avant le week-end.",
+    "titre": "Maurice : Sale 5e, Guerrier et Giboudot 22e",
+    "texte": "Julien Sale a chipé un birdie au 3 et en a ajouté un autre au 10, mais un bogey au 13 l'a freiné : avec 71 (-1), il est 5e à -14, à trois coups de la tête. Julien Guerrier (71) et Maxence Giboudot (74) reculent au 22e rang à -10 avant le dernier tour de la saison du DP World Tour.",
     "sources": [
      {
       "nom": "ffgolf",
       "url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
      },
      {
-      "nom": "Golf Post",
-      "url": "https://www.golfpost.com/mauritius-open-guillamoundeguy-leads-by-two-at-halfway-888234688/"
+      "nom": "Golf Today",
+      "url": "https://golftoday.co.uk/mauritius-open-2026-r3-grant-forrest-leads/"
      }
     ]
    },
    {
-    "titre": "Maurice : Langasque et Guerrier 12e",
-    "texte": "Romain Langasque (67-68) et Julien Guerrier (66-69) sont 12e à -9, à six coups de la tête. Martin Couvra, Alexander Levy, Adrien Saddier et Pierre Viallaneix suivent à -7, tandis que Tom Vaillant est à -4 après un 66 vendredi.",
+    "titre": "Q-School : Hoey en tête, Hammer signe 62",
+    "texte": "Rico Hoey (68-65-64) mène la finale des cartes du PGA Tour à -13 avec trois coups d'avance sur Cole Hammer, auteur d'un 62 (-8) samedi au Sawgrass Country Club. Cinq joueurs sont 3e à -9, dont le Belge Adrien Dumont de Chassart, alors que seules cinq cartes seront attribuées dimanche. Les départs du dernier tour ont été avancés en raison de la météo annoncée.",
     "sources": [
      {
-      "nom": "AP / WTOP",
-      "url": "https://wtop.com/sports/2026/12/afrasia-bank-mauritius-open-scores-2/"
+      "nom": "Golfweek",
+      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/12/pga-tour-q-school-final-stage-2026-third-round-scores-tv-info/93207635007/"
      },
      {
-      "nom": "ffgolf",
-      "url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
+      "nom": "Australian Golf Digest",
+      "url": "https://www.australiangolfdigest.com.au/pga-tour-q-school-final-round-hoey-hammer/"
      }
     ]
    },
    {
-    "titre": "Q-School : Debove remonte 25e, Pavon recule 37e",
-    "texte": "Quentin Debove a rendu un 67 (-3) vendredi et gagne une cinquantaine de places pour pointer 25e à -3 à mi-parcours de la finale des cartes du PGA Tour. Matthieu Pavon, 14e la veille, n'a pas fait mieux que 71 (+1) au Sawgrass Country Club et se retrouve 37e à -2. Les deux Français sont respectivement à trois et quatre coups de la ligne des cinq cartes, fixée pour l'instant à -6.",
+    "titre": "Q-School : Debove 40e, Pavon 70e",
+    "texte": "Brièvement entré dans le top 5 samedi, Quentin Debove a calé en fin de parcours et pointe 40e à -3, à six coups de la cinquième place. Matthieu Pavon a encore reculé et se retrouve 70e au par, loin de la ligne des cartes avant le dernier tour.",
     "sources": [
      {
-      "nom": "Golf Planète",
-      "url": "https://www.golfplanete.com/tag/qschool/"
+      "nom": "Golfweek",
+      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/12/pga-tour-q-school-final-stage-2026-third-round-scores-tv-info/93207635007/"
      },
      {
-      "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/11/round-2-pga-tour-q-school-recap-2027-cards-top-five-korn-ferry-tour-bubble-notables-tpc-sawgrass-dyes-valley-course"
+      "nom": "L'Équipe",
+      "url": "https://www.lequipe.fr/Golf/Actualites/Quentin-debove-s-eloigne-du-top-5-de-la-finale-des-cartes-americaines-matthieu-pavon-a-la-peine/1750559"
      }
     ]
    },
    {
-    "titre": "Q-School : Riley et Trace devant, Burgoon signe un trou-en-un",
-    "texte": "Davis Riley, double vainqueur sur le PGA Tour, et Travis Trace, enfant de Jacksonville, partagent la tête à -8 après 36 trous, devant Rico Hoey (-7). Six joueurs, dont le Belge Adrien Dumont de Chassart, sont 4e à -6. Bronson Burgoon, pour son premier tournoi depuis une opération du poignet en mai, a réussi un trou-en-un au 11 du Dye's Valley et n'est qu'à un coup du top 5.",
+    "titre": "Grant Thornton : Fitzpatrick et Woad s'envolent",
+    "texte": "Alex Fitzpatrick et Lottie Woad ont joué les sept derniers trous en -7, avec deux eagles dans la journée, pour un 64 en foursome qui égale le record de l'épreuve. Les Anglais totalisent -21 (123), nouveau record sur 36 trous, et comptent trois coups d'avance avant le dernier tour à Tiburón (Naples, Floride).",
     "sources": [
      {
-      "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/11/round-2-pga-tour-q-school-recap-2027-cards-top-five-korn-ferry-tour-bubble-notables-tpc-sawgrass-dyes-valley-course"
-     }
-    ]
-   },
-   {
-    "titre": "Grant Thornton : deux équipes à 58 en scramble",
-    "texte": "Jackson Koivun et Kiara Romero, amis d'enfance, ont terminé par sept birdies consécutifs pour un 58 (-14) lors du premier tour du Grant Thornton Invitational, l'épreuve mixte PGA Tour-LPGA de Naples. Jacob Bridgeman et Esther Henseleit ont réussi la même série pour les rejoindre. Nelly Korda et Michael Brennan font partie des cinq équipes à 59 ; le format passe au foursome samedi.",
-    "sources": [
+      "nom": "Golf Today",
+      "url": "https://golftoday.co.uk/grant-thornton-invitational-2026-r2-fitzpatrick-and-woad-lead/"
+     },
      {
-      "nom": "PGA Tour (AP)",
-      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/11/round-1-grant-thornton-invitational-scramble-recap-mixed-team-event-michael-brennan-nelly-korda-blades-brown-lydia-ko-tiburon-golf-club"
+      "nom": "Sky Sports",
+      "url": "https://www.skysports.com/golf/news/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event"
      }
     ]
    },
    {
-    "titre": "LIV : le PIF porterait son offre aux créanciers à 30 millions",
-    "texte": "Selon des informations relayées vendredi, le fonds souverain saoudien PIF a relevé de 2 à 30 millions de dollars la somme proposée aux créanciers non garantis de LIV Golf, en faillite. Ces créanciers, parmi lesquels d'anciens joueurs et des fournisseurs britanniques impayés, réclameraient environ 550 millions de dollars.",
+    "titre": "Grant Thornton : Koivun et Romero 2e",
+    "texte": "Jackson Koivun et Kiara Romero (68) sont 2e à -18, un coup devant Esther Henseleit et Jacob Bridgeman. Akshay Bhatia et Ruoning Yin, un temps en tête, sont 4e à -16 avec Brooke Henderson et Corey Conners. Dimanche, l'épreuve mixte se termine en four-ball modifié.",
+    "source_nom": "Golf Today",
+    "source_url": "https://golftoday.co.uk/grant-thornton-invitational-2026-r2-fitzpatrick-and-woad-lead/"
+   },
+   {
+    "titre": "LET : cinq Françaises en finale des cartes",
+    "texte": "Au Maroc, Joanna Klatten, Lou Deltombe, Lucie André, Anaïs Meyssonnier et Vanessa Bouvet ont passé samedi la première étape des cartes du Ladies European Tour. Elles rejoindront en finale, du 16 au 20 décembre, Loïs Lau, Emma Falcher, Agathe Sauzon, Alice Kong et Lucie Malchirand, déjà exemptées.",
+    "source_nom": "ffgolf",
+    "source_url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
+   },
+   {
+    "titre": "Japon : le Hitachi 3Tours se joue ce dimanche",
+    "texte": "Les circuits japonais masculin (JGTO), féminin (JLPGA) et seniors (PGA) s'affrontent ce dimanche au Hirakawa CC, près de Chiba. Les joueuses de la JLPGA, emmenées par Shiho Kuwaki et Akari Sakuma, visent un quatrième titre consécutif ; la dotation passe à 100 millions de yens, dont 50 millions pour l'équipe gagnante.",
+    "source_nom": "GDO",
+    "source_url": "https://news.golfdigest.co.jp/news/results/jgto/article/197966/1/"
+   },
+   {
+    "titre": "(11 déc.) LIV : le PIF porte son offre aux créanciers à 30 M$",
+    "texte": "Selon le Financial Times, repris par Reuters, le fonds souverain saoudien a relevé de 2 à 30 millions de dollars son offre de règlement aux créanciers non garantis de LIV Golf, en faillite. Ces créanciers, joueurs et prestataires compris, réclament environ 550 millions de dollars, ce qui représenterait un remboursement d'environ 5,5 cents par dollar.",
     "sources": [
      {
       "nom": "Reuters",
       "url": "https://www.reuters.com/sports/golf/report-pif-ups-liv-golf-bankruptcy-settlement-offer-2m-30m--flm-2026-12-11/"
      },
      {
-      "nom": "GolfMagic",
+      "nom": "Golfmagic",
       "url": "https://www.golfmagic.com/tour/liv-golf/pif-boosts-liv-golf-bankruptcy-payout-2m-30m-report"
      }
     ]
    },
    {
-    "titre": "McIlroy reçoit le trophée de l'AGW pour la 7e fois",
-    "texte": "Rory McIlroy a été désigné lauréat du trophée de l'Association of Golf Writers pour 2026, un record porté à sept distinctions et une troisième d'affilée. Le Nord-Irlandais a conservé cette année sa veste verte au Masters et remporté une huitième Race to Dubai, égalant Colin Montgomerie.",
-    "source_nom": "GolfMagic",
-    "source_url": "https://www.golfmagic.com/tour/pga-tour/rory-mcilroys-incredibly-special-2026-capped-record-seventh-honour"
-   },
-   {
-    "titre": "Japon : Jeong Han-mil remporte les cartes du JGTO",
-    "texte": "Le Coréen Jeong Han-mil, 35 ans, a terminé premier de la finale des cartes du circuit japonais à -14, après avoir mené les quatre tours au Chiba Isumi. Il devance de deux coups le jeune Japonais Mao Matsuyama et obtient une carte complète pour 2027, saison où le circuit sera rebaptisé J-Tour.",
-    "sources": [
-     {
-      "nom": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/sports/2026/12/11/jeong-han-mil-tops-japan-tour-qualifier-secures-full-2027"
-     },
-     {
-      "nom": "Nikkan Sports",
-      "url": "https://www.nikkansports.com/sports/golf/news/202612110001710.html"
-     }
-    ]
-   },
-   {
-    "titre": "(10 déc.) ffgolf et Muséum : dix ans pour la biodiversité",
-    "texte": "La ffgolf et le Muséum national d'Histoire naturelle ont fêté au Jardin des Plantes les dix ans de leur partenariat sur la biodiversité dans les golfs français. Né de cette collaboration en 2018, le label Golf pour la biodiversité réunit aujourd'hui près de 250 golfs, soit plus du tiers des clubs français.",
+    "titre": "(10 déc.) Mena Tour : Amat 2e en Égypte",
+    "texte": "Bastien Amat a pris la 2e place de l'Open d'Égypte, intégré cette année au Mena Golf Tour, à -13, trois coups derrière le Suisse Robert Foley. Robin Roussel a fini 13e et Pierre Pineau 16e.",
     "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/transition-ecologique/toute-l-actualite/golf-et-biodiversite-la-ffgolf-et-le-museum-celebrent-dix-ans-de-partenariat"
+    "source_url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
    }
   ],
-  "maj": "2026-12-12T07:30:23+01:00"
+  "maj": "2026-12-13T07:24:34+01:00"
  }
 }
