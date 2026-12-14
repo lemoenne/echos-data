@@ -1,121 +1,159 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797143074,
- "publie_le": "2026-12-13T07:24:34+01:00",
+ "version": 1797229720,
+ "publie_le": "2026-12-14T07:28:40+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie à la journée du samedi 12 décembre pour intégrer les troisièmes tours à l'île Maurice et en Floride ; les sujets plus anciens sont datés. Le dernier tour à Maurice et le Hitachi 3Tours au Japon sont en cours ce dimanche matin.",
+  "note": "Fenêtre élargie à la journée du dimanche 13 décembre pour intégrer les derniers tours à l'île Maurice, en Floride, au Japon et en Australie.",
   "news": [
    {
-    "titre": "Maurice : Forrest passe devant, Guillamoundeguy 2e à un coup",
-    "texte": "Grant Forrest a signé un 65 (-7) dans le vent samedi, conclu par un birdie au 18, pour prendre la tête de l'AfrAsia Bank Mauritius Open à -17. Oihan Guillamoundeguy, leader à mi-parcours, a rendu un 71 (-1) : revenu à hauteur de l'Écossais à trois trous de la fin, il a de nouveau enchaîné bogeys au 16 et au 17 avant un birdie au 18. Le Landais partira 2e à -16 avec le Sud-Africain Malan Potgieter, débutant sur le DP World Tour, avec une première victoire sur le circuit en ligne de mire.",
-    "sources": [
-     {
-      "nom": "Golf Today",
-      "url": "https://golftoday.co.uk/mauritius-open-2026-r3-grant-forrest-leads/"
-     },
-     {
-      "nom": "ffgolf",
-      "url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
-     }
-    ]
-   },
-   {
-    "titre": "Maurice : Sale 5e, Guerrier et Giboudot 22e",
-    "texte": "Julien Sale a chipé un birdie au 3 et en a ajouté un autre au 10, mais un bogey au 13 l'a freiné : avec 71 (-1), il est 5e à -14, à trois coups de la tête. Julien Guerrier (71) et Maxence Giboudot (74) reculent au 22e rang à -10 avant le dernier tour de la saison du DP World Tour.",
+    "titre": "Maurice : Julien Sale gagne sur un eagle au 18",
+    "texte": "Parti à trois coups de la tête, Julien Sale a rendu un 66 dimanche et s'est offert sa première victoire sur le DP World Tour à l'AfrAsia Bank Mauritius Open, à -20. Sorti du rough au 18, il a placé son fer 5 à deux mètres du drapeau et rentré le putt d'eagle, alors que l'Australien Austin Bautista venait de concéder un bogey au 17. Bautista, qui devait faire birdie au dernier trou pour forcer un play-off, n'a fait que le par.",
     "sources": [
      {
       "nom": "ffgolf",
-      "url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
-     },
-     {
-      "nom": "Golf Today",
-      "url": "https://golftoday.co.uk/mauritius-open-2026-r3-grant-forrest-leads/"
-     }
-    ]
-   },
-   {
-    "titre": "Q-School : Hoey en tête, Hammer signe 62",
-    "texte": "Rico Hoey (68-65-64) mène la finale des cartes du PGA Tour à -13 avec trois coups d'avance sur Cole Hammer, auteur d'un 62 (-8) samedi au Sawgrass Country Club. Cinq joueurs sont 3e à -9, dont le Belge Adrien Dumont de Chassart, alors que seules cinq cartes seront attribuées dimanche. Les départs du dernier tour ont été avancés en raison de la météo annoncée.",
-    "sources": [
-     {
-      "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/12/pga-tour-q-school-final-stage-2026-third-round-scores-tv-info/93207635007/"
-     },
-     {
-      "nom": "Australian Golf Digest",
-      "url": "https://www.australiangolfdigest.com.au/pga-tour-q-school-final-round-hoey-hammer/"
-     }
-    ]
-   },
-   {
-    "titre": "Q-School : Debove 40e, Pavon 70e",
-    "texte": "Brièvement entré dans le top 5 samedi, Quentin Debove a calé en fin de parcours et pointe 40e à -3, à six coups de la cinquième place. Matthieu Pavon a encore reculé et se retrouve 70e au par, loin de la ligne des cartes avant le dernier tour.",
-    "sources": [
-     {
-      "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/12/pga-tour-q-school-final-stage-2026-third-round-scores-tv-info/93207635007/"
-     },
-     {
-      "nom": "L'Équipe",
-      "url": "https://www.lequipe.fr/Golf/Actualites/Quentin-debove-s-eloigne-du-top-5-de-la-finale-des-cartes-americaines-matthieu-pavon-a-la-peine/1750559"
-     }
-    ]
-   },
-   {
-    "titre": "Grant Thornton : Fitzpatrick et Woad s'envolent",
-    "texte": "Alex Fitzpatrick et Lottie Woad ont joué les sept derniers trous en -7, avec deux eagles dans la journée, pour un 64 en foursome qui égale le record de l'épreuve. Les Anglais totalisent -21 (123), nouveau record sur 36 trous, et comptent trois coups d'avance avant le dernier tour à Tiburón (Naples, Floride).",
-    "sources": [
-     {
-      "nom": "Golf Today",
-      "url": "https://golftoday.co.uk/grant-thornton-invitational-2026-r2-fitzpatrick-and-woad-lead/"
-     },
-     {
-      "nom": "Sky Sports",
-      "url": "https://www.skysports.com/golf/news/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event"
-     }
-    ]
-   },
-   {
-    "titre": "Grant Thornton : Koivun et Romero 2e",
-    "texte": "Jackson Koivun et Kiara Romero (68) sont 2e à -18, un coup devant Esther Henseleit et Jacob Bridgeman. Akshay Bhatia et Ruoning Yin, un temps en tête, sont 4e à -16 avec Brooke Henderson et Corey Conners. Dimanche, l'épreuve mixte se termine en four-ball modifié.",
-    "source_nom": "Golf Today",
-    "source_url": "https://golftoday.co.uk/grant-thornton-invitational-2026-r2-fitzpatrick-and-woad-lead/"
-   },
-   {
-    "titre": "LET : cinq Françaises en finale des cartes",
-    "texte": "Au Maroc, Joanna Klatten, Lou Deltombe, Lucie André, Anaïs Meyssonnier et Vanessa Bouvet ont passé samedi la première étape des cartes du Ladies European Tour. Elles rejoindront en finale, du 16 au 20 décembre, Loïs Lau, Emma Falcher, Agathe Sauzon, Alice Kong et Lucie Malchirand, déjà exemptées.",
-    "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
-   },
-   {
-    "titre": "Japon : le Hitachi 3Tours se joue ce dimanche",
-    "texte": "Les circuits japonais masculin (JGTO), féminin (JLPGA) et seniors (PGA) s'affrontent ce dimanche au Hirakawa CC, près de Chiba. Les joueuses de la JLPGA, emmenées par Shiho Kuwaki et Akari Sakuma, visent un quatrième titre consécutif ; la dotation passe à 100 millions de yens, dont 50 millions pour l'équipe gagnante.",
-    "source_nom": "GDO",
-    "source_url": "https://news.golfdigest.co.jp/news/results/jgto/article/197966/1/"
-   },
-   {
-    "titre": "(11 déc.) LIV : le PIF porte son offre aux créanciers à 30 M$",
-    "texte": "Selon le Financial Times, repris par Reuters, le fonds souverain saoudien a relevé de 2 à 30 millions de dollars son offre de règlement aux créanciers non garantis de LIV Golf, en faillite. Ces créanciers, joueurs et prestataires compris, réclament environ 550 millions de dollars, ce qui représenterait un remboursement d'environ 5,5 cents par dollar.",
-    "sources": [
-     {
-      "nom": "Reuters",
-      "url": "https://www.reuters.com/sports/golf/report-pif-ups-liv-golf-bankruptcy-settlement-offer-2m-30m--flm-2026-12-11/"
+      "url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/afrasia-bank-mauritius-open-sale-fait-chavirer-maurice"
      },
      {
       "nom": "Golfmagic",
-      "url": "https://www.golfmagic.com/tour/liv-golf/pif-boosts-liv-golf-bankruptcy-payout-2m-30m-report"
+      "url": "https://www.golfmagic.com/tour/dp-world-tour/afrasia-bank-mauritius-open-final-scores-and-prize-money-julien-sale-claims"
      }
     ]
    },
    {
-    "titre": "(10 déc.) Mena Tour : Amat 2e en Égypte",
-    "texte": "Bastien Amat a pris la 2e place de l'Open d'Égypte, intégré cette année au Mena Golf Tour, à -13, trois coups derrière le Suisse Robert Foley. Robin Roussel a fini 13e et Pierre Pineau 16e.",
-    "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/golf-pro/toute-l-actualite/golf-professionnel-l-actu-du-7-au-13-decembre"
+    "titre": "Sale, premier Réunionnais titré sur le circuit européen",
+    "texte": "À 29 ans, Julien Sale devient le premier golfeur réunionnais à s'imposer sur le DP World Tour, pour son troisième départ seulement sur le circuit principal. Promu après sa victoire à la Grande Finale de l'HotelPlanner Tour, il occupe désormais la 2e place de la Race to Dubai 2027. Il empoche environ 236 600 euros.",
+    "sources": [
+     {
+      "nom": "ffgolf",
+      "url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/afrasia-bank-mauritius-open-sale-fait-chavirer-maurice"
+     },
+     {
+      "nom": "Golfmagic",
+      "url": "https://www.golfmagic.com/tour/dp-world-tour/afrasia-bank-mauritius-open-final-scores-and-prize-money-julien-sale-claims"
+     }
+    ]
+   },
+   {
+    "titre": "Maurice : Guillamoundeguy 6e, Giboudot dans le top 10",
+    "texte": "Longtemps en course pour la victoire, Oihan Guillamoundeguy a rendu un 73, pénalisé par un putting rétif et deux mises en jeu égarées au 15 et au 17, et termine 6e à -15. Maxence Giboudot, auteur d'un trou en un vendredi, signe son premier top 10 sur le circuit (10e, -13).",
+    "sources": [
+     {
+      "nom": "ffgolf",
+      "url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/afrasia-bank-mauritius-open-sale-fait-chavirer-maurice"
+     },
+     {
+      "nom": "Sunshine Tour (VFTT)",
+      "url": "https://www.vftt.co.za/post/sale-eagles-the-last-to-win-afrasia-bank-mauritius-open"
+     }
+    ]
+   },
+   {
+    "titre": "Maurice : Vaillant 18e, Langasque 24e",
+    "texte": "Tom Vaillant prend la 18e place à -12, devant Romain Langasque, 24e à -11. Martin Couvra et Julien Guerrier terminent 34e à -9 de ce premier tournoi de la saison 2027.",
+    "sources": [
+     {
+      "nom": "ffgolf",
+      "url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/afrasia-bank-mauritius-open-sale-fait-chavirer-maurice"
+     },
+     {
+      "nom": "Golfmagic",
+      "url": "https://www.golfmagic.com/tour/dp-world-tour/afrasia-bank-mauritius-open-final-scores-and-prize-money-julien-sale-claims"
+     }
+    ]
+   },
+   {
+    "titre": "Maurice : Bautista 2e, Forrest s'écroule",
+    "texte": "Austin Bautista, qui fêtait ses 30 ans, termine 2e à -19 après un 68, devant le Chinois Wenyi Ding (66, -18). Le Sud-Africain Malan Potgieter, pour son premier tournoi sur le DP World Tour, prend la 5e place, tandis que le leader du matin Grant Forrest a rendu un 75 et recule au 8e rang.",
+    "sources": [
+     {
+      "nom": "Sunshine Tour (VFTT)",
+      "url": "https://www.vftt.co.za/post/sale-eagles-the-last-to-win-afrasia-bank-mauritius-open"
+     },
+     {
+      "nom": "Golfmagic",
+      "url": "https://www.golfmagic.com/tour/dp-world-tour/afrasia-bank-mauritius-open-final-scores-and-prize-money-julien-sale-claims"
+     }
+    ]
+   },
+   {
+    "titre": "Q-School : Hoey en tête, cinq cartes pour 2027",
+    "texte": "Rico Hoey a remporté la finale des cartes du PGA Tour à Ponte Vedra Beach à -14, un coup devant le Belge Adrien Dumont de Chassart, auteur d'un 66 mais coupable d'un trois-putts au 17. Matthew Watkins, Thomas Ponder et Greyson Sigg, 3e à -11, complètent la liste des cinq joueurs qui décrochent une carte pleine pour 2027. Hoey touche 75 000 dollars, un record pour un vainqueur de Q-School.",
+    "sources": [
+     {
+      "nom": "Golfweek",
+      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/13/pga-tour-q-school-2026-final-stage-leaderboard/93217789007/"
+     },
+     {
+      "nom": "Florida Times-Union",
+      "url": "https://bluewaterhealthyliving.com/news/national-news/florida/greyson-sigg-nails-down-final-pga-tour-card-with-dramatic-18th-hole-putt/"
+     }
+    ]
+   },
+   {
+    "titre": "Q-School : Sigg arrache la dernière carte",
+    "texte": "Absent depuis mai après une opération du poignet, Greyson Sigg a envoyé son drive du 18 dans un bunker de fairway, puis sorti un fer 7 à environ quatre mètres avant de rentrer le putt de birdie. Ce coup lui a donné la cinquième carte et évité un play-off à trois avec Adam Svensson et John Pak, finalement 6e à -10.",
+    "sources": [
+     {
+      "nom": "Golfweek",
+      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/13/pga-tour-q-school-2026-final-stage-leaderboard/93217789007/"
+     },
+     {
+      "nom": "Florida Times-Union",
+      "url": "https://bluewaterhealthyliving.com/news/national-news/florida/greyson-sigg-nails-down-final-pga-tour-card-with-dramatic-18th-hole-putt/"
+     }
+    ]
+   },
+   {
+    "titre": "Q-School : Debove 59e, Pavon 87e",
+    "texte": "Quentin Debove a rendu un 71 au dernier tour et termine 59e à -2 : il obtient des droits de jeu sur le Korn Ferry Tour, avec un statut moins protégé que les joueurs classés dans le top 45. Matthieu Pavon a lui aussi joué 71, avec un double bogey sur son dernier trou après deux balles dans l'eau, et finit 87e à +1 ; 135e de la FedEx Cup 2026, il devrait pouvoir disputer une vingtaine de tournois sur le PGA Tour en 2027.",
+    "sources": [
+     {
+      "nom": "L'Équipe",
+      "url": "https://www.lequipe.fr/Golf/Actualites/Matthieu-pavon-et-quentin-debove-finissent-au-dela-du-top-50-de-la-finale-des-cartes-americaines/1750774"
+     },
+     {
+      "nom": "Golfweek",
+      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/13/pga-tour-q-school-2026-final-stage-leaderboard/93217789007/"
+     }
+    ]
+   },
+   {
+    "titre": "Grant Thornton Invitational : Fitzpatrick et Woad s'imposent",
+    "texte": "Les Anglais Alex Fitzpatrick et Lottie Woad ont remporté l'épreuve mixte de Naples (Floride) à -28, égalant le record du tournoi, grâce notamment à cinq birdies sur les six derniers trous dimanche. Ils devancent de deux coups l'Allemande Esther Henseleit et l'Américain Jacob Bridgeman, et se partagent 1,03 million de dollars. Ruoning Yin et Akshay Bhatia sont 3e à -25.",
+    "sources": [
+     {
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko"
+     },
+     {
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/betting-dfs/2026/12/13/payouts-purse-prize-money-breakdown-grant-thornton-invitational"
+     }
+    ]
+   },
+   {
+    "titre": "Japon : les seniors remportent le Hitachi 3Tours",
+    "texte": "Le circuit senior japonais (PGA) a remporté le Hitachi 3Tours Championship, l'épreuve par équipes qui l'oppose aux circuits masculin (JGTO) et féminin (JLPGA), une première depuis huit ans. Shingo Katayama et Katsumasa Miyamoto ont fait la différence au dernier trou, Miyamoto rentrant le birdie décisif. La PGA s'impose avec 19 points contre 18 pour la JLPGA, qui visait un quatrième titre de suite.",
+    "sources": [
+     {
+      "nom": "GDO",
+      "url": "https://news.golfdigest.co.jp/news/results/jgto/article/197988/1/"
+     },
+     {
+      "nom": "Nikkei",
+      "url": "https://www.nikkei.com/article/DGXZQODH131F90T11C26A2000000/"
+     }
+    ]
+   },
+   {
+    "titre": "Australie : Florimo remporte le Victorian PGA",
+    "texte": "Le gaucher Will Florimo a remporté le Victorian PGA Championship à Moonah Links, son deuxième titre sur le Challenger PGA Tour of Australasia. Malgré un bogey au 17 et un bunker sur son deuxième coup au 18, il a sauvé le par grâce à un putt d'environ deux mètres et demi pour devancer d'un coup Nathan Barbieri et Ben Eccles.",
+    "source_nom": "Australian Golf Digest",
+    "source_url": "https://www.australiangolfdigest.com.au/will-florimo-holds-nerve-in-dramatic-finish-to-win-the-2026-victorian-pga-championship/"
    }
   ],
-  "maj": "2026-12-13T07:24:34+01:00"
+  "maj": "2026-12-14T07:28:40+01:00"
  }
 }
