@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "semaine",
- "version": 1797237688,
- "publie_le": "2026-12-14T09:41:28+01:00",
+ "version": 1797237828,
+ "publie_le": "2026-12-14T09:43:48+01:00",
  "edition": {
   "semaine": "2026-12-14",
   "libelle": "14-20 décembre 2026",
@@ -12,6 +12,7 @@
     "nom": "Lalla Aïcha Q-School — finale",
     "circuit": "Ladies European Tour",
     "circuit_court": "LET",
+    "feminin": true,
     "deb": "2026-12-16",
     "fin": "2026-12-20",
     "lieu": "Al Maaden Golf Marrakech et Royal Golf Marrakech, Marrakech, Maroc",
