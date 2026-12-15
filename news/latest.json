@@ -1,159 +1,101 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797229720,
- "publie_le": "2026-12-14T07:28:40+01:00",
+ "version": 1797315797,
+ "publie_le": "2026-12-15T07:23:17+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie à la journée du dimanche 13 décembre pour intégrer les derniers tours à l'île Maurice, en Floride, au Japon et en Australie.",
+  "note": "Fenêtre élargie à la journée du lundi 14 décembre, plus calme après les finales du week-end, avec un rappel des préqualifications du LET (12 déc.) avant la finale des cartes qui commence mercredi.",
   "news": [
    {
-    "titre": "Maurice : Julien Sale gagne sur un eagle au 18",
-    "texte": "Parti à trois coups de la tête, Julien Sale a rendu un 66 dimanche et s'est offert sa première victoire sur le DP World Tour à l'AfrAsia Bank Mauritius Open, à -20. Sorti du rough au 18, il a placé son fer 5 à deux mètres du drapeau et rentré le putt d'eagle, alors que l'Australien Austin Bautista venait de concéder un bogey au 17. Bautista, qui devait faire birdie au dernier trou pour forcer un play-off, n'a fait que le par.",
-    "sources": [
-     {
-      "nom": "ffgolf",
-      "url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/afrasia-bank-mauritius-open-sale-fait-chavirer-maurice"
-     },
-     {
-      "nom": "Golfmagic",
-      "url": "https://www.golfmagic.com/tour/dp-world-tour/afrasia-bank-mauritius-open-final-scores-and-prize-money-julien-sale-claims"
-     }
-    ]
-   },
-   {
-    "titre": "Sale, premier Réunionnais titré sur le circuit européen",
-    "texte": "À 29 ans, Julien Sale devient le premier golfeur réunionnais à s'imposer sur le DP World Tour, pour son troisième départ seulement sur le circuit principal. Promu après sa victoire à la Grande Finale de l'HotelPlanner Tour, il occupe désormais la 2e place de la Race to Dubai 2027. Il empoche environ 236 600 euros.",
-    "sources": [
-     {
-      "nom": "ffgolf",
-      "url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/afrasia-bank-mauritius-open-sale-fait-chavirer-maurice"
-     },
-     {
-      "nom": "Golfmagic",
-      "url": "https://www.golfmagic.com/tour/dp-world-tour/afrasia-bank-mauritius-open-final-scores-and-prize-money-julien-sale-claims"
-     }
-    ]
-   },
-   {
-    "titre": "Maurice : Guillamoundeguy 6e, Giboudot dans le top 10",
-    "texte": "Longtemps en course pour la victoire, Oihan Guillamoundeguy a rendu un 73, pénalisé par un putting rétif et deux mises en jeu égarées au 15 et au 17, et termine 6e à -15. Maxence Giboudot, auteur d'un trou en un vendredi, signe son premier top 10 sur le circuit (10e, -13).",
-    "sources": [
-     {
-      "nom": "ffgolf",
-      "url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/afrasia-bank-mauritius-open-sale-fait-chavirer-maurice"
-     },
-     {
-      "nom": "Sunshine Tour (VFTT)",
-      "url": "https://www.vftt.co.za/post/sale-eagles-the-last-to-win-afrasia-bank-mauritius-open"
-     }
-    ]
-   },
-   {
-    "titre": "Maurice : Vaillant 18e, Langasque 24e",
-    "texte": "Tom Vaillant prend la 18e place à -12, devant Romain Langasque, 24e à -11. Martin Couvra et Julien Guerrier terminent 34e à -9 de ce premier tournoi de la saison 2027.",
-    "sources": [
-     {
-      "nom": "ffgolf",
-      "url": "https://www.ffgolf.org/golf-pro/dp-world-tour/actualites/afrasia-bank-mauritius-open-sale-fait-chavirer-maurice"
-     },
-     {
-      "nom": "Golfmagic",
-      "url": "https://www.golfmagic.com/tour/dp-world-tour/afrasia-bank-mauritius-open-final-scores-and-prize-money-julien-sale-claims"
-     }
-    ]
-   },
-   {
-    "titre": "Maurice : Bautista 2e, Forrest s'écroule",
-    "texte": "Austin Bautista, qui fêtait ses 30 ans, termine 2e à -19 après un 68, devant le Chinois Wenyi Ding (66, -18). Le Sud-Africain Malan Potgieter, pour son premier tournoi sur le DP World Tour, prend la 5e place, tandis que le leader du matin Grant Forrest a rendu un 75 et recule au 8e rang.",
-    "sources": [
-     {
-      "nom": "Sunshine Tour (VFTT)",
-      "url": "https://www.vftt.co.za/post/sale-eagles-the-last-to-win-afrasia-bank-mauritius-open"
-     },
-     {
-      "nom": "Golfmagic",
-      "url": "https://www.golfmagic.com/tour/dp-world-tour/afrasia-bank-mauritius-open-final-scores-and-prize-money-julien-sale-claims"
-     }
-    ]
-   },
-   {
-    "titre": "Q-School : Hoey en tête, cinq cartes pour 2027",
-    "texte": "Rico Hoey a remporté la finale des cartes du PGA Tour à Ponte Vedra Beach à -14, un coup devant le Belge Adrien Dumont de Chassart, auteur d'un 66 mais coupable d'un trois-putts au 17. Matthew Watkins, Thomas Ponder et Greyson Sigg, 3e à -11, complètent la liste des cinq joueurs qui décrochent une carte pleine pour 2027. Hoey touche 75 000 dollars, un record pour un vainqueur de Q-School.",
+    "titre": "Masters 2027 : onze joueurs invités grâce au classement mondial",
+    "texte": "Le dernier classement mondial de 2026 envoie onze joueurs supplémentaires à Augusta : Austin Smotherman, les Espagnols Eugenio Chacarra et David Puig, Alex Noren, Ben Griffin, Marco Penge, Shane Lowry, Nicolai Hojgaard, Kurt Kitayama, Sepp Straka et Harris English. Le champ du 91e Masters, prévu du 8 au 11 avril, compte désormais 84 joueurs. Puig, passé par le LIV, disputera son premier Masters.",
     "sources": [
      {
       "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/13/pga-tour-q-school-2026-final-stage-leaderboard/93217789007/"
-     },
-     {
-      "nom": "Florida Times-Union",
-      "url": "https://bluewaterhealthyliving.com/news/national-news/florida/greyson-sigg-nails-down-final-pga-tour-card-with-dramatic-18th-hole-putt/"
-     }
-    ]
-   },
-   {
-    "titre": "Q-School : Sigg arrache la dernière carte",
-    "texte": "Absent depuis mai après une opération du poignet, Greyson Sigg a envoyé son drive du 18 dans un bunker de fairway, puis sorti un fer 7 à environ quatre mètres avant de rentrer le putt de birdie. Ce coup lui a donné la cinquième carte et évité un play-off à trois avec Adam Svensson et John Pak, finalement 6e à -10.",
-    "sources": [
-     {
-      "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/13/pga-tour-q-school-2026-final-stage-leaderboard/93217789007/"
-     },
-     {
-      "nom": "Florida Times-Union",
-      "url": "https://bluewaterhealthyliving.com/news/national-news/florida/greyson-sigg-nails-down-final-pga-tour-card-with-dramatic-18th-hole-putt/"
-     }
-    ]
-   },
-   {
-    "titre": "Q-School : Debove 59e, Pavon 87e",
-    "texte": "Quentin Debove a rendu un 71 au dernier tour et termine 59e à -2 : il obtient des droits de jeu sur le Korn Ferry Tour, avec un statut moins protégé que les joueurs classés dans le top 45. Matthieu Pavon a lui aussi joué 71, avec un double bogey sur son dernier trou après deux balles dans l'eau, et finit 87e à +1 ; 135e de la FedEx Cup 2026, il devrait pouvoir disputer une vingtaine de tournois sur le PGA Tour en 2027.",
-    "sources": [
-     {
-      "nom": "L'Équipe",
-      "url": "https://www.lequipe.fr/Golf/Actualites/Matthieu-pavon-et-quentin-debove-finissent-au-dela-du-top-50-de-la-finale-des-cartes-americaines/1750774"
-     },
-     {
-      "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/13/pga-tour-q-school-2026-final-stage-leaderboard/93217789007/"
-     }
-    ]
-   },
-   {
-    "titre": "Grant Thornton Invitational : Fitzpatrick et Woad s'imposent",
-    "texte": "Les Anglais Alex Fitzpatrick et Lottie Woad ont remporté l'épreuve mixte de Naples (Floride) à -28, égalant le record du tournoi, grâce notamment à cinq birdies sur les six derniers trous dimanche. Ils devancent de deux coups l'Allemande Esther Henseleit et l'Américain Jacob Bridgeman, et se partagent 1,03 million de dollars. Ruoning Yin et Akshay Bhatia sont 3e à -25.",
-    "sources": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko"
+      "url": "https://golfweek.usatoday.com/story/sports/golf/majors/masters/2026/12/14/2027-masters-field-11-players-qualify-final-2026-official-world-golf-ranking/93231665007/"
      },
      {
       "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/betting-dfs/2026/12/13/payouts-purse-prize-money-breakdown-grant-thornton-invitational"
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/14/marco-penge-austin-smotherman-among-11-players-added-to-2027-masters-through-world-ranking"
      }
     ]
    },
    {
-    "titre": "Japon : les seniors remportent le Hitachi 3Tours",
-    "texte": "Le circuit senior japonais (PGA) a remporté le Hitachi 3Tours Championship, l'épreuve par équipes qui l'oppose aux circuits masculin (JGTO) et féminin (JLPGA), une première depuis huit ans. Shingo Katayama et Katsumasa Miyamoto ont fait la différence au dernier trou, Miyamoto rentrant le birdie décisif. La PGA s'impose avec 19 points contre 18 pour la JLPGA, qui visait un quatrième titre de suite.",
+    "titre": "Masters : Fowler et Blades Brown encore à la porte",
+    "texte": "Rickie Fowler (52e mondial), Ben James (54e), Lucas Herbert (55e), Blades Brown (56e), Casey Jarvis (57e) et Maverick McNealy (58e) ont manqué de peu le top 50. Il leur reste dix tournois du PGA Tour à partir de janvier, dont le vainqueur est invité, l'Open d'Afrique du Sud en mars, ou le top 50 publié la semaine précédant le Masters. Les deux victoires de Smotherman cet automne n'offraient plus d'invitation directe.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/majors/masters/2026/12/14/2027-masters-field-11-players-qualify-final-2026-official-world-golf-ranking/93231665007/"
+   },
+   {
+    "titre": "Classement mondial : Julien Sale bondit à la 142e place",
+    "texte": "Sa victoire à l'AfrAsia Bank Mauritius Open fait gagner plus de cent places à Julien Sale, qui passe du 246e au 142e rang mondial. L'Australien Austin Bautista, 2e à Maurice, monte de la 335e à la 249e place. En tête, rien ne bouge : Scottie Scheffler devance Rory McIlroy et Cameron Young.",
+    "source_nom": "Golf Today",
+    "source_url": "https://golftoday.co.uk/official-world-golf-ranking-50-2026/"
+   },
+   {
+    "titre": "DP World Tour : trois promus français pour relancer les Bleus",
+    "texte": "Après une saison 2026 sans victoire française, une première depuis 2010, Julien Sale et Maxence Giboudot (Road to Mallorca) et Paul Beauvy (finale des cartes) découvrent le circuit. Sale a déjà gagné à Maurice et occupe la 2e place de la Race to Dubai, Giboudot est 26e. Dix autres Français ont conservé leur carte pleine en finissant dans le top 100 de la Race 2026.",
+    "source_nom": "Ouest-France",
+    "source_url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-apres-lannee-blanche-sale-giboudot-et-beauvy-trois-promus-pour-relancer-les-bleus-08a20134-f799-11f1-a42a-9e0dd52ecb90"
+   },
+   {
+    "titre": "DP World Tour : la trêve jusqu'à la mi-janvier",
+    "texte": "Le circuit européen fait une pause après Maurice. Il reprendra avec la Team Cup, épreuve par équipes à Abu Dhabi à partir du 15 janvier, puis le Hero Dubai Desert Classic, tournoi des Rolex Series, du 21 au 24 janvier.",
+    "source_nom": "Ouest-France",
+    "source_url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-apres-lannee-blanche-sale-giboudot-et-beauvy-trois-promus-pour-relancer-les-bleus-08a20134-f799-11f1-a42a-9e0dd52ecb90"
+   },
+   {
+    "titre": "LIV : Dustin Johnson réclame près de 43 millions de dollars",
+    "texte": "La liste des créanciers non garantis de la ligue en faillite est menée par Dustin Johnson, qui réclame près de 43 millions de dollars d'arriérés. Cameron Smith demande environ 24 millions, Byeong Hun An 19,5 millions, et Talor Gooch a déposé une créance de 25 millions juste avant la date limite du 11 décembre. Ces joueurs ont peu de chances de récupérer ces sommes, la cagnotte prévue tournant autour de 30 millions.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/liv/2026/12/14/liv-golf-unsecured-creditors-claims-bankruptcy/93230133007/"
+   },
+   {
+    "titre": "LIV : les petits prestataires paient l'addition",
+    "texte": "Environ 600 créances ont été déposées devant le tribunal des faillites, pour un total que LIV estimait à 550 millions de dollars. Le fonds saoudien n'avait prévu que 2 millions pour ces créanciers ; un accord porte désormais l'enveloppe à 30 millions. La société de production Fresh Tape Media attend encore 1,2 million de dollars pour ses vidéos de 2025.",
+    "source_nom": "Sports Business Journal",
+    "source_url": "https://www.sportsbusinessjournal.com/Articles/2026/12/14/liv-golf-creditors-small-business-contractors-face-steep-losses-under-30m-payout/"
+   },
+   {
+    "titre": "LET : cinq Françaises en finale des cartes (12 déc.)",
+    "texte": "Anaïs Meyssonnier (6e à Samanah, -7), l'amatrice Lou Deltombe (8e au Montgomerie, -6) et Joanna Klatten (10e à Akenza) se sont qualifiées pour la finale de la Lalla Aicha Q-School, avec Vanessa Bouvet et Lucie André. La finale se joue du 16 au 20 décembre à Marrakech, au Royal Golf et à Al Maaden. Les 20 premières obtiennent la catégorie 12 du LET pour 2027, les joueuses classées de la 21e à la 45e place la catégorie 16.",
     "sources": [
      {
-      "nom": "GDO",
-      "url": "https://news.golfdigest.co.jp/news/results/jgto/article/197988/1/"
+      "nom": "Swing Féminin",
+      "url": "https://swing-feminin.com/lalla-aicha-q-school-75-qualifiees-dont-cinq-francaises/"
      },
      {
-      "nom": "Nikkei",
-      "url": "https://www.nikkei.com/article/DGXZQODH131F90T11C26A2000000/"
+      "nom": "A Bola",
+      "url": "https://www.abola.pt/noticias/golfe-sofia-sa-apura-se-para-a-fase-final-da-qualificacao-do-ladies-european-tour-2026121420351290804"
      }
     ]
    },
    {
-    "titre": "Australie : Florimo remporte le Victorian PGA",
-    "texte": "Le gaucher Will Florimo a remporté le Victorian PGA Championship à Moonah Links, son deuxième titre sur le Challenger PGA Tour of Australasia. Malgré un bogey au 17 et un bunker sur son deuxième coup au 18, il a sauvé le par grâce à un putt d'environ deux mètres et demi pour devancer d'un coup Nathan Barbieri et Ben Eccles.",
-    "source_nom": "Australian Golf Digest",
-    "source_url": "https://www.australiangolfdigest.com.au/will-florimo-holds-nerve-in-dramatic-finish-to-win-the-2026-victorian-pga-championship/"
+    "titre": "Q-School : Svensson rate la carte d'un coup",
+    "texte": "Le Canadien Adam Svensson, 2e de la Q-School l'an dernier, a terminé par deux bogeys et fini 6e à -10, à un coup des cartes. Il croyait encore pouvoir disputer un play-off avant le birdie final de Greyson Sigg. Il jouera sur le Korn Ferry Tour en 2027, tout comme Adam Hadwin, auteur d'un 63 dimanche.",
+    "source_nom": "Golf Canada",
+    "source_url": "https://www.golfcanada.ca/articles/golf-canadas-weekly-report-powered-by-titleist/"
+   },
+   {
+    "titre": "Golf Channel Games : McIlroy contre Scheffler mercredi",
+    "texte": "Rory McIlroy et Scottie Scheffler seront capitaines de deux équipes de quatre mercredi soir à Jupiter (Floride), pour une compétition d'adresse diffusée en prime time aux États-Unis. McIlroy sera entouré de Matt Fitzpatrick, Si Woo Kim et Haotong Li, Scheffler de Chris Gotterup, Jackson Koivun et Michael Brennan. Au programme : concours de drive chronométré, relais, « golf pong » ou défi à quatorze clubs.",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/14/how-to-watch-optum-golf-channel-games-rory-mcilroy-scottie-scheffler-skills-challenge"
+   },
+   {
+    "titre": "Distance : l'USGA et le R&A reviennent aux règles locales",
+    "texte": "Près de quatre ans après leur première proposition, les instances étudient deux règles locales réservées à l'élite masculine : une balle limitée à 317 yards au test, sans tolérance, et un contrôle plus strict de l'effet ressort des drivers. Les organisateurs pourraient les appliquer dès le 1er janvier 2028. Le changement du test de balle pour tous les golfeurs a, lui, été repoussé à janvier 2030.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/equipment/2026/12/14/golf-distance-debate-usga-ra-golf-ball-rollback/93228667007/"
+   },
+   {
+    "titre": "Japon : la JLPGA annonce une dotation record pour 2027",
+    "texte": "Le circuit féminin japonais gardera 37 tournois en 2027, pour une dotation totale record de 5,34 milliards de yens, soit environ 384 millions de plus que cette saison. Le TOTO Japan Classic, commun avec le LPGA, devient le KONAMI Championship, doté de 480 millions de yens, du 4 au 7 novembre. La saison commencera du 4 au 7 mars à Okinawa.",
+    "source_nom": "Sponichi",
+    "source_url": "https://www.sponichi.co.jp/sports/news/2026/12/14/kiji/20261214s00043000163000c.html"
    }
   ],
-  "maj": "2026-12-14T07:28:40+01:00"
+  "maj": "2026-12-15T07:23:17+01:00"
  }
 }
