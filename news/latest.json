@@ -1,101 +1,91 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797315797,
- "publie_le": "2026-12-15T07:23:17+01:00",
+ "version": 1797402816,
+ "publie_le": "2026-12-16T07:33:36+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie à la journée du lundi 14 décembre, plus calme après les finales du week-end, avec un rappel des préqualifications du LET (12 déc.) avant la finale des cartes qui commence mercredi.",
+  "note": "Trêve des circuits : fenêtre élargie aux journées des 14 et 15 décembre, les sujets plus anciens sont datés.",
   "news": [
    {
-    "titre": "Masters 2027 : onze joueurs invités grâce au classement mondial",
-    "texte": "Le dernier classement mondial de 2026 envoie onze joueurs supplémentaires à Augusta : Austin Smotherman, les Espagnols Eugenio Chacarra et David Puig, Alex Noren, Ben Griffin, Marco Penge, Shane Lowry, Nicolai Hojgaard, Kurt Kitayama, Sepp Straka et Harris English. Le champ du 91e Masters, prévu du 8 au 11 avril, compte désormais 84 joueurs. Puig, passé par le LIV, disputera son premier Masters.",
-    "sources": [
-     {
-      "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/majors/masters/2026/12/14/2027-masters-field-11-players-qualify-final-2026-official-world-golf-ranking/93231665007/"
-     },
-     {
-      "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/14/marco-penge-austin-smotherman-among-11-players-added-to-2027-masters-through-world-ranking"
-     }
-    ]
+    "titre": "JO 2032 : le golf menacé à Brisbane",
+    "texte": "Le CIO a placé le golf parmi les disciplines qui pourraient sortir du programme des Jeux de Brisbane, avec notamment l'équitation, le pentathlon moderne, la crosse et le hockey sur gazon. Selon la présidente Kirsty Coventry, ces sports restent « un peu en dessous » sur certains indicateurs mesurés lors des derniers Jeux, dont Paris 2024. Le vote est attendu en avril ; le tournoi olympique devait se jouer au Royal Queensland Golf Club.",
+    "source_nom": "CBC Sports (AP)",
+    "source_url": "https://www.cbc.ca/sports/olympics/ioc-puts-golf-equestrian-and-modern-pentathlon-on-bubble-for-2032-brisbane-olympics-9.7462383"
    },
    {
-    "titre": "Masters : Fowler et Blades Brown encore à la porte",
-    "texte": "Rickie Fowler (52e mondial), Ben James (54e), Lucas Herbert (55e), Blades Brown (56e), Casey Jarvis (57e) et Maverick McNealy (58e) ont manqué de peu le top 50. Il leur reste dix tournois du PGA Tour à partir de janvier, dont le vainqueur est invité, l'Open d'Afrique du Sud en mars, ou le top 50 publié la semaine précédant le Masters. Les deux victoires de Smotherman cet automne n'offraient plus d'invitation directe.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/majors/masters/2026/12/14/2027-masters-field-11-players-qualify-final-2026-official-world-golf-ranking/93231665007/"
-   },
-   {
-    "titre": "Classement mondial : Julien Sale bondit à la 142e place",
-    "texte": "Sa victoire à l'AfrAsia Bank Mauritius Open fait gagner plus de cent places à Julien Sale, qui passe du 246e au 142e rang mondial. L'Australien Austin Bautista, 2e à Maurice, monte de la 335e à la 249e place. En tête, rien ne bouge : Scottie Scheffler devance Rory McIlroy et Cameron Young.",
-    "source_nom": "Golf Today",
-    "source_url": "https://golftoday.co.uk/official-world-golf-ranking-50-2026/"
-   },
-   {
-    "titre": "DP World Tour : trois promus français pour relancer les Bleus",
-    "texte": "Après une saison 2026 sans victoire française, une première depuis 2010, Julien Sale et Maxence Giboudot (Road to Mallorca) et Paul Beauvy (finale des cartes) découvrent le circuit. Sale a déjà gagné à Maurice et occupe la 2e place de la Race to Dubai, Giboudot est 26e. Dix autres Français ont conservé leur carte pleine en finissant dans le top 100 de la Race 2026.",
-    "source_nom": "Ouest-France",
-    "source_url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-apres-lannee-blanche-sale-giboudot-et-beauvy-trois-promus-pour-relancer-les-bleus-08a20134-f799-11f1-a42a-9e0dd52ecb90"
-   },
-   {
-    "titre": "DP World Tour : la trêve jusqu'à la mi-janvier",
-    "texte": "Le circuit européen fait une pause après Maurice. Il reprendra avec la Team Cup, épreuve par équipes à Abu Dhabi à partir du 15 janvier, puis le Hero Dubai Desert Classic, tournoi des Rolex Series, du 21 au 24 janvier.",
-    "source_nom": "Ouest-France",
-    "source_url": "https://www.ouest-france.fr/sport/golf/golf-dpw-tour-apres-lannee-blanche-sale-giboudot-et-beauvy-trois-promus-pour-relancer-les-bleus-08a20134-f799-11f1-a42a-9e0dd52ecb90"
-   },
-   {
-    "titre": "LIV : Dustin Johnson réclame près de 43 millions de dollars",
-    "texte": "La liste des créanciers non garantis de la ligue en faillite est menée par Dustin Johnson, qui réclame près de 43 millions de dollars d'arriérés. Cameron Smith demande environ 24 millions, Byeong Hun An 19,5 millions, et Talor Gooch a déposé une créance de 25 millions juste avant la date limite du 11 décembre. Ces joueurs ont peu de chances de récupérer ces sommes, la cagnotte prévue tournant autour de 30 millions.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/liv/2026/12/14/liv-golf-unsecured-creditors-claims-bankruptcy/93230133007/"
-   },
-   {
-    "titre": "LIV : les petits prestataires paient l'addition",
-    "texte": "Environ 600 créances ont été déposées devant le tribunal des faillites, pour un total que LIV estimait à 550 millions de dollars. Le fonds saoudien n'avait prévu que 2 millions pour ces créanciers ; un accord porte désormais l'enveloppe à 30 millions. La société de production Fresh Tape Media attend encore 1,2 million de dollars pour ses vidéos de 2025.",
-    "source_nom": "Sports Business Journal",
-    "source_url": "https://www.sportsbusinessjournal.com/Articles/2026/12/14/liv-golf-creditors-small-business-contractors-face-steep-losses-under-30m-payout/"
-   },
-   {
-    "titre": "LET : cinq Françaises en finale des cartes (12 déc.)",
-    "texte": "Anaïs Meyssonnier (6e à Samanah, -7), l'amatrice Lou Deltombe (8e au Montgomerie, -6) et Joanna Klatten (10e à Akenza) se sont qualifiées pour la finale de la Lalla Aicha Q-School, avec Vanessa Bouvet et Lucie André. La finale se joue du 16 au 20 décembre à Marrakech, au Royal Golf et à Al Maaden. Les 20 premières obtiennent la catégorie 12 du LET pour 2027, les joueuses classées de la 21e à la 45e place la catégorie 16.",
-    "sources": [
-     {
-      "nom": "Swing Féminin",
-      "url": "https://swing-feminin.com/lalla-aicha-q-school-75-qualifiees-dont-cinq-francaises/"
-     },
-     {
-      "nom": "A Bola",
-      "url": "https://www.abola.pt/noticias/golfe-sofia-sa-apura-se-para-a-fase-final-da-qualificacao-do-ladies-european-tour-2026121420351290804"
-     }
-    ]
-   },
-   {
-    "titre": "Q-School : Svensson rate la carte d'un coup",
-    "texte": "Le Canadien Adam Svensson, 2e de la Q-School l'an dernier, a terminé par deux bogeys et fini 6e à -10, à un coup des cartes. Il croyait encore pouvoir disputer un play-off avant le birdie final de Greyson Sigg. Il jouera sur le Korn Ferry Tour en 2027, tout comme Adam Hadwin, auteur d'un 63 dimanche.",
-    "source_nom": "Golf Canada",
-    "source_url": "https://www.golfcanada.ca/articles/golf-canadas-weekly-report-powered-by-titleist/"
-   },
-   {
-    "titre": "Golf Channel Games : McIlroy contre Scheffler mercredi",
-    "texte": "Rory McIlroy et Scottie Scheffler seront capitaines de deux équipes de quatre mercredi soir à Jupiter (Floride), pour une compétition d'adresse diffusée en prime time aux États-Unis. McIlroy sera entouré de Matt Fitzpatrick, Si Woo Kim et Haotong Li, Scheffler de Chris Gotterup, Jackson Koivun et Michael Brennan. Au programme : concours de drive chronométré, relais, « golf pong » ou défi à quatorze clubs.",
+    "titre": "PGA Tour : le 3M Open promu en 2028",
+    "texte": "Le tournoi du Minnesota, au calendrier depuis 2019, intègre les Championship Series, le futur niveau d'élite du PGA Tour dans le nouveau modèle qui démarre en 2028. Le circuit dévoilera le calendrier complet de ces épreuves, avec dates et parcours, le 22 février 2027.",
     "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/14/how-to-watch-optum-golf-channel-games-rory-mcilroy-scottie-scheffler-skills-challenge"
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/15/3m-tournament-selected-for-championship-series-beginning-in-2028"
    },
    {
-    "titre": "Distance : l'USGA et le R&A reviennent aux règles locales",
-    "texte": "Près de quatre ans après leur première proposition, les instances étudient deux règles locales réservées à l'élite masculine : une balle limitée à 317 yards au test, sans tolérance, et un contrôle plus strict de l'effet ressort des drivers. Les organisateurs pourraient les appliquer dès le 1er janvier 2028. Le changement du test de balle pour tous les golfeurs a, lui, été repoussé à janvier 2030.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/equipment/2026/12/14/golf-distance-debate-usga-ra-golf-ball-rollback/93228667007/"
+    "titre": "Golf Channel Games : Team McIlroy contre Team Scheffler cette nuit",
+    "texte": "Rory McIlroy sera entouré de Matt Fitzpatrick, Si Woo Kim et Haotong Li, face à Scottie Scheffler, Chris Gotterup, Michael Brennan et l'amateur Jackson Koivun. Au menu à Jupiter (Floride) : six épreuves de vitesse et de précision, dont deux nouveautés, le Golf Pong et un morpion au putting. Diffusion de 1 h 30 à 4 h 30 dans la nuit de mercredi à jeudi (heure de Paris).",
+    "sources": [
+     {
+      "nom": "Golf Channel",
+      "url": "https://www.golfchannel.com/news/news/2026-optum-golf-channel-games-how-to-watch-teams-competition-lineup"
+     },
+     {
+      "nom": "Golf Channel",
+      "url": "https://www.golfchannel.com/pga-tour/news/2026-optum-golf-channel-games-challenges-scottie-scheffler-pong-tic-tac-toe"
+     }
+    ]
    },
    {
-    "titre": "Japon : la JLPGA annonce une dotation record pour 2027",
-    "texte": "Le circuit féminin japonais gardera 37 tournois en 2027, pour une dotation totale record de 5,34 milliards de yens, soit environ 384 millions de plus que cette saison. Le TOTO Japan Classic, commun avec le LPGA, devient le KONAMI Championship, doté de 480 millions de yens, du 4 au 7 novembre. La saison commencera du 4 au 7 mars à Okinawa.",
-    "source_nom": "Sponichi",
-    "source_url": "https://www.sponichi.co.jp/sports/news/2026/12/14/kiji/20261214s00043000163000c.html"
+    "titre": "Q-School du LET : la finale démarre à Marrakech",
+    "texte": "La phase finale des cartes du Ladies European Tour se joue du 16 au 20 décembre, sur cinq tours : quatre en alternance au Royal Golf Marrakech et à Al Maaden, puis le dernier à Al Maaden. Cinq Françaises sorties des préqualifications sont au départ : Anaïs Meyssonnier, Lou Deltombe, Joanna Klatten, Vanessa Bouvet et Lucie André.",
+    "source_nom": "Swing Féminin",
+    "source_url": "https://swing-feminin.com/lalla-aicha-q-school-75-qualifiees-dont-cinq-francaises/"
+   },
+   {
+    "titre": "Japon : quatre trophées pour Shiho Kuwaki",
+    "texte": "Aux JLPGA Awards mardi à Tokyo, Shiho Kuwaki, cinq victoires cette saison, a été élue joueuse de l'année et reçoit aussi le prix de la meilleure moyenne de score. Akari Sakuma, elle aussi titrée cinq fois, termine 1re au classement des gains. La Coréenne Jiyai Shin a été honorée pour son Grand Chelem de carrière au Japon.",
+    "sources": [
+     {
+      "nom": "Sponichi",
+      "url": "https://www.sponichi.co.jp/sports/news/2026/12/15/kiji/20261215s00043000099000c.html"
+     },
+     {
+      "nom": "ALBA Net / Yahoo Japon",
+      "url": "https://news.yahoo.co.jp/articles/ec3bff77fc3d200322ceafdc2350c9fe1c4092e8"
+     }
+    ]
+   },
+   {
+    "titre": "DP World Tour : Puig touche le bonus de l'Opening Swing",
+    "texte": "Onzième en Australie puis vainqueur du Nedbank Golf Challenge, David Puig remporte le classement des quatre premiers tournois de la saison, conclu par la victoire de Julien Sale à Maurice. L'Espagnol empoche 200 000 dollars de bonus et une exemption pour les tournois du « Back 9 ». Il succède à Min Woo Lee, John Parry et Jayden Schaper.",
+    "source_nom": "DP World Tour",
+    "source_url": "https://www.europeantour.com/dpworld-tour/article/opening-swing-2027-the-winners-the-best-bits-and-how-it-unfolded"
+   },
+   {
+    "titre": "Catalunya Championship : Sergio Garcia, Puig et Niemann annoncés",
+    "texte": "Huit joueurs sont déjà confirmés pour le tournoi du DP World Tour prévu du 6 au 9 mai à l'Empordà Golf Club, à Gérone, dont Sergio Garcia, David Puig, Joaquin Niemann, Abraham Ancer et Carlos Ortiz. L'épreuve s'inscrit dans la route vers la Ryder Cup 2031, programmée au Camiral, tout près de là.",
+    "source_nom": "MyGolfWay",
+    "source_url": "https://mygolfway.com/en/eight-tour-star-players-confirmed-for-2027-estrella-damm-catalunya-championship/"
+   },
+   {
+    "titre": "Matthieu Pavon tire le bilan de 2026 (14 déc.)",
+    "texte": "Après une saison qui le prive de sa carte pleine sur le PGA Tour, Matthieu Pavon a évoqué une année « pleine d'émotions » et des résultats en dessous de ses attentes. Il retient un record personnel de 31 tournois disputés et beaucoup d'expérience accumulée. Il a terminé 87e de la finale des cartes américaines.",
+    "sources": [
+     {
+      "nom": "X @matthieupavon",
+      "url": "https://x.com/matthieupavon/status/2132552377727336773"
+     },
+     {
+      "nom": "L'Équipe",
+      "url": "https://www.lequipe.fr/Golf/Actualites/Matthieu-pavon-et-quentin-debove-finissent-au-dela-du-top-50-de-la-finale-des-cartes-americaines/1750774"
+     }
+    ]
+   },
+   {
+    "titre": "DP World Tour : Kiradech en tête de la catégorie 18 (14 déc.)",
+    "texte": "Après l'Opening Swing, le circuit a reclassé quatre joueurs en tête de la catégorie 18, ce qui améliore leur accès aux prochains tournois. Kiradech Aphibarnrat passe devant, suivi de Nicolai Hojgaard, Byeong Hun An et Sebastian Söderberg.",
+    "source_nom": "DP World Tour",
+    "source_url": "https://www.europeantour.com/dpworld-tour/news"
    }
   ],
-  "maj": "2026-12-15T07:23:17+01:00"
+  "maj": "2026-12-16T07:33:36+01:00"
  }
 }
