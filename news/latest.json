@@ -1,91 +1,69 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797402816,
- "publie_le": "2026-12-16T07:33:36+01:00",
+ "version": 1797488957,
+ "publie_le": "2026-12-17T07:29:17+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Trêve des circuits : fenêtre élargie aux journées des 14 et 15 décembre, les sujets plus anciens sont datés.",
+  "note": "Trêve des circuits : fenêtre élargie à la journée du 16 décembre, les sujets plus anciens sont datés.",
   "news": [
    {
-    "titre": "JO 2032 : le golf menacé à Brisbane",
-    "texte": "Le CIO a placé le golf parmi les disciplines qui pourraient sortir du programme des Jeux de Brisbane, avec notamment l'équitation, le pentathlon moderne, la crosse et le hockey sur gazon. Selon la présidente Kirsty Coventry, ces sports restent « un peu en dessous » sur certains indicateurs mesurés lors des derniers Jeux, dont Paris 2024. Le vote est attendu en avril ; le tournoi olympique devait se jouer au Royal Queensland Golf Club.",
-    "source_nom": "CBC Sports (AP)",
-    "source_url": "https://www.cbc.ca/sports/olympics/ioc-puts-golf-equestrian-and-modern-pentathlon-on-bubble-for-2032-brisbane-olympics-9.7462383"
+    "titre": "Golf Channel Games : Team Scheffler s'impose 8-2",
+    "texte": "Pour la deuxième édition de l'exhibition, disputée dans la nuit à Jupiter (Floride), Scottie Scheffler, Chris Gotterup, Michael Brennan et l'amateur Jackson Koivun ont battu l'équipe de Rory McIlroy, Matt Fitzpatrick, Si Woo Kim et Haotong Li sur le score de 8 à 2. Scheffler reste invaincu dans l'épreuve (deux sur deux). McIlroy a tout de même signé le coup de la soirée en atteignant le green à 150 yards… avec son putter.",
+    "source_nom": "Golf Channel",
+    "source_url": "https://www.golfchannel.com/pga-tour/live/2026-optum-golf-channel-games-live-updates-highlights-and-scoring-from-team-scheffler-and-team-mcilroy"
    },
    {
-    "titre": "PGA Tour : le 3M Open promu en 2028",
-    "texte": "Le tournoi du Minnesota, au calendrier depuis 2019, intègre les Championship Series, le futur niveau d'élite du PGA Tour dans le nouveau modèle qui démarre en 2028. Le circuit dévoilera le calendrier complet de ces épreuves, avec dates et parcours, le 22 février 2027.",
+    "titre": "Scheffler joueur de l'année pour la 5e fois de suite",
+    "texte": "Le numéro 1 mondial reçoit le Jack Nicklaus Award 2026 après trois victoires et un deuxième titre de la FedExCup. Il égale la série de Tiger Woods (1999-2003) et compte désormais cinq trophées, deuxième total de l'histoire derrière les 11 de Woods. Le Norvégien Kristoffer Reitan, vainqueur du Truist Championship, est le premier Européen élu rookie de l'année depuis la création du prix en 1990.",
     "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/15/3m-tournament-selected-for-championship-series-beginning-in-2028"
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/16/scottie-scheffler-named-2026-pga-tour-player-of-the-year%2C--kristoffer-reitan-voted-rookie-of-the-year"
    },
    {
-    "titre": "Golf Channel Games : Team McIlroy contre Team Scheffler cette nuit",
-    "texte": "Rory McIlroy sera entouré de Matt Fitzpatrick, Si Woo Kim et Haotong Li, face à Scottie Scheffler, Chris Gotterup, Michael Brennan et l'amateur Jackson Koivun. Au menu à Jupiter (Floride) : six épreuves de vitesse et de précision, dont deux nouveautés, le Golf Pong et un morpion au putting. Diffusion de 1 h 30 à 4 h 30 dans la nuit de mercredi à jeudi (heure de Paris).",
+    "titre": "Ryder Cup 2031 : McIlroy architecte à Camiral",
+    "texte": "Rory McIlroy va concevoir, aux côtés de Gil Hanse et Jim Wagner, le nouveau parcours de Camiral (ex-PGA Catalunya), près de Barcelone, qui accueillera la Ryder Cup 2031. C'est sa première expérience d'architecte ; le tracé doit ouvrir en 2029. Sa société de production réalisera aussi un documentaire sur la construction du parcours.",
     "sources": [
      {
-      "nom": "Golf Channel",
-      "url": "https://www.golfchannel.com/news/news/2026-optum-golf-channel-games-how-to-watch-teams-competition-lineup"
+      "nom": "Reuters",
+      "url": "https://www.reuters.com/sports/golf/mcilroy-help-design-2031-ryder-cup-course-spain-2026-12-16/"
      },
      {
-      "nom": "Golf Channel",
-      "url": "https://www.golfchannel.com/pga-tour/news/2026-optum-golf-channel-games-challenges-scottie-scheffler-pong-tic-tac-toe"
+      "nom": "Lethbridge Herald (AP)",
+      "url": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/rory-mcilroy-will-help-with-the-design-of-the-ryder-cup-course-for-2031-in-spain/"
      }
     ]
    },
    {
-    "titre": "Q-School du LET : la finale démarre à Marrakech",
-    "texte": "La phase finale des cartes du Ladies European Tour se joue du 16 au 20 décembre, sur cinq tours : quatre en alternance au Royal Golf Marrakech et à Al Maaden, puis le dernier à Al Maaden. Cinq Françaises sorties des préqualifications sont au départ : Anaïs Meyssonnier, Lou Deltombe, Joanna Klatten, Vanessa Bouvet et Lucie André.",
-    "source_nom": "Swing Féminin",
-    "source_url": "https://swing-feminin.com/lalla-aicha-q-school-75-qualifiees-dont-cinq-francaises/"
+    "titre": "Q-School du LET : Sauzon et Kong meilleures Françaises",
+    "texte": "À l'issue du premier tour de la finale des cartes à Marrakech, l'Allemande Isi Gabsa mène à -7. Agathe Sauzon et Alice Kong sont les mieux placées des Françaises, 30e à -2, devant Anaïs Meyssonnier et Emma Falcher (47e, -1). Joanna Klatten, Vanessa Bouvet et Lou Deltombe sont 64e au par ; le deuxième tour se joue ce jeudi.",
+    "source_nom": "Golf Post (classement LET)",
+    "source_url": "https://www.golfpost.com/tournaments/ladies-european-tour-lalla-aicha-q-school-final-stage-2026/leaderboard/"
    },
    {
-    "titre": "Japon : quatre trophées pour Shiho Kuwaki",
-    "texte": "Aux JLPGA Awards mardi à Tokyo, Shiho Kuwaki, cinq victoires cette saison, a été élue joueuse de l'année et reçoit aussi le prix de la meilleure moyenne de score. Akari Sakuma, elle aussi titrée cinq fois, termine 1re au classement des gains. La Coréenne Jiyai Shin a été honorée pour son Grand Chelem de carrière au Japon.",
-    "sources": [
-     {
-      "nom": "Sponichi",
-      "url": "https://www.sponichi.co.jp/sports/news/2026/12/15/kiji/20261215s00043000099000c.html"
-     },
-     {
-      "nom": "ALBA Net / Yahoo Japon",
-      "url": "https://news.yahoo.co.jp/articles/ec3bff77fc3d200322ceafdc2350c9fe1c4092e8"
-     }
-    ]
+    "titre": "PNC Championship : Tiger et Charlie Woods absents",
+    "texte": "Le duo père-fils ne disputera pas l'épreuve familiale des 19 et 20 décembre à Orlando. Charlie Woods, 17 ans, a accepté une invitation pour la Jones Cup Junior Invitational, à Sea Island (Géorgie), du 18 au 21 décembre. Tiger s'est contenté d'un laconique « on ne joue pas, c'est tout ».",
+    "source_nom": "Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/sports/international-sports/tiger-woods-and-charlie-woods-skip-pnc-championship-as-17-year-olds-unexpected-invitation-changes-their-december-plans/articleshow/136801279.cms"
    },
    {
-    "titre": "DP World Tour : Puig touche le bonus de l'Opening Swing",
-    "texte": "Onzième en Australie puis vainqueur du Nedbank Golf Challenge, David Puig remporte le classement des quatre premiers tournois de la saison, conclu par la victoire de Julien Sale à Maurice. L'Espagnol empoche 200 000 dollars de bonus et une exemption pour les tournois du « Back 9 ». Il succède à Min Woo Lee, John Parry et Jayden Schaper.",
-    "source_nom": "DP World Tour",
-    "source_url": "https://www.europeantour.com/dpworld-tour/article/opening-swing-2027-the-winners-the-best-bits-and-how-it-unfolded"
+    "titre": "PNC Championship : record de quatre joueuses",
+    "texte": "L'édition 2026 réunira un nombre record de quatre femmes, dont la numéro 1 mondiale Nelly Korda avec son père Petr et Annika Sorenstam avec son fils Will. Christina De Jong accompagnera son père Bernhard Langer, et Izzi Stricker, 20 ans, est la plus jeune de ces joueuses. Le scramble se joue sur deux jours, les 19 et 20 décembre.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/16/pnc-championship-2026-features-record-number-women-four/93259974007/"
    },
    {
-    "titre": "Catalunya Championship : Sergio Garcia, Puig et Niemann annoncés",
-    "texte": "Huit joueurs sont déjà confirmés pour le tournoi du DP World Tour prévu du 6 au 9 mai à l'Empordà Golf Club, à Gérone, dont Sergio Garcia, David Puig, Joaquin Niemann, Abraham Ancer et Carlos Ortiz. L'épreuve s'inscrit dans la route vers la Ryder Cup 2031, programmée au Camiral, tout près de là.",
-    "source_nom": "MyGolfWay",
-    "source_url": "https://mygolfway.com/en/eight-tour-star-players-confirmed-for-2027-estrella-damm-catalunya-championship/"
+    "titre": "WTGL : Los Angeles décroche la dernière place en play-offs (15 déc.)",
+    "texte": "L'équipe de Michelle Wie West, Alison Lee et Gaby Lopez a battu Boston Common 6-4 dans un match à élimination directe, décidé au dernier trou. Elle affrontera Motor City, tête de série n° 1, en demi-finale le 21 décembre, tandis qu'Atlanta Drive retrouvera New York le 20. La finale de la nouvelle ligue féminine indoor est programmée les 22 et 23 décembre.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/16/los-angeles-golf-club-secures-final-playoff-spot-wtgl/93262098007/"
    },
    {
-    "titre": "Matthieu Pavon tire le bilan de 2026 (14 déc.)",
-    "texte": "Après une saison qui le prive de sa carte pleine sur le PGA Tour, Matthieu Pavon a évoqué une année « pleine d'émotions » et des résultats en dessous de ses attentes. Il retient un record personnel de 31 tournois disputés et beaucoup d'expérience accumulée. Il a terminé 87e de la finale des cartes américaines.",
-    "sources": [
-     {
-      "nom": "X @matthieupavon",
-      "url": "https://x.com/matthieupavon/status/2132552377727336773"
-     },
-     {
-      "nom": "L'Équipe",
-      "url": "https://www.lequipe.fr/Golf/Actualites/Matthieu-pavon-et-quentin-debove-finissent-au-dela-du-top-50-de-la-finale-des-cartes-americaines/1750774"
-     }
-    ]
-   },
-   {
-    "titre": "DP World Tour : Kiradech en tête de la catégorie 18 (14 déc.)",
-    "texte": "Après l'Opening Swing, le circuit a reclassé quatre joueurs en tête de la catégorie 18, ce qui améliore leur accès aux prochains tournois. Kiradech Aphibarnrat passe devant, suivi de Nicolai Hojgaard, Byeong Hun An et Sebastian Söderberg.",
-    "source_nom": "DP World Tour",
-    "source_url": "https://www.europeantour.com/dpworld-tour/news"
+    "titre": "Julien Sale raconte son coup gagnant à Maurice",
+    "texte": "Dans le podcast Swing de L'Équipe, le vainqueur du Mauritius Open explique avoir préféré le fer 5 au fer 4 pour son deuxième coup au 18, à environ 245 mètres du drapeau, à cause d'une touffe d'herbe devant la balle et d'une légère pluie. Il comptait sur le roulement : la balle s'est arrêtée près du drapeau, avant l'eagle de la victoire.",
+    "source_nom": "Golf Post",
+    "source_url": "https://www.golfpost.com/fr/julien-sale-sur-son-coup-gagnant-pourquoi-il-a-choisi-un-5-fer-a-mauritius-8886339/"
    }
   ],
-  "maj": "2026-12-16T07:33:36+01:00"
+  "maj": "2026-12-17T07:29:17+01:00"
  }
 }
