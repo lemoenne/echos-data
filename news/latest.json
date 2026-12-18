@@ -1,69 +1,83 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797488957,
- "publie_le": "2026-12-17T07:29:17+01:00",
+ "version": 1797575340,
+ "publie_le": "2026-12-18T07:29:00+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Trêve des circuits : fenêtre élargie à la journée du 16 décembre, les sujets plus anciens sont datés.",
+  "note": "Trêve des grands circuits : fenêtre élargie à la journée du 17 décembre.",
   "news": [
    {
-    "titre": "Golf Channel Games : Team Scheffler s'impose 8-2",
-    "texte": "Pour la deuxième édition de l'exhibition, disputée dans la nuit à Jupiter (Floride), Scottie Scheffler, Chris Gotterup, Michael Brennan et l'amateur Jackson Koivun ont battu l'équipe de Rory McIlroy, Matt Fitzpatrick, Si Woo Kim et Haotong Li sur le score de 8 à 2. Scheffler reste invaincu dans l'épreuve (deux sur deux). McIlroy a tout de même signé le coup de la soirée en atteignant le green à 150 yards… avec son putter.",
-    "source_nom": "Golf Channel",
-    "source_url": "https://www.golfchannel.com/pga-tour/live/2026-optum-golf-channel-games-live-updates-highlights-and-scoring-from-team-scheffler-and-team-mcilroy"
-   },
-   {
-    "titre": "Scheffler joueur de l'année pour la 5e fois de suite",
-    "texte": "Le numéro 1 mondial reçoit le Jack Nicklaus Award 2026 après trois victoires et un deuxième titre de la FedExCup. Il égale la série de Tiger Woods (1999-2003) et compte désormais cinq trophées, deuxième total de l'histoire derrière les 11 de Woods. Le Norvégien Kristoffer Reitan, vainqueur du Truist Championship, est le premier Européen élu rookie de l'année depuis la création du prix en 1990.",
-    "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/16/scottie-scheffler-named-2026-pga-tour-player-of-the-year%2C--kristoffer-reitan-voted-rookie-of-the-year"
-   },
-   {
-    "titre": "Ryder Cup 2031 : McIlroy architecte à Camiral",
-    "texte": "Rory McIlroy va concevoir, aux côtés de Gil Hanse et Jim Wagner, le nouveau parcours de Camiral (ex-PGA Catalunya), près de Barcelone, qui accueillera la Ryder Cup 2031. C'est sa première expérience d'architecte ; le tracé doit ouvrir en 2029. Sa société de production réalisera aussi un documentaire sur la construction du parcours.",
+    "titre": "PGA Tour : Patrick Reed fera son retour en janvier",
+    "texte": "Patrick Reed (36 ans) a annoncé jeudi qu'il disputera The American Express (21-24 janvier) puis The Sentry (27-30 janvier), en Californie, pour entamer son retour à temps plein sur le PGA Tour. Quatrième de la Race to Dubai 2026 avec deux victoires sur le DP World Tour, l'Américain renonce du même coup à défendre son titre au Hero Dubai Desert Classic. Actuel 33e mondial, le vainqueur du Masters 2018 pourra également prétendre aux Signature Events par invitation ou via le top 30 mondial.",
     "sources": [
      {
-      "nom": "Reuters",
-      "url": "https://www.reuters.com/sports/golf/mcilroy-help-design-2031-ryder-cup-course-spain-2026-12-16/"
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/17/patrick-reed-to-play-american-express-the-sentry-to-begin-2027-season"
      },
      {
-      "nom": "Lethbridge Herald (AP)",
-      "url": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/rory-mcilroy-will-help-with-the-design-of-the-ryder-cup-course-for-2031-in-spain/"
+      "nom": "Golfmagic",
+      "url": "https://www.golfmagic.com/tour/pga-tour/patrick-reed-snubs-dp-world-tour-title-defence-make-pga-tour-return"
      }
     ]
    },
    {
-    "titre": "Q-School du LET : Sauzon et Kong meilleures Françaises",
-    "texte": "À l'issue du premier tour de la finale des cartes à Marrakech, l'Allemande Isi Gabsa mène à -7. Agathe Sauzon et Alice Kong sont les mieux placées des Françaises, 30e à -2, devant Anaïs Meyssonnier et Emma Falcher (47e, -1). Joanna Klatten, Vanessa Bouvet et Lou Deltombe sont 64e au par ; le deuxième tour se joue ce jeudi.",
+    "titre": "Q-School du LET : Davina Xanh creuse l'écart, Emma Falcher 22e",
+    "texte": "À l'issue du deuxième tour de la finale des cartes à Marrakech, l'amatrice anglaise Davina Xanh (67, 65) mène à -13 avec trois coups d'avance sur la Suédoise Corinne Viden et la Thaïlandaise Napat Lertsadwattana (-10). Côté Françaises, Emma Falcher est la mieux placée au 22e rang (-3 après deux cartes de 71), juste hors du top 20 qualificatif pour la catégorie 12 du LET 2027. Vanessa Bouvet, Lou Deltombe, Joanna Klatten et Loïs Lau suivent au 47e rang (-1), devant Alice Kong (70e, +1), Agathe Sauzon et Anaïs Meyssonnier (105e, +4), Lucie Malchirand (121e, +6) et Lucie André (143e, +10).",
     "source_nom": "Golf Post (classement LET)",
     "source_url": "https://www.golfpost.com/tournaments/ladies-european-tour-lalla-aicha-q-school-final-stage-2026/leaderboard/"
    },
    {
-    "titre": "PNC Championship : Tiger et Charlie Woods absents",
-    "texte": "Le duo père-fils ne disputera pas l'épreuve familiale des 19 et 20 décembre à Orlando. Charlie Woods, 17 ans, a accepté une invitation pour la Jones Cup Junior Invitational, à Sea Island (Géorgie), du 18 au 21 décembre. Tiger s'est contenté d'un laconique « on ne joue pas, c'est tout ».",
-    "source_nom": "Times of India",
-    "source_url": "https://timesofindia.indiatimes.com/sports/international-sports/tiger-woods-and-charlie-woods-skip-pnc-championship-as-17-year-olds-unexpected-invitation-changes-their-december-plans/articleshow/136801279.cms"
-   },
-   {
-    "titre": "PNC Championship : record de quatre joueuses",
-    "texte": "L'édition 2026 réunira un nombre record de quatre femmes, dont la numéro 1 mondiale Nelly Korda avec son père Petr et Annika Sorenstam avec son fils Will. Christina De Jong accompagnera son père Bernhard Langer, et Izzi Stricker, 20 ans, est la plus jeune de ces joueuses. Le scramble se joue sur deux jours, les 19 et 20 décembre.",
+    "titre": "Q-School du LET : la Chinoise Yujie Liu, 16 ans, dans le top 10",
+    "texte": "Joueuse la mieux classée engagée cette semaine à Marrakech, l'amatrice chinoise Yujie « Victoria » Liu, âgée de 16 ans, pointe à la 6e place (-6) après deux tours en 69 et 70. Elle fait partie des 148 concurrentes en lice sur cinq tours pour tenter de décrocher l'une des vingt cartes complètes du Ladies European Tour 2027.",
     "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/16/pnc-championship-2026-features-record-number-women-four/93259974007/"
+    "source_url": "https://www.centraloregondaily.com/sports/sixteen-year-old-amateur-off-to-flying-start-at-let-q-school/article_a7bf746f-ad95-55a3-82f5-ec366f188ccc.html"
    },
    {
-    "titre": "WTGL : Los Angeles décroche la dernière place en play-offs (15 déc.)",
-    "texte": "L'équipe de Michelle Wie West, Alison Lee et Gaby Lopez a battu Boston Common 6-4 dans un match à élimination directe, décidé au dernier trou. Elle affrontera Motor City, tête de série n° 1, en demi-finale le 21 décembre, tandis qu'Atlanta Drive retrouvera New York le 20. La finale de la nouvelle ligue féminine indoor est programmée les 22 et 23 décembre.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/16/los-angeles-golf-club-secures-final-playoff-spot-wtgl/93262098007/"
+    "titre": "China LPGA Championship : Mirabel Ting prend le large à Zhuhai",
+    "texte": "Auteure d'une carte de 68 (-3) sans bogey dans des conditions fraîches et venteuses à l'Orient Golf Club de Zhuhai, la Malaisienne Mirabel Ting (-5 total) compte trois coups d'avance à mi-parcours de la finale de saison du China LPGA Tour. Elle devance la Chinoise Ren Yijia (-2), leader de l'ordre du mérite, et la Hongkongaise Hu Jing (-1), tandis que la tenante du titre Shi Yuli occupe la 4e place (+1). L'amatrice shanghaïenne Cao Ke, 13 ans, figure en tête chez les amateurs après un deuxième tour en 70 (-1).",
+    "source_nom": "Xinhua",
+    "source_url": "https://english.news.cn/20261218/9f8c2b796d0b48bbb248966d0eb5a5e1/c.html"
    },
    {
-    "titre": "Julien Sale raconte son coup gagnant à Maurice",
-    "texte": "Dans le podcast Swing de L'Équipe, le vainqueur du Mauritius Open explique avoir préféré le fer 5 au fer 4 pour son deuxième coup au 18, à environ 245 mètres du drapeau, à cause d'une touffe d'herbe devant la balle et d'une légère pluie. Il comptait sur le roulement : la balle s'est arrêtée près du drapeau, avant l'eagle de la victoire.",
-    "source_nom": "Golf Post",
-    "source_url": "https://www.golfpost.com/fr/julien-sale-sur-son-coup-gagnant-pourquoi-il-a-choisi-un-5-fer-a-mauritius-8886339/"
+    "titre": "PNC Championship : Goosen remplace Price, les départs de samedi fixés",
+    "texte": "À la veille du coup d'envoi samedi à Orlando (19-20 décembre), Retief Goosen et son fils Leo ont remplacé Nick et Greg Price dans le champ des 20 équipes familiales. Les tenants du titre Matt et Carson Kuchar partiront avec Steve et Izzi Stricker, tandis que Brooks et Bob Koepka partageront leur partie avec John Daly et John Daly II. Nelly Korda et son père Petr figurent également parmi les têtes d'affiche de ce scramble sur deux tours.",
+    "sources": [
+     {
+      "nom": "Sky Sports",
+      "url": "https://www.skysports.com/golf/news/13624369/pnc-championship-field-format-prize-purse-as-brooks-koepka-headlines-field-while-tiger-woods-opts-to-skip-team-event"
+     },
+     {
+      "nom": "The Fairway File",
+      "url": "https://thefairwayfile.com/tournaments/pnc-championship-2026/"
+     }
+    ]
+   },
+   {
+    "titre": "WTGL : place aux play-offs dès dimanche",
+    "texte": "Après 37 jours de saison régulière, quatre des cinq franchises disputent les play-offs de la saison inaugurale de la WTGL, la nouvelle ligue féminine indoor. Les demi-finales opposent Atlanta Drive à New York dimanche 20 décembre puis Motor City à Los Angeles lundi 21, avant une finale au meilleur des trois matchs les 22 et 23 décembre.",
+    "source_nom": "Golf Digest",
+    "source_url": "https://www.golfdigest.com/story/wtgl-playoff-preview"
+   },
+   {
+    "titre": "Legacy League : un nouveau circuit par équipes pour d'anciens sportifs",
+    "texte": "Golf Digest annonce le lancement de la Legacy League, un circuit de golf par équipes réunissant d'anciens sportifs américains de renom, dont Tony Romo, Brian Urlacher, Brett Hull, Josh Donaldson et Aaron Boone. Treize équipes de quatre joueurs, chacune liée à une grande ville sportive, disputeront dix tournois en best-ball, avec un coup d'envoi annoncé le 24 janvier au Mexique (El Camaleón Mayakoba) et une étape prévue à St Andrews.",
+    "source_nom": "Golf Digest",
+    "source_url": "https://www.golfdigest.com/post/legacy-league-golf-league-tony-romo-brett-hull-jeremy-roenick-gary-sheffield"
+   },
+   {
+    "titre": "LET : la Canadienne Anna Huang vise encore plus haut en 2027",
+    "texte": "À 18 ans, Anna Huang sort d'une saison marquée par trois victoires sur le Ladies European Tour — dont la finale en Espagne fin novembre, devenant la plus jeune joueuse à atteindre trois titres sur le circuit — ainsi qu'une 4e place au CPKC Women's Open. Dans un entretien accordé jeudi à La Presse canadienne, la joueuse de Vancouver explique vouloir s'appuyer sur ce gain de confiance pour franchir un nouveau cap en 2027.",
+    "source_nom": "The Canadian Press",
+    "source_url": "https://chatnewstoday.ca/2026/12/17/vancouver-teenager-huangs-three-european-wins-a-highlight-for-canadian-golf-in-2026/"
+   },
+   {
+    "titre": "Amateur : 33 pays réunis à la UAE Golf Cup d'Al Ain",
+    "texte": "La troisième édition de la UAE Golf Cup a débuté jeudi à l'Al Ain Equestrian, Shooting & Golf Club, aux Émirats arabes unis, avec des golfeurs amateurs issus de 33 pays. Organisée par la Fédération émirienne de golf jusqu'au dimanche 20 décembre, la compétition comprend des tableaux individuels masculin et féminin ainsi qu'un classement par équipes.",
+    "source_nom": "Aletihad (WAM)",
+    "source_url": "https://en.aletihad.ae/news/sport/4712906/uae-golf-cup-kicks-off-in-al-ain-with-participation-from-33"
    }
   ],
-  "maj": "2026-12-17T07:29:17+01:00"
+  "maj": "2026-12-18T07:29:00+01:00"
  }
 }
