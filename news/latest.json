@@ -1,83 +1,87 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797575340,
- "publie_le": "2026-12-18T07:29:00+01:00",
+ "version": 1797661930,
+ "publie_le": "2026-12-19T07:32:10+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Trêve des grands circuits : fenêtre élargie à la journée du 17 décembre.",
+  "note": "Trêve des grands circuits : fenêtre élargie à la journée du 18 décembre.",
   "news": [
    {
-    "titre": "PGA Tour : Patrick Reed fera son retour en janvier",
-    "texte": "Patrick Reed (36 ans) a annoncé jeudi qu'il disputera The American Express (21-24 janvier) puis The Sentry (27-30 janvier), en Californie, pour entamer son retour à temps plein sur le PGA Tour. Quatrième de la Race to Dubai 2026 avec deux victoires sur le DP World Tour, l'Américain renonce du même coup à défendre son titre au Hero Dubai Desert Classic. Actuel 33e mondial, le vainqueur du Masters 2018 pourra également prétendre aux Signature Events par invitation ou via le top 30 mondial.",
-    "sources": [
-     {
-      "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/17/patrick-reed-to-play-american-express-the-sentry-to-begin-2027-season"
-     },
-     {
-      "nom": "Golfmagic",
-      "url": "https://www.golfmagic.com/tour/pga-tour/patrick-reed-snubs-dp-world-tour-title-defence-make-pga-tour-return"
-     }
-    ]
-   },
-   {
-    "titre": "Q-School du LET : Davina Xanh creuse l'écart, Emma Falcher 22e",
-    "texte": "À l'issue du deuxième tour de la finale des cartes à Marrakech, l'amatrice anglaise Davina Xanh (67, 65) mène à -13 avec trois coups d'avance sur la Suédoise Corinne Viden et la Thaïlandaise Napat Lertsadwattana (-10). Côté Françaises, Emma Falcher est la mieux placée au 22e rang (-3 après deux cartes de 71), juste hors du top 20 qualificatif pour la catégorie 12 du LET 2027. Vanessa Bouvet, Lou Deltombe, Joanna Klatten et Loïs Lau suivent au 47e rang (-1), devant Alice Kong (70e, +1), Agathe Sauzon et Anaïs Meyssonnier (105e, +4), Lucie Malchirand (121e, +6) et Lucie André (143e, +10).",
+    "titre": "Q-School du LET : Davina Xanh résiste, les Françaises encore loin du top 20",
+    "texte": "À l'issue du troisième tour de la finale des cartes à Marrakech, l'amatrice anglaise Davina Xanh (67, 65, 71) conserve la tête à -15, mais ne compte plus qu'un coup d'avance sur la Thaïlandaise Napat Lertsadwattana et la Suédoise Corinne Viden (2e à -14), devant l'Allemande Isi Gabsa (4e à -11). Côté Françaises, aucune joueuse ne figure dans le top 20 qualificatif pour la catégorie 12 du LET 2027 (provisoirement à -6, 17e place) : l'amatrice Alice Kong (68 vendredi) et Vanessa Bouvet (70) occupent la 27e place à -4, devant Emma Falcher (37e à -3), Lou Deltombe (49e à -2) et Loïs Lau (63e dans le par), juste au-dessus du cut du quatrième tour (top 65). Joanna Klatten (70e à +1), Agathe Sauzon (77e à +2), Lucie Malchirand (126e à +8), Anaïs Meyssonnier (130e à +9) et Lucie André (140e à +11) restent en retrait avant la journée décisive de samedi.",
     "source_nom": "Golf Post (classement LET)",
     "source_url": "https://www.golfpost.com/tournaments/ladies-european-tour-lalla-aicha-q-school-final-stage-2026/leaderboard/"
    },
    {
-    "titre": "Q-School du LET : la Chinoise Yujie Liu, 16 ans, dans le top 10",
-    "texte": "Joueuse la mieux classée engagée cette semaine à Marrakech, l'amatrice chinoise Yujie « Victoria » Liu, âgée de 16 ans, pointe à la 6e place (-6) après deux tours en 69 et 70. Elle fait partie des 148 concurrentes en lice sur cinq tours pour tenter de décrocher l'une des vingt cartes complètes du Ladies European Tour 2027.",
-    "source_nom": "Golfweek",
-    "source_url": "https://www.centraloregondaily.com/sports/sixteen-year-old-amateur-off-to-flying-start-at-let-q-school/article_a7bf746f-ad95-55a3-82f5-ec366f188ccc.html"
-   },
-   {
-    "titre": "China LPGA Championship : Mirabel Ting prend le large à Zhuhai",
-    "texte": "Auteure d'une carte de 68 (-3) sans bogey dans des conditions fraîches et venteuses à l'Orient Golf Club de Zhuhai, la Malaisienne Mirabel Ting (-5 total) compte trois coups d'avance à mi-parcours de la finale de saison du China LPGA Tour. Elle devance la Chinoise Ren Yijia (-2), leader de l'ordre du mérite, et la Hongkongaise Hu Jing (-1), tandis que la tenante du titre Shi Yuli occupe la 4e place (+1). L'amatrice shanghaïenne Cao Ke, 13 ans, figure en tête chez les amateurs après un deuxième tour en 70 (-1).",
-    "source_nom": "Xinhua",
-    "source_url": "https://english.news.cn/20261218/9f8c2b796d0b48bbb248966d0eb5a5e1/c.html"
-   },
-   {
-    "titre": "PNC Championship : Goosen remplace Price, les départs de samedi fixés",
-    "texte": "À la veille du coup d'envoi samedi à Orlando (19-20 décembre), Retief Goosen et son fils Leo ont remplacé Nick et Greg Price dans le champ des 20 équipes familiales. Les tenants du titre Matt et Carson Kuchar partiront avec Steve et Izzi Stricker, tandis que Brooks et Bob Koepka partageront leur partie avec John Daly et John Daly II. Nelly Korda et son père Petr figurent également parmi les têtes d'affiche de ce scramble sur deux tours.",
+    "titre": "China LPGA Championship : Mirabel Ting entre dans l'histoire à Zhuhai",
+    "texte": "La Malaisienne Mirabel Ting (21 ans) est devenue vendredi la première joueuse non chinoise à remporter le China LPGA Championship, finale de saison du circuit disputée sur trois tours à l'Orient Golf Club de Zhuhai. Dans une dernière journée perturbée par la pluie, elle a rendu une carte dans le par (71) pour s'imposer à -5 total (208), un coup devant la Hongkongaise Hu Jing (68 vendredi, 2e à -4). Troisième à cinq coups après un dernier tour en 73, la Chinoise Ren Yijia (17 ans) décroche malgré tout l'ordre du mérite et sa carte pour le KLPGA Tour 2027, tandis que Ting, joueuse de l'année sur l'Epson Tour, rejoindra le LPGA Tour la saison prochaine.",
     "sources": [
      {
-      "nom": "Sky Sports",
-      "url": "https://www.skysports.com/golf/news/13624369/pnc-championship-field-format-prize-purse-as-brooks-koepka-headlines-field-while-tiger-woods-opts-to-skip-team-event"
+      "nom": "APGC",
+      "url": "https://www.apgc.online/china-lpg-tour-honours-for-ting-and-ren/"
      },
      {
-      "nom": "The Fairway File",
-      "url": "https://thefairwayfile.com/tournaments/pnc-championship-2026/"
+      "nom": "The Star",
+      "url": "https://www.thestar.com.my/sport/golf/2026/12/19/mirabel-ting-makes-history-as-first-non-chinese-winner-of-china-lpga-championship"
      }
     ]
    },
    {
-    "titre": "WTGL : place aux play-offs dès dimanche",
-    "texte": "Après 37 jours de saison régulière, quatre des cinq franchises disputent les play-offs de la saison inaugurale de la WTGL, la nouvelle ligue féminine indoor. Les demi-finales opposent Atlanta Drive à New York dimanche 20 décembre puis Motor City à Los Angeles lundi 21, avant une finale au meilleur des trois matchs les 22 et 23 décembre.",
-    "source_nom": "Golf Digest",
-    "source_url": "https://www.golfdigest.com/story/wtgl-playoff-preview"
+    "titre": "Jeux olympiques 2032 : le golf sous évaluation pour Brisbane, l'IGF confiante",
+    "texte": "Le Comité international olympique n'a pas retenu le golf dans sa première liste de 38 disciplines recommandées pour les Jeux olympiques de Brisbane 2032, qui en compteront 47 au total. Le golf entre ainsi en phase d'évaluation comparative pour l'une des neuf places restantes, aux côtés d'autres sports déjà présents comme le water-polo ou le hockey sur gazon et de disciplines candidates, avant une décision attendue en avril 2027. Déjà assuré de figurer au programme de Los Angeles 2028 au Riviera Country Club avec l'ajout d'une épreuve mixte par équipes, le golf reste défendu par la Fédération internationale (IGF), qui s'est dite confiante quant à son maintien en 2032.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/2026/12/18/olympic-golf-under-evaluation-2032-brisbane-games/93296606007/"
    },
    {
-    "titre": "Legacy League : un nouveau circuit par équipes pour d'anciens sportifs",
-    "texte": "Golf Digest annonce le lancement de la Legacy League, un circuit de golf par équipes réunissant d'anciens sportifs américains de renom, dont Tony Romo, Brian Urlacher, Brett Hull, Josh Donaldson et Aaron Boone. Treize équipes de quatre joueurs, chacune liée à une grande ville sportive, disputeront dix tournois en best-ball, avec un coup d'envoi annoncé le 24 janvier au Mexique (El Camaleón Mayakoba) et une étape prévue à St Andrews.",
-    "source_nom": "Golf Digest",
-    "source_url": "https://www.golfdigest.com/post/legacy-league-golf-league-tony-romo-brett-hull-jeremy-roenick-gary-sheffield"
+    "titre": "France : Axelle Guillemard lauréate de la bourse Catherine Lacoste 2026",
+    "texte": "L'amatrice française Axelle Guillemard a été désignée lauréate de la bourse amateur Catherine Lacoste 2026, attribuée dans le cadre du partenariat entre le Fonds de dotation POROSUS et la Fédération française de golf. Dotée d'une aide de 10 000 euros, cette distinction récompense le parcours sportif, l'engagement et les qualités humaines d'une jeune golfeuse amateur afin de l'accompagner dans la suite de sa progression.",
+    "source_nom": "Swing Féminin",
+    "source_url": "https://swing-feminin.com/axelle-guillemard-laureate-de-la-bourse-catherine-lacoste-2026/"
    },
    {
-    "titre": "LET : la Canadienne Anna Huang vise encore plus haut en 2027",
-    "texte": "À 18 ans, Anna Huang sort d'une saison marquée par trois victoires sur le Ladies European Tour — dont la finale en Espagne fin novembre, devenant la plus jeune joueuse à atteindre trois titres sur le circuit — ainsi qu'une 4e place au CPKC Women's Open. Dans un entretien accordé jeudi à La Presse canadienne, la joueuse de Vancouver explique vouloir s'appuyer sur ce gain de confiance pour franchir un nouveau cap en 2027.",
-    "source_nom": "The Canadian Press",
-    "source_url": "https://chatnewstoday.ca/2026/12/17/vancouver-teenager-huangs-three-european-wins-a-highlight-for-canadian-golf-in-2026/"
+    "titre": "PNC Championship : Brooks Koepka enfin réuni avec son père Bob",
+    "texte": "Neuf ans après être devenu éligible grâce à sa victoire à l'US Open 2017, Brooks Koepka dispute ce week-end son premier PNC Championship à Orlando au côté de son père Bob, ancien joueur d'index +1 aujourd'hui classé 8. De retour sur le PGA Tour cette saison, le quintuple vainqueur en Majeur fait partie des deux débutants majeurs de cette édition avec Cameron Young, alors que le premier tour du scramble sur 36 trous s'ouvre ce samedi au Ritz-Carlton Golf Club.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/18/brooks-koepka-father-bob-team-up-for-first-time-2026-pnc-championship/93298410007/"
    },
    {
-    "titre": "Amateur : 33 pays réunis à la UAE Golf Cup d'Al Ain",
-    "texte": "La troisième édition de la UAE Golf Cup a débuté jeudi à l'Al Ain Equestrian, Shooting & Golf Club, aux Émirats arabes unis, avec des golfeurs amateurs issus de 33 pays. Organisée par la Fédération émirienne de golf jusqu'au dimanche 20 décembre, la compétition comprend des tableaux individuels masculin et féminin ainsi qu'un classement par équipes.",
-    "source_nom": "Aletihad (WAM)",
-    "source_url": "https://en.aletihad.ae/news/sport/4712906/uae-golf-cup-kicks-off-in-al-ain-with-participation-from-33"
+    "titre": "Taiwan Mobile Ladies Open : Yoo Ji-na s'impose avec six coups d'avance",
+    "texte": "La Sud-Coréenne Yoo Ji-na a remporté vendredi le Taiwan Mobile Ladies Open, épreuve co-sanctionnée par le KLPGA Dream Tour et le TLPGA disputée au Taihung Golf Club (par 72) et dotée de 10 millions de dollars taïwanais (environ 304 000 dollars). Auteure d'une dernière carte de 68 (-4), elle boucle les trois tours à -15 total (201 : 67, 66, 68) avec six coups d'avance sur la Thaïlandaise Cholchewa Wonggras (19 ans), 2e. Ce succès permet à Yoo, redescendue sur le Dream Tour après avoir perdu sa carte sur le KLPGA, de se relancer avant la saison 2027.",
+    "source_nom": "The Herald Business",
+    "source_url": "https://biz.heraldcorp.com/article/10974442"
+   },
+   {
+    "titre": "Ryder Cup : Rory McIlroy vise le record de points de Sergio Garcia",
+    "texte": "Invité du podcast Howler Sports de la chaîne irlandaise RTÉ, Rory McIlroy a confirmé que devenir le meilleur marqueur de l'histoire de la Ryder Cup figure parmi ses grands objectifs de fin de carrière. Le Nord-Irlandais, qui estime se situer à environ sept points du record détenu par Sergio Garcia (28,5 points), envisage d'atteindre cette marque d'ici l'édition 2031 à Camiral, en Espagne, sur le parcours qu'il doit co-dessiner avec Gil Hanse, après les rendez-vous d'Adare Manor (2027) et des États-Unis (2029).",
+    "source_nom": "Golfmagic",
+    "source_url": "https://www.golfmagic.com/tour/ryder-cup/rory-mcilroy-outlines-final-career-goals-bold-ryder-cup-claim"
+   },
+   {
+    "titre": "PGTI : Veer Ahlawat conserve le CIDCO Open par neuf coups",
+    "texte": "L'Indien Veer Ahlawat a conservé vendredi son titre au CIDCO Open, quatrième étape de la saison 2026-2027 du circuit professionnel indien (PGTI), disputée à Navi Mumbai. Auteur d'une dernière carte de 65 (-6) après avoir bouclé l'aller sans aucun bogey sur l'ensemble des quatre tours (64, 65, 64, 65), il décroche son septième titre sur le circuit avec neuf coups d'avance sur son compatriote Khalin Joshi (2e à -17, 267) et treize sur Angad Cheema (3e à -13, 271).",
+    "source_nom": "Greater Kashmir (PTI)",
+    "source_url": "https://www.greaterkashmir.com/sports/veer-ahlawat-claims-7th-career-pgti-title-win-12925294"
+   },
+   {
+    "titre": "Dixie Amateur : Nicholas Pisarski sacré en Floride",
+    "texte": "L'étudiant américain Nicholas Pisarski (Temple University) a remporté vendredi le Dixie Amateur, réduit à 54 trous en raison de la météo sur le parcours d'Eagle Trace à Coral Springs, en Floride. Auteur d'une dernière carte de 67 (-5), il conclut à -11 total (205 : 69, 69, 67) et devance de trois coups Davis Daigle et Liam Nelson, qui terminent tous deux à la 2e place (-8, 208).",
+    "source_nom": "AmateurGolf.com",
+    "source_url": "https://www.amateurgolf.com/golf-tournament-news/dixie-amateur-2026-final-nicholas-pisarski-wins"
+   },
+   {
+    "titre": "PGA Tournament Series : Vince Drahman s'impose en Floride",
+    "texte": "Vince Drahman a remporté vendredi la quatrième épreuve des PGA Tournament Series au PGA Golf Club (parcours Wanamaker, Floride) grâce à une dernière carte de 65 (-7). À -11 total (133 sur 36 trous), le directeur d'instruction d'Old Oakland (Indiana), battu trois fois en play-off dans cette série en 2023, s'impose cette fois avec deux coups d'avance sur Michael Balcar et empoche 7 000 dollars.",
+    "source_nom": "PGA.com",
+    "source_url": "https://www.pga.com/story/indianas-vince-drahman-wins-event-no-4-in-pga-tournament-series"
+   },
+   {
+    "titre": "Espagne : la finale des Nin9r Games lancée à Montecastillo",
+    "texte": "Le Barceló Montecastillo Golf accueille depuis vendredi et jusqu'à dimanche la finale des Nin9r Games, compétition par équipes disputée sur neuf trous réunissant les huit meilleures formations du Circuito Nacional de la PGA d'Espagne, avec 70 000 euros de dotation. Plusieurs figures du golf espagnol, dont Álvaro Quirós, Alejandro Cañizares, Manu Elvira, José Manuel Lara, Alfredo García Heredia et Harang Lee, participent à ce rendez-vous dont les demi-finales se jouent samedi avant la finale dimanche.",
+    "source_nom": "OpenGolf.es",
+    "source_url": "https://opengolf.es/actualidad/montecastillo-reune-a-ocho-equipos-y-grandes-figuras-del-golf-espanol-en-los-nin9r-games/"
    }
   ],
-  "maj": "2026-12-18T07:29:00+01:00"
+  "maj": "2026-12-19T07:32:10+01:00"
  }
 }
