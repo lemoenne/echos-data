@@ -1,87 +1,73 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797661930,
- "publie_le": "2026-12-19T07:32:10+01:00",
+ "version": 1797748096,
+ "publie_le": "2026-12-20T07:28:16+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Trêve des grands circuits : fenêtre élargie à la journée du 18 décembre.",
+  "note": "Fenêtre élargie : peu de tournois ce week-end, les sujets plus anciens sont datés.",
   "news": [
    {
-    "titre": "Q-School du LET : Davina Xanh résiste, les Françaises encore loin du top 20",
-    "texte": "À l'issue du troisième tour de la finale des cartes à Marrakech, l'amatrice anglaise Davina Xanh (67, 65, 71) conserve la tête à -15, mais ne compte plus qu'un coup d'avance sur la Thaïlandaise Napat Lertsadwattana et la Suédoise Corinne Viden (2e à -14), devant l'Allemande Isi Gabsa (4e à -11). Côté Françaises, aucune joueuse ne figure dans le top 20 qualificatif pour la catégorie 12 du LET 2027 (provisoirement à -6, 17e place) : l'amatrice Alice Kong (68 vendredi) et Vanessa Bouvet (70) occupent la 27e place à -4, devant Emma Falcher (37e à -3), Lou Deltombe (49e à -2) et Loïs Lau (63e dans le par), juste au-dessus du cut du quatrième tour (top 65). Joanna Klatten (70e à +1), Agathe Sauzon (77e à +2), Lucie Malchirand (126e à +8), Anaïs Meyssonnier (130e à +9) et Lucie André (140e à +11) restent en retrait avant la journée décisive de samedi.",
-    "source_nom": "Golf Post (classement LET)",
-    "source_url": "https://www.golfpost.com/tournaments/ladies-european-tour-lalla-aicha-q-school-final-stage-2026/leaderboard/"
+    "titre": "PNC Championship : les Duval en tête après le premier tour",
+    "texte": "David Duval et son fils Brady ont rendu une carte de 58, soit 14 coups sous le par, samedi à Orlando. Ils comptent un coup d'avance sur les équipes Goosen et Stenson, avant le second tour dimanche.",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/19/pnc-championship-round-1-recap-2026-team-koepka-daly-korda-kuchar-ritz-carlton-golf-club"
    },
    {
-    "titre": "China LPGA Championship : Mirabel Ting entre dans l'histoire à Zhuhai",
-    "texte": "La Malaisienne Mirabel Ting (21 ans) est devenue vendredi la première joueuse non chinoise à remporter le China LPGA Championship, finale de saison du circuit disputée sur trois tours à l'Orient Golf Club de Zhuhai. Dans une dernière journée perturbée par la pluie, elle a rendu une carte dans le par (71) pour s'imposer à -5 total (208), un coup devant la Hongkongaise Hu Jing (68 vendredi, 2e à -4). Troisième à cinq coups après un dernier tour en 73, la Chinoise Ren Yijia (17 ans) décroche malgré tout l'ordre du mérite et sa carte pour le KLPGA Tour 2027, tandis que Ting, joueuse de l'année sur l'Epson Tour, rejoindra le LPGA Tour la saison prochaine.",
-    "sources": [
-     {
-      "nom": "APGC",
-      "url": "https://www.apgc.online/china-lpg-tour-honours-for-ting-and-ren/"
-     },
-     {
-      "nom": "The Star",
-      "url": "https://www.thestar.com.my/sport/golf/2026/12/19/mirabel-ting-makes-history-as-first-non-chinese-winner-of-china-lpga-championship"
-     }
-    ]
+    "titre": "McIlroy confirme des discussions avec le DP World Tour",
+    "texte": "Rory McIlroy a reconnu des échanges avec les dirigeants du circuit européen sur la façon de l'aider, y compris un éventuel rôle d'actionnaire. Il précise que rien n'est encore décidé et évoque un calendrier mondial qui changera en 2028. (18 déc.)",
+    "source_nom": "Billionaires Africa",
+    "source_url": "https://www.billionaires.africa/2026/12/19/golf-star-rory-mcilroy-in-talks-to-invest-in-europes-dp-world-tour/"
    },
    {
-    "titre": "Jeux olympiques 2032 : le golf sous évaluation pour Brisbane, l'IGF confiante",
-    "texte": "Le Comité international olympique n'a pas retenu le golf dans sa première liste de 38 disciplines recommandées pour les Jeux olympiques de Brisbane 2032, qui en compteront 47 au total. Le golf entre ainsi en phase d'évaluation comparative pour l'une des neuf places restantes, aux côtés d'autres sports déjà présents comme le water-polo ou le hockey sur gazon et de disciplines candidates, avant une décision attendue en avril 2027. Déjà assuré de figurer au programme de Los Angeles 2028 au Riviera Country Club avec l'ajout d'une épreuve mixte par équipes, le golf reste défendu par la Fédération internationale (IGF), qui s'est dite confiante quant à son maintien en 2032.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/2026/12/18/olympic-golf-under-evaluation-2032-brisbane-games/93296606007/"
+    "titre": "McIlroy pourrait lever le pied en 2027",
+    "texte": "Après son 34e rang à l'Open d'Australie, le Nord-Irlandais envisage de ne plus jouer nulle part après la Ryder Cup, et ce jusqu'en 2028, si la saison se passe bien. Il parle d'une possible sabbatique.",
+    "source_nom": "AFP / Manila Times",
+    "source_url": "https://www.manilatimes.net/2026/12/20/sports/mcilroy-to-help-design-2031-ryder-cup-course/2494857"
    },
    {
-    "titre": "France : Axelle Guillemard lauréate de la bourse Catherine Lacoste 2026",
-    "texte": "L'amatrice française Axelle Guillemard a été désignée lauréate de la bourse amateur Catherine Lacoste 2026, attribuée dans le cadre du partenariat entre le Fonds de dotation POROSUS et la Fédération française de golf. Dotée d'une aide de 10 000 euros, cette distinction récompense le parcours sportif, l'engagement et les qualités humaines d'une jeune golfeuse amateur afin de l'accompagner dans la suite de sa progression.",
-    "source_nom": "Swing Féminin",
-    "source_url": "https://swing-feminin.com/axelle-guillemard-laureate-de-la-bourse-catherine-lacoste-2026/"
+    "titre": "Ryder Cup 2031 : McIlroy et Gil Hanse dessineront le parcours de Camiral",
+    "texte": "Ryder Cup Europe a annoncé que Rory McIlroy et l'architecte Gil Hanse concevront le nouveau parcours de Camiral, en Catalogne. Ouverture prévue fin 2029 pour la première Ryder Cup en Espagne depuis 1997. (16 déc.)",
+    "source_nom": "DP World Tour",
+    "source_url": "https://www.europeantour.com/dpworld-tour/article/rory-mcilroy-and-gil-hanse-to-design-2031-ryder-cup-course-at-camiral"
    },
    {
-    "titre": "PNC Championship : Brooks Koepka enfin réuni avec son père Bob",
-    "texte": "Neuf ans après être devenu éligible grâce à sa victoire à l'US Open 2017, Brooks Koepka dispute ce week-end son premier PNC Championship à Orlando au côté de son père Bob, ancien joueur d'index +1 aujourd'hui classé 8. De retour sur le PGA Tour cette saison, le quintuple vainqueur en Majeur fait partie des deux débutants majeurs de cette édition avec Cameron Young, alors que le premier tour du scramble sur 36 trous s'ouvre ce samedi au Ritz-Carlton Golf Club.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/18/brooks-koepka-father-bob-team-up-for-first-time-2026-pnc-championship/93298410007/"
+    "titre": "Patrick Reed de retour sur le PGA Tour en janvier",
+    "texte": "Quatre ans après son départ pour LIV Golf, Patrick Reed a annoncé qu'il jouerait The Sentry puis The American Express pour ouvrir sa saison 2027 en tant que membre à plein temps. (17 déc.)",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/17/patrick-reed-to-play-american-express-the-sentry-to-begin-2027-season"
    },
    {
-    "titre": "Taiwan Mobile Ladies Open : Yoo Ji-na s'impose avec six coups d'avance",
-    "texte": "La Sud-Coréenne Yoo Ji-na a remporté vendredi le Taiwan Mobile Ladies Open, épreuve co-sanctionnée par le KLPGA Dream Tour et le TLPGA disputée au Taihung Golf Club (par 72) et dotée de 10 millions de dollars taïwanais (environ 304 000 dollars). Auteure d'une dernière carte de 68 (-4), elle boucle les trois tours à -15 total (201 : 67, 66, 68) avec six coups d'avance sur la Thaïlandaise Cholchewa Wonggras (19 ans), 2e. Ce succès permet à Yoo, redescendue sur le Dream Tour après avoir perdu sa carte sur le KLPGA, de se relancer avant la saison 2027.",
-    "source_nom": "The Herald Business",
-    "source_url": "https://biz.heraldcorp.com/article/10974442"
+    "titre": "LET Q-School à Marrakech : deux joueuses en tête avant le dernier tour",
+    "texte": "Après quatre tours sur cinq, la Thaïlandaise Napat Lertsadwattana et la Danoise Marie Madsen sont 1re à 17 sous le par. La Suédoise Corinne Viden est 3e à 15 sous. (19 déc.)",
+    "source_nom": "Golf Post",
+    "source_url": "https://www.golfpost.com/tournaments/ladies-european-tour-lalla-aicha-q-school-final-stage-2026/"
    },
    {
-    "titre": "Ryder Cup : Rory McIlroy vise le record de points de Sergio Garcia",
-    "texte": "Invité du podcast Howler Sports de la chaîne irlandaise RTÉ, Rory McIlroy a confirmé que devenir le meilleur marqueur de l'histoire de la Ryder Cup figure parmi ses grands objectifs de fin de carrière. Le Nord-Irlandais, qui estime se situer à environ sept points du record détenu par Sergio Garcia (28,5 points), envisage d'atteindre cette marque d'ici l'édition 2031 à Camiral, en Espagne, sur le parcours qu'il doit co-dessiner avec Gil Hanse, après les rendez-vous d'Adare Manor (2027) et des États-Unis (2029).",
+    "titre": "Julien Sale s'impose à l'AfrAsia Bank Mauritius Open (13 déc.)",
+    "texte": "Le Français a signé un eagle au 18 pour gagner, à 20 sous le par, avec un coup d'avance sur l'Australien Austin Bautista. C'est son premier titre sur le DP World Tour, avec une dernière carte de 66.",
+    "source_nom": "Sky Sports",
+    "source_url": "https://www.skysports.com/golf/news/13623257/dp-world-tour-julien-sale-claims-maiden-title-with-dramatic-eagle-on-final-hole-at-afrasia-bank-mauritius-open"
+   },
+   {
+    "titre": "Q-School du PGA Tour : Debove et Pavon sans carte (13 déc.)",
+    "texte": "Quentin Debove termine 59e à 2 sous le par après deux bogeys sur les trois derniers trous. Matthieu Pavon est 87e à 1 au-dessus du par. Aucun des deux ne décroche l'une des cinq cartes, mais Pavon conserve un accès conditionnel au PGA Tour.",
+    "source_nom": "Équipe-France",
+    "source_url": "https://www.equipe-france.fr/golf/pga-tour-masculin-2027-quentin-debove-et-matthieu-pavon-manquent-la-carte-du-pga-tour"
+   },
+   {
+    "titre": "Rico Hoey remporte la Q-School du PGA Tour (13 déc.)",
+    "texte": "Le Philippin termine à 14 sous le par (266) après un dernier tour de 69 et obtient son statut complet pour 2027. Cinq joueurs gagnent leur carte à Sawgrass, dont Greyson Sigg.",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/13/meet-the-five-2027-pga-tour-members-q-school-dyes-valley-course-sawgrass-country-club"
+   },
+   {
+    "titre": "Woad et Fitzpatrick gagnent le Grant Thornton Invitational (13 déc.)",
+    "texte": "Les Anglais Lottie Woad et Alex Fitzpatrick s'imposent à Naples avec deux coups d'avance, à 28 sous le par, devant Henseleit et Bridgeman.",
     "source_nom": "Golfmagic",
-    "source_url": "https://www.golfmagic.com/tour/ryder-cup/rory-mcilroy-outlines-final-career-goals-bold-ryder-cup-claim"
-   },
-   {
-    "titre": "PGTI : Veer Ahlawat conserve le CIDCO Open par neuf coups",
-    "texte": "L'Indien Veer Ahlawat a conservé vendredi son titre au CIDCO Open, quatrième étape de la saison 2026-2027 du circuit professionnel indien (PGTI), disputée à Navi Mumbai. Auteur d'une dernière carte de 65 (-6) après avoir bouclé l'aller sans aucun bogey sur l'ensemble des quatre tours (64, 65, 64, 65), il décroche son septième titre sur le circuit avec neuf coups d'avance sur son compatriote Khalin Joshi (2e à -17, 267) et treize sur Angad Cheema (3e à -13, 271).",
-    "source_nom": "Greater Kashmir (PTI)",
-    "source_url": "https://www.greaterkashmir.com/sports/veer-ahlawat-claims-7th-career-pgti-title-win-12925294"
-   },
-   {
-    "titre": "Dixie Amateur : Nicholas Pisarski sacré en Floride",
-    "texte": "L'étudiant américain Nicholas Pisarski (Temple University) a remporté vendredi le Dixie Amateur, réduit à 54 trous en raison de la météo sur le parcours d'Eagle Trace à Coral Springs, en Floride. Auteur d'une dernière carte de 67 (-5), il conclut à -11 total (205 : 69, 69, 67) et devance de trois coups Davis Daigle et Liam Nelson, qui terminent tous deux à la 2e place (-8, 208).",
-    "source_nom": "AmateurGolf.com",
-    "source_url": "https://www.amateurgolf.com/golf-tournament-news/dixie-amateur-2026-final-nicholas-pisarski-wins"
-   },
-   {
-    "titre": "PGA Tournament Series : Vince Drahman s'impose en Floride",
-    "texte": "Vince Drahman a remporté vendredi la quatrième épreuve des PGA Tournament Series au PGA Golf Club (parcours Wanamaker, Floride) grâce à une dernière carte de 65 (-7). À -11 total (133 sur 36 trous), le directeur d'instruction d'Old Oakland (Indiana), battu trois fois en play-off dans cette série en 2023, s'impose cette fois avec deux coups d'avance sur Michael Balcar et empoche 7 000 dollars.",
-    "source_nom": "PGA.com",
-    "source_url": "https://www.pga.com/story/indianas-vince-drahman-wins-event-no-4-in-pga-tournament-series"
-   },
-   {
-    "titre": "Espagne : la finale des Nin9r Games lancée à Montecastillo",
-    "texte": "Le Barceló Montecastillo Golf accueille depuis vendredi et jusqu'à dimanche la finale des Nin9r Games, compétition par équipes disputée sur neuf trous réunissant les huit meilleures formations du Circuito Nacional de la PGA d'Espagne, avec 70 000 euros de dotation. Plusieurs figures du golf espagnol, dont Álvaro Quirós, Alejandro Cañizares, Manu Elvira, José Manuel Lara, Alfredo García Heredia et Harang Lee, participent à ce rendez-vous dont les demi-finales se jouent samedi avant la finale dimanche.",
-    "source_nom": "OpenGolf.es",
-    "source_url": "https://opengolf.es/actualidad/montecastillo-reune-a-ocho-equipos-y-grandes-figuras-del-golf-espanol-en-los-nin9r-games/"
+    "source_url": "https://www.golfmagic.com/tour/pga-tour/grant-thornton-invitational-final-scores-and-prize-money-fitzpatrick-and-woad-capture"
    }
   ],
-  "maj": "2026-12-19T07:32:10+01:00"
+  "maj": "2026-12-20T07:28:16+01:00"
  }
 }
