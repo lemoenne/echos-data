@@ -1,66 +1,11 @@
 {
  "schema": 1,
  "kind": "semaine",
- "version": 1797237828,
- "publie_le": "2026-12-14T09:43:48+01:00",
+ "version": 1797842530,
+ "publie_le": "2026-12-21T09:42:10+01:00",
  "edition": {
-  "semaine": "2026-12-14",
-  "libelle": "14-20 décembre 2026",
-  "tournois": [
-   {
-    "id": "let-2026-QB24",
-    "nom": "Lalla Aïcha Q-School — finale",
-    "circuit": "Ladies European Tour",
-    "circuit_court": "LET",
-    "feminin": true,
-    "deb": "2026-12-16",
-    "fin": "2026-12-20",
-    "lieu": "Al Maaden Golf Marrakech et Royal Golf Marrakech, Marrakech, Maroc",
-    "url": "https://www.ladieseuropeantour.com/tournaments-information/QB24/2026",
-    "n_francais": 10,
-    "francais": [
-     {
-      "nom": "Lucie André",
-      "slug": "lucie-andre"
-     },
-     {
-      "nom": "Vanessa Bouvet",
-      "slug": "vanessa-bouvet"
-     },
-     {
-      "nom": "Lou Deltombe (am.)",
-      "slug": ""
-     },
-     {
-      "nom": "Emma Falcher",
-      "slug": "emma-falcher"
-     },
-     {
-      "nom": "Joanna Klatten",
-      "slug": "joanna-klatten"
-     },
-     {
-      "nom": "Alice Kong (am.)",
-      "slug": ""
-     },
-     {
-      "nom": "Lois Lau",
-      "slug": "lois-lau"
-     },
-     {
-      "nom": "Lucie Malchirand",
-      "slug": "lucie-malchirand"
-     },
-     {
-      "nom": "Anaïs Meyssonnier",
-      "slug": ""
-     },
-     {
-      "nom": "Agathe Sauzon",
-      "slug": "agathe-sauzon"
-     }
-    ]
-   }
-  ]
+  "semaine": "2026-12-21",
+  "libelle": "21-27 décembre 2026",
+  "tournois": []
  }
 }
