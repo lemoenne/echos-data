@@ -1,67 +1,79 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797834738,
- "publie_le": "2026-12-21T07:32:18+01:00",
+ "version": 1797921086,
+ "publie_le": "2026-12-22T07:31:26+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie : peu de tournois ce week-end, les sujets plus anciens sont datés.",
+  "note": "Fenêtre élargie : période creuse avant Noël, les sujets plus anciens sont datés.",
   "news": [
    {
-    "titre": "PNC Championship : victoire des Duval",
-    "texte": "David Duval et son fils Brady s'imposent à Orlando avec 27 coups sous le par, trois de mieux que Henrik Stenson et son fils Karl. Après un 58 samedi, ils ont signé un 59 dimanche avec six birdies d'affilée en début de parcours. Cameron Young et Retief Goosen, chacun avec leur père ou fils, prennent la 3e place à 23 sous le par.",
-    "source_nom": "PGA Tour (AP)",
-    "source_url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/20/pnc-championship-round-2-recap-2026-ritz-carlton-golf-club"
+    "titre": "PGA Tour : une saison d'automne réduite à six tournois en 2027",
+    "texte": "Le PGA Tour a dévoilé lundi son calendrier d'automne 2027 : six épreuves, du Biltmore Championship Asheville au RSM Classic, avec des étapes dans l'Utah, au Japon, au Mexique et aux Bermudes. Ces tournois serviront à placer les joueurs dans le nouveau système de 2028 : les 95 premiers rejoindront la Championship Series, les rangs 96 à 175 la Challenger Series.",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/21/2027-fedexcup-fall-schedule-revealed"
    },
    {
-    "titre": "Marie Madsen remporte la finale des cartes du LET",
-    "texte": "La Danoise Marie Madsen gagne la Lalla Aicha Q-School à Marrakech avec 23 coups sous le par, quatre de mieux que la Thaïlandaise Napat Lertsadwattana (2e). Dottie Ardina termine 3e à 16 sous le par. Madsen, passée pro en novembre, a déjà sa carte LPGA et obtient aussi un statut complet sur le LET.",
-    "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/golf-pro/ladies-european-tour/actualites/finale-des-cartes-du-let-vanessa-bouvet-frole-le-top-20-alice-kong-et-lou-deltombe-brillent"
+    "titre": "WTGL : Motor City file en finale",
+    "texte": "Brooke Henderson a validé la victoire 8-4 de Motor City sur Los Angeles, grâce à un up-and-down depuis un bunker puis un putt de 8 pieds pour le par. Motor City affrontera New York dans une finale au meilleur des trois matches, qui débute mardi au SoFi Center.",
+    "source_nom": "AP / Fox Sports",
+    "source_url": "https://www.foxsports.com/articles/golf/motor-city-rallies-to-beat-la-and-reach-wtgl-final"
    },
    {
-    "titre": "Cartes du LET : Vanessa Bouvet manque le top 20 d'un coup",
-    "texte": "Meilleure des Françaises à Marrakech, Vanessa Bouvet termine 23e à 9 sous le par après un dernier tour de 70 et aura un statut partiel en 2027. Les amateurs Alice Kong et Lou Deltombe (40e toutes les deux) et Emma Falcher (46e) obtiennent aussi un droit de jeu partiel. Joanna Klatten a manqué le cut de deux coups.",
-    "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/golf-pro/ladies-european-tour/actualites/finale-des-cartes-du-let-vanessa-bouvet-frole-le-top-20-alice-kong-et-lou-deltombe-brillent"
+    "titre": "LIV Golf : le patron de BC Partners revient sur l'échec du sauvetage",
+    "texte": "Ted Goldthorpe affirme que l'accord de 300 millions de dollars pour une ligue « LIV 2.0 » « aurait dû se faire », mais que son groupe a manqué de temps pour accorder contrats de joueurs et sponsors. Il récuse l'idée qu'un manque de stars ait fait capoter le projet. LIV avait été placée sous protection de la loi sur les faillites aux États-Unis en septembre.",
+    "source_nom": "Golfmagic",
+    "source_url": "https://www.golfmagic.com/tour/liv-golf/bc-partners-chief-explains-why-its-300m-deal-save-liv-golf-failed-it-shouldve"
    },
    {
-    "titre": "Deux Italiennes décrochent un statut partiel sur le LET",
-    "texte": "Alessia Nobilio (27e, 8 sous le par) et Benedetta Moresco (30e, 7 sous le par) ont obtenu une carte de catégorie 16 pour 2027 à l'issue de la Q-School à Marrakech. Cette catégorie offre moins d'opportunités de jeu que le statut complet réservé aux vingt premières.",
-    "source_nom": "Federgolf",
-    "source_url": "https://www.federgolf.it/news/in-primo-piano/lalla-aicha-q-school-assegnate-le-carte-per-il-let-2027/"
+    "titre": "Rory McIlroy confirme des discussions avec le DP World Tour",
+    "texte": "Dans des propos publiés le 18 décembre, le Nord-Irlandais reconnaît avoir échangé avec les dirigeants du circuit européen, mais assure que « rien n'est gravé dans le marbre ». Aucun montant ni montage n'a été évoqué, alors que le DP World Tour étudie des options d'investissement extérieur.",
+    "source_nom": "GolfMonster",
+    "source_url": "https://golfmonster.com/mcilroy-says-no-deal-set-in-stone-after-dp-world-tour-investment-talks/"
    },
    {
-    "titre": "WTGL : New York en finale, Atlanta de Charley Hull éliminé",
-    "texte": "Le New York Golf Club de Linn Grant s'est imposé 6-2 face à Atlanta Drive GC en demi-finale, après avoir été mené 2-0. Yana Wilson et Rose Zhang ont pesé dans les simples, et Atlanta a perdu du terrain après une pénalité d'un coup d'Andrea Lee. La seconde demi-finale, Los Angeles contre Motor City, est programmée dans la nuit de lundi à mardi.",
-    "source_nom": "Sky Sports",
-    "source_url": "https://www.skysports.com/golf/news/13626183/wtgl-charley-hulls-atlanta-drive-gc-knocked-out-as-new-york-golf-club-seal-6-2-victory-to-make-inaugural-finals"
-   },
-   {
-    "titre": "Hong Hyun-ji gagne le Golfzon China Open",
-    "texte": "La Sud-Coréenne s'impose à Chengdu avec 6 sous le par, deux coups devant Lee Jin-kyung, après un dernier tour de 70. Elle a fait la différence sur le par 5 du 18, où sa rivale a envoyé sa balle à l'eau. C'est la première victoire coréenne dans cette épreuve de golf sur simulateur créée en 2022.",
-    "source_nom": "Seoul Economic Daily",
-    "source_url": "https://en.sedaily.com/sports/2026/12/20/screen-golf-queen-hong-hyun-ji-wins-golfzon-china-open-for"
-   },
-   {
-    "titre": "Les Austrian Alpine Open 2027 n'auront pas lieu",
-    "texte": "Faute de sponsor principal, l'édition 2027 à Salzburg est annulée, et l'Autriche sera absente du calendrier du DP World Tour l'an prochain. L'organisateur Edwin Weindorfer évoque la situation économique et vise un retour en 2028. Le budget du tournoi était de 6 millions d'euros. (18-20 déc.)",
-    "source_nom": "sportsbusiness.at",
-    "source_url": "https://sportsbusiness.at/dp-world-tour-austrian-alpine-open-2027-in-salzburg-finden-nicht-statt/"
-   },
-   {
-    "titre": "Patrick Reed reviendra sur le PGA Tour en janvier",
-    "texte": "Après une saison 2026 sur le DP World Tour, avec deux victoires et la 4e place de la Race to Dubai, Reed jouera The American Express puis The Sentry pour démarrer 2027. Il retrouve deux tournois où il s'est imposé par le passé. (17 déc.)",
+    "titre": "Patrick Reed de retour sur le PGA Tour en janvier (17 déc.)",
+    "texte": "Quatrième de la Race to Dubai 2026 avec deux victoires, Patrick Reed a décroché son statut complet sur le PGA Tour pour 2027. Il rouvrira la saison à l'American Express (21-24 janvier) puis au Sentry (27-30 janvier).",
     "source_nom": "PGA Tour",
     "source_url": "https://www.pgatour.com/article/news/latest/2026/12/17/patrick-reed-to-play-american-express-the-sentry-to-begin-2027-season"
    },
    {
-    "titre": "Aaron Rai, premier lauréat du Rory McIlroy Award",
-    "texte": "Le DP World Tour récompense l'Anglais pour ses performances dans les quatre majeurs 2026, avec 1876,5 points de Race to Dubai, soit 42,5 de plus que Ryan Fox. Rai avait remporté l'US PGA Championship en mai. (mi-déc.)",
-    "source_nom": "DP World Tour",
-    "source_url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/aaron-rai-named-inaugural-winner-of-rory-mcilroy-award/"
+    "titre": "International Amateur : Leonardo Lavalle Díaz en tête avant le dernier tour",
+    "texte": "Le Mexicain Leonardo Lavalle Díaz (UAB) a rendu une carte de 67 lors du 3e tour à Innisbrook (Floride) et totalise 7 sous le par. Jack Gilbert, Alexander Rowland et Michael Shivers sont 2e à 5 sous le par. Le dernier tour se joue mardi.",
+    "source_nom": "CGNPlus",
+    "source_url": "https://cgnplus.com/2026/12/22/leonardo-lavalle-diaz-takes-two-stroke-lead-after-round-three-of-the-international-amateur/"
+   },
+   {
+    "titre": "Aaron Rai, premier lauréat du Rory McIlroy Award (19 déc.)",
+    "texte": "Cette nouvelle distinction du DP World Tour récompense le joueur ayant récolté le plus de points de Race to Dubai dans les quatre majeurs. Aaron Rai, vainqueur du PGA Championship, l'emporte avec 1 876,5 points, 42,5 de plus que Ryan Fox.",
+    "source_nom": "Golf Post",
+    "source_url": "https://www.golfpost.com/aaron-rai-named-first-winner-of-the-rory-mcilroy-award-888234775/"
+   },
+   {
+    "titre": "Japon : Jung Han-mil premier de l'école de qualification du JGTO (11 déc.)",
+    "texte": "Le Sud-Coréen de 35 ans a terminé 1er de la finale des cartes du Japan Golf Tour, à Chiba, et obtient son statut complet pour 2027. Il avait signé en juin sa première victoire sur le circuit coréen à sa 164e participation et compte jouer sur les deux circuits la saison prochaine.",
+    "source_nom": "Seoul Economic Daily",
+    "source_url": "https://en.sedaily.com/sports/2026/12/20/jung-han-mil-tops-japan-tour-q-school-vows-aggressive-golf"
+   },
+   {
+    "titre": "Classement mondial : Austin Smotherman entre dans le top 50 (20 déc.)",
+    "texte": "Dans le classement daté du 20 décembre, l'Américain passe de la 51e à la 50e place. Le haut du classement masculin, lui, ne bouge pas.",
+    "source_nom": "Golf Post",
+    "source_url": "https://www.golfpost.com/"
+   },
+   {
+    "titre": "Ryder Cup 2031 : McIlroy co-concevra le parcours de Camiral (16 déc.)",
+    "texte": "Rory McIlroy va travailler avec l'architecte Gil Hanse et son associé Jim Wagner sur le parcours qui accueillera la Ryder Cup 2031 à Camiral, en Espagne.",
+    "source_nom": "BBC Sport",
+    "source_url": "https://www.bbc.com/sport/golf/articles/c699ezdydz7jo"
+   },
+   {
+    "titre": "R&A et USGA : la consultation sur les règles locales de distance est close (18 déc.)",
+    "texte": "Les deux instances avaient proposé le 19 novembre deux règles locales sur le driver et la balle pour le plus haut niveau professionnel, applicables à partir du 1er janvier 2028. Les commentaires étaient attendus jusqu'au 18 décembre.",
+    "source_nom": "The R&A",
+    "source_url": "https://www.randa.org/articles/notice-and-comment-ods-and-ct-mlrs"
    }
   ],
-  "maj": "2026-12-21T07:32:18+01:00"
+  "maj": "2026-12-22T07:31:26+01:00"
  }
 }
