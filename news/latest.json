@@ -1,79 +1,79 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1797921086,
- "publie_le": "2026-12-22T07:31:26+01:00",
+ "version": 1798007083,
+ "publie_le": "2026-12-23T07:24:43+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
   "note": "Fenêtre élargie : période creuse avant Noël, les sujets plus anciens sont datés.",
   "news": [
    {
-    "titre": "PGA Tour : une saison d'automne réduite à six tournois en 2027",
-    "texte": "Le PGA Tour a dévoilé lundi son calendrier d'automne 2027 : six épreuves, du Biltmore Championship Asheville au RSM Classic, avec des étapes dans l'Utah, au Japon, au Mexique et aux Bermudes. Ces tournois serviront à placer les joueurs dans le nouveau système de 2028 : les 95 premiers rejoindront la Championship Series, les rangs 96 à 175 la Challenger Series.",
+    "titre": "WTGL : New York prend l'avantage face à Motor City en finale",
+    "texte": "New York Golf Club a battu Motor City Golf Club 4-1 mardi soir au SoFi Center de Palm Beach Gardens dans le premier match de la finale de la WTGL. Yana Wilson et la Suédoise Linn Grant ont mené 4-0 après les neuf trous en formule alternée, avant que Wilson ne scelle la victoire d'un putt de 18 pieds pour le par. New York mène 1-0 dans cette finale au meilleur des trois matches, qui se conclut mercredi soir.",
+    "source_nom": "ESPN",
+    "source_url": "https://www.espn.com/golf/story/_/id/50864231/new-york-beats-motor-city-take-lead-wtgl-finals"
+   },
+   {
+    "titre": "JO 2032 : Annika Sörenstam surprise par le réexamen de la place du golf",
+    "texte": "La Fédération internationale de golf (IGF) a été prise de court par la décision du CIO de soumettre le golf à une évaluation supplémentaire pour confirmer sa présence aux Jeux olympiques de Brisbane en 2032. Présidente de l'IGF, Annika Sörenstam s'est dite surprise par cette annonce, tout en restant confiante quant aux arguments de la discipline. Le CIO examine notamment l'attrait mondial, les coûts, la complexité opérationnelle et la représentation des athlètes.",
+    "source_nom": "Golf Channel",
+    "source_url": "https://www.golfchannel.com/pga-tour/news/annika-sorenstam-golf-olympic-sport-debate-is-stunning"
+   },
+   {
+    "titre": "PGA Tour : le Genesis Invitational proche d'un départ en Floride en 2028",
+    "texte": "Selon le Sports Business Journal, relayé par Golfweek, le tournoi parrainé par Tiger Woods serait proche d'un accord pour quitter Riviera Country Club et s'installer au PGA National Resort en Floride à partir de 2028. L'édition 2027 pourrait ainsi être la dernière disputée à Riviera, tandis que PGA National accueillerait une épreuve de la future Championship Series. Le PGA Tour et Cognizant devraient alors trouver une autre formule pour le Cognizant Classic après 2027.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/22/tiger-woods-genesis-invitational-move-florida-report/93345514007/"
+   },
+   {
+    "titre": "Carnet : Clint Eastwood, fidèle de Pebble Beach, est décédé à 96 ans",
+    "texte": "L'acteur et réalisateur américain Clint Eastwood s'est éteint mardi à l'âge de 96 ans. Golfeur passionné et ancien maire de Carmel-by-the-Sea, en Californie, il a longtemps été l'une des figures amateurs emblématiques de l'AT&T Pebble Beach Pro-Am dès le début des années 1960. Le PGA Tour a salué son attachement durable au tournoi fondé par Bing Crosby.",
     "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/21/2027-fedexcup-fall-schedule-revealed"
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/22/clint-eastwood-longtime-att-pebble-beach-pro-am-supporter-dies-at-96"
    },
    {
-    "titre": "WTGL : Motor City file en finale",
-    "texte": "Brooke Henderson a validé la victoire 8-4 de Motor City sur Los Angeles, grâce à un up-and-down depuis un bunker puis un putt de 8 pieds pour le par. Motor City affrontera New York dans une finale au meilleur des trois matches, qui débute mardi au SoFi Center.",
-    "source_nom": "AP / Fox Sports",
-    "source_url": "https://www.foxsports.com/articles/golf/motor-city-rallies-to-beat-la-and-reach-wtgl-final"
-   },
-   {
-    "titre": "LIV Golf : le patron de BC Partners revient sur l'échec du sauvetage",
-    "texte": "Ted Goldthorpe affirme que l'accord de 300 millions de dollars pour une ligue « LIV 2.0 » « aurait dû se faire », mais que son groupe a manqué de temps pour accorder contrats de joueurs et sponsors. Il récuse l'idée qu'un manque de stars ait fait capoter le projet. LIV avait été placée sous protection de la loi sur les faillites aux États-Unis en septembre.",
-    "source_nom": "Golfmagic",
-    "source_url": "https://www.golfmagic.com/tour/liv-golf/bc-partners-chief-explains-why-its-300m-deal-save-liv-golf-failed-it-shouldve"
-   },
-   {
-    "titre": "Rory McIlroy confirme des discussions avec le DP World Tour",
-    "texte": "Dans des propos publiés le 18 décembre, le Nord-Irlandais reconnaît avoir échangé avec les dirigeants du circuit européen, mais assure que « rien n'est gravé dans le marbre ». Aucun montant ni montage n'a été évoqué, alors que le DP World Tour étudie des options d'investissement extérieur.",
-    "source_nom": "GolfMonster",
-    "source_url": "https://golfmonster.com/mcilroy-says-no-deal-set-in-stone-after-dp-world-tour-investment-talks/"
-   },
-   {
-    "titre": "Patrick Reed de retour sur le PGA Tour en janvier (17 déc.)",
-    "texte": "Quatrième de la Race to Dubai 2026 avec deux victoires, Patrick Reed a décroché son statut complet sur le PGA Tour pour 2027. Il rouvrira la saison à l'American Express (21-24 janvier) puis au Sentry (27-30 janvier).",
+    "titre": "Classement mondial : Scottie Scheffler creuse encore l'écart fin 2026",
+    "texte": "Bien qu'il n'ait remporté aucun majeur cette saison pour la première fois depuis 2023, Scottie Scheffler boucle l'année 2026 avec une avance encore accrue en tête du classement mondial. Selon les chiffres compilés par l'Associated Press, l'Américain a engrangé deux fois plus de points mondiaux que Rory McIlroy en 2026. Le Nord-Irlandais, double tenant du titre au Masters, a quant à lui passé toute l'année au 2e rang mondial.",
     "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/17/patrick-reed-to-play-american-express-the-sentry-to-begin-2027-season"
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/22/scottie-scheffler-is-no-1-and-it-is-a-long-road-to-the-top-for-everyone-else"
    },
    {
-    "titre": "International Amateur : Leonardo Lavalle Díaz en tête avant le dernier tour",
-    "texte": "Le Mexicain Leonardo Lavalle Díaz (UAB) a rendu une carte de 67 lors du 3e tour à Innisbrook (Floride) et totalise 7 sous le par. Jack Gilbert, Alexander Rowland et Michael Shivers sont 2e à 5 sous le par. Le dernier tour se joue mardi.",
-    "source_nom": "CGNPlus",
-    "source_url": "https://cgnplus.com/2026/12/22/leonardo-lavalle-diaz-takes-two-stroke-lead-after-round-three-of-the-international-amateur/"
-   },
-   {
-    "titre": "Aaron Rai, premier lauréat du Rory McIlroy Award (19 déc.)",
-    "texte": "Cette nouvelle distinction du DP World Tour récompense le joueur ayant récolté le plus de points de Race to Dubai dans les quatre majeurs. Aaron Rai, vainqueur du PGA Championship, l'emporte avec 1 876,5 points, 42,5 de plus que Ryan Fox.",
-    "source_nom": "Golf Post",
-    "source_url": "https://www.golfpost.com/aaron-rai-named-first-winner-of-the-rory-mcilroy-award-888234775/"
-   },
-   {
-    "titre": "Japon : Jung Han-mil premier de l'école de qualification du JGTO (11 déc.)",
-    "texte": "Le Sud-Coréen de 35 ans a terminé 1er de la finale des cartes du Japan Golf Tour, à Chiba, et obtient son statut complet pour 2027. Il avait signé en juin sa première victoire sur le circuit coréen à sa 164e participation et compte jouer sur les deux circuits la saison prochaine.",
-    "source_nom": "Seoul Economic Daily",
-    "source_url": "https://en.sedaily.com/sports/2026/12/20/jung-han-mil-tops-japan-tour-q-school-vows-aggressive-golf"
-   },
-   {
-    "titre": "Classement mondial : Austin Smotherman entre dans le top 50 (20 déc.)",
-    "texte": "Dans le classement daté du 20 décembre, l'Américain passe de la 51e à la 50e place. Le haut du classement masculin, lui, ne bouge pas.",
-    "source_nom": "Golf Post",
-    "source_url": "https://www.golfpost.com/"
-   },
-   {
-    "titre": "Ryder Cup 2031 : McIlroy co-concevra le parcours de Camiral (16 déc.)",
-    "texte": "Rory McIlroy va travailler avec l'architecte Gil Hanse et son associé Jim Wagner sur le parcours qui accueillera la Ryder Cup 2031 à Camiral, en Espagne.",
+    "titre": "Rory McIlroy élu personnalité sportive nord-irlandaise de l'année",
+    "texte": "Rory McIlroy a été désigné mardi personnalité sportive de l'année en Irlande du Nord par la BBC pour la deuxième année consécutive, et la cinquième fois de sa carrière. Cette distinction couronne une saison 2026 marquée par un deuxième Masters d'affilée en avril — son sixième majeur — ainsi qu'une cinquième Race to Dubai consécutive, sa huitième au total.",
     "source_nom": "BBC Sport",
-    "source_url": "https://www.bbc.com/sport/golf/articles/c699ezdydz7jo"
+    "source_url": "https://www.bbc.com/sport/golf/articles/cr9335eqkllwo"
    },
    {
-    "titre": "R&A et USGA : la consultation sur les règles locales de distance est close (18 déc.)",
-    "texte": "Les deux instances avaient proposé le 19 novembre deux règles locales sur le driver et la balle pour le plus haut niveau professionnel, applicables à partir du 1er janvier 2028. Les commentaires étaient attendus jusqu'au 18 décembre.",
-    "source_nom": "The R&A",
-    "source_url": "https://www.randa.org/articles/notice-and-comment-ods-and-ct-mlrs"
+    "titre": "International Amateur : Leonardo Lavalle Díaz s'impose à Innisbrook",
+    "texte": "En tête après trois tours en Floride, le Mexicain Leonardo Lavalle Díaz (UAB) a conclu par une carte de 69 (-2) pour remporter l'International Amateur à 9 sous le par (276). L'Américain Jack Gilbert termine 2e à deux coups (-7, 278) après avoir lui aussi signé un 69. Nathan Miller et Michael Shivers se partagent la 3e place à 5 sous le par (280).",
+    "source_nom": "CGNPlus",
+    "source_url": "https://cgnplus.com/2026/12/23/leonardo-lavalle-diaz-wins-the-2026-international-amateur/"
+   },
+   {
+    "titre": "Agave Amateur : Matthew Hull l'emporte de trois coups en Californie",
+    "texte": "L'étudiant de première année à UCLA Matthew Hull a remporté l'Agave Amateur mardi au Shadow Hills Golf Club (Indio, Californie), grâce à un dernier tour en 70 (-1) ponctué d'un eagle au 11. Il termine à 12 sous le par (201) après des cartes de 66, 65 et 70. Ethan Elleraas, Hudson Vedder et Noah Scavo se partagent la 2e place à 9 sous le par (204).",
+    "source_nom": "AmateurGolf",
+    "source_url": "https://www.amateurgolf.com/golf-tournament-news/agave-amateur-2026-round-2-aidan-peters-matthew-hull"
+   },
+   {
+    "titre": "Jones Cup Junior : Asher Nelson s'impose grâce à un 66 (21 déc.)",
+    "texte": "Asher Nelson a comblé un retard de cinq coups au dernier tour avec une carte de 66 (-4) pour remporter lundi le Jones Cup Junior Invitational à Sea Island, en Géorgie. Seul joueur sous le par (-1, 209), l'Américain devance de deux longueurs le Suédois Theodor Kruus, 2e à +1 (211).",
+    "source_nom": "AmateurGolf",
+    "source_url": "https://www.amateurgolf.com/golf-tournament-news/jones-cup-junior-invitational-2026-asher-nelson-wins"
+   },
+   {
+    "titre": "TGL : Tiger Woods aligné pour l'ouverture de la saison le 27 décembre (20 déc.)",
+    "texte": "Deux semaines après son retour sur le PGA Tour au Hero World Challenge, Tiger Woods figure dans l'équipe titulaire de Jupiter Links GC pour l'ouverture de la saison 2027 de TGL, dimanche 27 décembre face au Los Angeles Golf Club. Il évoluera aux côtés de Max Homa et Tom Kim, opposés à Justin Rose, Sahith Theegala et Ben James.",
+    "source_nom": "Sky Sports",
+    "source_url": "https://www.skysports.com/golf/news/13626328/tiger-woods-set-to-make-next-appearance-in-tgl-season-opener-for-jupiter-links-after-pga-tour-comeback"
+   },
+   {
+    "titre": "PGA Tour Champions : Bernhard Langer n'envisage pas la retraite (20 déc.)",
+    "texte": "La série de 22 années consécutives avec au moins un trophée s'est achevée en 2026 pour Bernhard Langer, mais l'Allemand n'a aucune intention de ranger ses clubs. Détenteur des records du PGA Tour Champions, il compte poursuivre sa carrière en 2027.",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/20/bernhard-langer-no-plans-to-stop-2027"
    }
   ],
-  "maj": "2026-12-22T07:31:26+01:00"
+  "maj": "2026-12-23T07:24:43+01:00"
  }
 }
