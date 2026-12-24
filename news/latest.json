@@ -1,79 +1,87 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1798007083,
- "publie_le": "2026-12-23T07:24:43+01:00",
+ "version": 1798093650,
+ "publie_le": "2026-12-24T07:27:30+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie : période creuse avant Noël, les sujets plus anciens sont datés.",
+  "note": "Fenêtre élargie : période creuse de veille de Noël, les sujets plus anciens sont datés.",
   "news": [
    {
-    "titre": "WTGL : New York prend l'avantage face à Motor City en finale",
-    "texte": "New York Golf Club a battu Motor City Golf Club 4-1 mardi soir au SoFi Center de Palm Beach Gardens dans le premier match de la finale de la WTGL. Yana Wilson et la Suédoise Linn Grant ont mené 4-0 après les neuf trous en formule alternée, avant que Wilson ne scelle la victoire d'un putt de 18 pieds pour le par. New York mène 1-0 dans cette finale au meilleur des trois matches, qui se conclut mercredi soir.",
+    "titre": "WTGL : New York décroche le premier titre face à Motor City",
+    "texte": "New York Golf Club a remporté la première édition de la WTGL mercredi soir au SoFi Center de Palm Beach Gardens en battant Motor City 7-3 dans le deuxième match, pour conclure la finale 2-0. Invaincue en simples, Yana Wilson a rentré un birdie décisif au 13e trou face à la n° 2 mondiale Jeeno Thitikul avant que Rose Zhang ne trouve le green au driver sur le par 3 du 14, poussant Ruoning Yin à concéder le trou et la rencontre après une balle dans l'eau. L'équipe new-yorkaise empoche 5,17 millions de dollars sur les 11 millions de dotation, dont 1 477 142 dollars pour Linn Grant et 1 230 952 dollars chacune pour Wilson et Zhang.",
     "source_nom": "ESPN",
-    "source_url": "https://www.espn.com/golf/story/_/id/50864231/new-york-beats-motor-city-take-lead-wtgl-finals"
+    "source_url": "https://www.espn.com/golf/story/_/id/50870653/yana-wilson-clutch-again-lead-new-york-first-wtgl-title"
    },
    {
-    "titre": "JO 2032 : Annika Sörenstam surprise par le réexamen de la place du golf",
-    "texte": "La Fédération internationale de golf (IGF) a été prise de court par la décision du CIO de soumettre le golf à une évaluation supplémentaire pour confirmer sa présence aux Jeux olympiques de Brisbane en 2032. Présidente de l'IGF, Annika Sörenstam s'est dite surprise par cette annonce, tout en restant confiante quant aux arguments de la discipline. Le CIO examine notamment l'attrait mondial, les coûts, la complexité opérationnelle et la représentation des athlètes.",
-    "source_nom": "Golf Channel",
-    "source_url": "https://www.golfchannel.com/pga-tour/news/annika-sorenstam-golf-olympic-sport-debate-is-stunning"
+    "titre": "PGA Tour : Tiger Woods active son exemption des gains pour 2027",
+    "texte": "Tiger Woods utilisera en 2027 son exemption liée au top 25 des gains en carrière (il occupe la 2e place derrière Scottie Scheffler), selon le classement de priorité publié mercredi par le PGA Tour. Son éligibilité au titre de membre à vie n'étant plus active faute d'apparition sur le circuit depuis l'Open britannique 2024, ce choix élargit son accès aux tournois en complément des Signature Events, même s'il n'est pour l'instant pas exempté pour l'US Open ni pour The Players. Matt Kuchar, Webb Simpson et Davis Love III ont également recours à cette exemption pour la saison 2027.",
+    "sources": [
+     {
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027"
+     },
+     {
+      "nom": "Golf Digest",
+      "url": "https://www.golfdigest.com/story/pga-tour-career-money-list-exemptions-matt-kuchar-webb-simpson-tiger-woods-2027-season"
+     }
+    ]
    },
    {
-    "titre": "PGA Tour : le Genesis Invitational proche d'un départ en Floride en 2028",
-    "texte": "Selon le Sports Business Journal, relayé par Golfweek, le tournoi parrainé par Tiger Woods serait proche d'un accord pour quitter Riviera Country Club et s'installer au PGA National Resort en Floride à partir de 2028. L'édition 2027 pourrait ainsi être la dernière disputée à Riviera, tandis que PGA National accueillerait une épreuve de la future Championship Series. Le PGA Tour et Cognizant devraient alors trouver une autre formule pour le Cognizant Classic après 2027.",
+    "titre": "TGL : une septième franchise et des effectifs à cinq pour la saison 3",
+    "texte": "La troisième saison de la TGL s'ouvre dimanche 27 décembre au SoFi Center de Palm Beach Gardens avec un double programme : le Boston Common de Rory McIlroy affrontera la nouvelle franchise Motor City Golf Club, avant la revanche de la finale entre Los Angeles Golf Club et le Jupiter Links de Tiger Woods. Emmenée par Brooks Koepka, l'équipe d'expansion de Detroit réunit aussi Jackson Koivun, Si Woo Kim, Jake Knapp et Bud Cauley. Le passage à cinq joueurs par formation permet par ailleurs d'intégrer davantage de jeunes profils pour cette saison 2027.",
+    "source_nom": "Golf Digest",
+    "source_url": "https://www.golfdigest.com/story/tgl-season-3-preview-expansion-teams-more-young-players-tiger-woods"
+   },
+   {
+    "titre": "Japon : le nouveau J-Tour annonce 23 tournois pour 2027",
+    "texte": "Le circuit professionnel masculin japonais, rebaptisé « J-Tour » pour sa saison inaugurale, a dévoilé mercredi son calendrier 2027 avec 23 épreuves maintenues et une dotation globale en hausse de 98,55 millions de yens. La saison débutera en février en Nouvelle-Zélande avec l'ISPS Handa Japan-Australasia Championship avant la reprise au Japon en avril, et comptera deux tournois organisés directement par le circuit dotés chacun de 200 millions de yens. La Maezawa Cup est en revanche mise en pause et le tournoi « ISPS Handa Natsu ni Bakuhatsu » quitte le programme.",
+    "source_nom": "Sponichi Annex",
+    "source_url": "https://www.sponichi.co.jp/sports/news/2026/12/23/kiji/20261223s00043000191000c.html"
+   },
+   {
+    "titre": "NCAA : un projet de loi américain plafonnerait à 20 % les joueurs étrangers",
+    "texte": "Adopté par la Chambre des représentants et le Sénat et transmis au président Donald Trump pour signature, le « Protect College Sports Act » inclut un plafond de 20 % de joueurs internationaux dans les effectifs sportifs universitaires. Interrogé par GOLF.com, l'entraîneur d'Arizona State Matt Thurmond estime que cette mesure pourrait profondément modifier le visage du golf universitaire américain, devenu au fil des années le principal tremplin mondial des meilleurs amateurs.",
+    "source_nom": "GOLF.com",
+    "source_url": "https://golf.com/news/trump-college-sports-bill-reveals-surprising-change-american-golf/"
+   },
+   {
+    "titre": "LPGA : Nelly Korda et Jeeno Thitikul au cœur du bilan 2026",
+    "texte": "Golfweek a dressé mercredi le bilan des dix moments marquants de la saison 2026 du LPGA Tour, dominée par les deux premières mondiales Nelly Korda et Jeeno Thitikul, qui ont cumulé neuf titres. Korda a notamment décroché l'US Women's Open au Riviera Country Club et le Chevron Championship, tandis que Thitikul a signé cinq succès dont un troisième CME Group Tour Championship de suite. La saison a également été marquée par les deux premiers majeurs de Haeran Ryu et la victoire de l'Europe 15-13 face aux États-Unis en Solheim Cup aux Pays-Bas.",
     "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/22/tiger-woods-genesis-invitational-move-florida-report/93345514007/"
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/23/nelly-korda-lpga-stars-dominate-top-10-storylines-2026-lpga-season/93263350007/"
    },
    {
-    "titre": "Carnet : Clint Eastwood, fidèle de Pebble Beach, est décédé à 96 ans",
-    "texte": "L'acteur et réalisateur américain Clint Eastwood s'est éteint mardi à l'âge de 96 ans. Golfeur passionné et ancien maire de Carmel-by-the-Sea, en Californie, il a longtemps été l'une des figures amateurs emblématiques de l'AT&T Pebble Beach Pro-Am dès le début des années 1960. Le PGA Tour a salué son attachement durable au tournoi fondé par Bing Crosby.",
-    "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/22/clint-eastwood-longtime-att-pebble-beach-pro-am-supporter-dies-at-96"
+    "titre": "Allstate Sugar Bowl Tommy Moore Memorial : doublé de la Louisiane",
+    "texte": "Les représentants de Louisiane ont remporté les deux titres du Allstate Sugar Bowl Tommy Moore Memorial mercredi au TPC Louisiana d'Avondale. Chez les garçons, Ivan Popp (67-70, -7 total) a devancé Hudson Greene d'un coup, alors que Maci Williams (68-72, -4 total) a dominé le tournoi féminin avec sept coups d'avance.",
+    "source_nom": "AmateurGolf.com",
+    "source_url": "https://www.amateurgolf.com/golf-tournament-news/allstate-sugar-bowl-tommy-moore-memorial-2026-final"
    },
    {
-    "titre": "Classement mondial : Scottie Scheffler creuse encore l'écart fin 2026",
-    "texte": "Bien qu'il n'ait remporté aucun majeur cette saison pour la première fois depuis 2023, Scottie Scheffler boucle l'année 2026 avec une avance encore accrue en tête du classement mondial. Selon les chiffres compilés par l'Associated Press, l'Américain a engrangé deux fois plus de points mondiaux que Rory McIlroy en 2026. Le Nord-Irlandais, double tenant du titre au Masters, a quant à lui passé toute l'année au 2e rang mondial.",
-    "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/22/scottie-scheffler-is-no-1-and-it-is-a-long-road-to-the-top-for-everyone-else"
+    "titre": "Women's Next Tee Invitational : Emma McKoan s'impose de sept coups (22 déc.)",
+    "texte": "Emma McKoan a remporté le Women's Next Tee Invitational au Saddlebrook Resort (Floride) grâce à une dernière carte de 67 (-5) pour un total de 212 (-4), seul score sous le par de la semaine. La golfeuse de Naples (Floride) devance de sept longueurs Ann-Sophie Bourgault et Haley Davis, toutes deux 2e à +3 (219).",
+    "source_nom": "AmateurGolf.com",
+    "source_url": "https://www.amateurgolf.com/golf-tournament-news/womens-next-tee-invitational-2026-emma-mckoan-wins"
    },
    {
-    "titre": "Rory McIlroy élu personnalité sportive nord-irlandaise de l'année",
-    "texte": "Rory McIlroy a été désigné mardi personnalité sportive de l'année en Irlande du Nord par la BBC pour la deuxième année consécutive, et la cinquième fois de sa carrière. Cette distinction couronne une saison 2026 marquée par un deuxième Masters d'affilée en avril — son sixième majeur — ainsi qu'une cinquième Race to Dubai consécutive, sa huitième au total.",
-    "source_nom": "BBC Sport",
-    "source_url": "https://www.bbc.com/sport/golf/articles/cr9335eqkllwo"
+    "titre": "Orlando International Amateur Juniors : Daichi Hayashi renverse le dernier tour (22 déc.)",
+    "texte": "Daichi Hayashi a effacé un retard de cinq coups lors de la dernière journée pour remporter le tableau garçons 16-18 ans de l'Orlando International Amateur for Juniors. Zhuoxi Song (filles 16-18 ans) et Chloe Wang (filles 12-15 ans) se sont chacune imposées de cinq coups, tandis que Bentley Williams a décroché le titre chez les garçons 12-15 ans après avoir fini à égalité avec Jireh Gilbert à 216.",
+    "source_nom": "AmateurGolf.com",
+    "source_url": "https://www.amateurgolf.com/golf-tournament-news/orlando-international-amateur-juniors-2026-final"
    },
    {
-    "titre": "International Amateur : Leonardo Lavalle Díaz s'impose à Innisbrook",
-    "texte": "En tête après trois tours en Floride, le Mexicain Leonardo Lavalle Díaz (UAB) a conclu par une carte de 69 (-2) pour remporter l'International Amateur à 9 sous le par (276). L'Américain Jack Gilbert termine 2e à deux coups (-7, 278) après avoir lui aussi signé un 69. Nathan Miller et Michael Shivers se partagent la 3e place à 5 sous le par (280).",
-    "source_nom": "CGNPlus",
-    "source_url": "https://cgnplus.com/2026/12/23/leonardo-lavalle-diaz-wins-the-2026-international-amateur/"
+    "titre": "DP World Tour : le parcours atypique du rookie Philipp Katich (21 déc.)",
+    "texte": "Le DP World Tour est revenu sur la trajectoire de l'Allemand Philipp Katich, 25 ans, promu sur l'élite européenne après avoir franchi les trois étapes de la Qualifying School 2026. Repéré à dix ans alors qu'il jouait au football à l'école, il avait frôlé l'élimination au cut après quatre tours en finale à Infinitum avant d'être repêché par la disqualification de Frank Kennedy, puis d'aller décrocher sa carte malgré treize coups de retard.",
+    "source_nom": "DP World Tour",
+    "source_url": "https://www.europeantour.com/dpworld-tour/article/get-to-know-dp-world-tour-rookie-philipp-katich"
    },
    {
-    "titre": "Agave Amateur : Matthew Hull l'emporte de trois coups en Californie",
-    "texte": "L'étudiant de première année à UCLA Matthew Hull a remporté l'Agave Amateur mardi au Shadow Hills Golf Club (Indio, Californie), grâce à un dernier tour en 70 (-1) ponctué d'un eagle au 11. Il termine à 12 sous le par (201) après des cartes de 66, 65 et 70. Ethan Elleraas, Hudson Vedder et Noah Scavo se partagent la 2e place à 9 sous le par (204).",
-    "source_nom": "AmateurGolf",
-    "source_url": "https://www.amateurgolf.com/golf-tournament-news/agave-amateur-2026-round-2-aidan-peters-matthew-hull"
-   },
-   {
-    "titre": "Jones Cup Junior : Asher Nelson s'impose grâce à un 66 (21 déc.)",
-    "texte": "Asher Nelson a comblé un retard de cinq coups au dernier tour avec une carte de 66 (-4) pour remporter lundi le Jones Cup Junior Invitational à Sea Island, en Géorgie. Seul joueur sous le par (-1, 209), l'Américain devance de deux longueurs le Suédois Theodor Kruus, 2e à +1 (211).",
-    "source_nom": "AmateurGolf",
-    "source_url": "https://www.amateurgolf.com/golf-tournament-news/jones-cup-junior-invitational-2026-asher-nelson-wins"
-   },
-   {
-    "titre": "TGL : Tiger Woods aligné pour l'ouverture de la saison le 27 décembre (20 déc.)",
-    "texte": "Deux semaines après son retour sur le PGA Tour au Hero World Challenge, Tiger Woods figure dans l'équipe titulaire de Jupiter Links GC pour l'ouverture de la saison 2027 de TGL, dimanche 27 décembre face au Los Angeles Golf Club. Il évoluera aux côtés de Max Homa et Tom Kim, opposés à Justin Rose, Sahith Theegala et Ben James.",
-    "source_nom": "Sky Sports",
-    "source_url": "https://www.skysports.com/golf/news/13626328/tiger-woods-set-to-make-next-appearance-in-tgl-season-opener-for-jupiter-links-after-pga-tour-comeback"
-   },
-   {
-    "titre": "PGA Tour Champions : Bernhard Langer n'envisage pas la retraite (20 déc.)",
-    "texte": "La série de 22 années consécutives avec au moins un trophée s'est achevée en 2026 pour Bernhard Langer, mais l'Allemand n'a aucune intention de ranger ses clubs. Détenteur des records du PGA Tour Champions, il compte poursuivre sa carrière en 2027.",
-    "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/latest/2026/12/20/bernhard-langer-no-plans-to-stop-2027"
+    "titre": "JO 2028 : la ffgolf détaille les critères de sélection des Bleus (18 déc.)",
+    "texte": "La Fédération française de golf a publié les modalités de sélection pour les Jeux olympiques de Los Angeles 2028, qui se tiendront du 14 au 30 juillet au Riviera Country Club, avec des annonces officielles fixées aux 6 et 20 juin 2028. Chaque pays pourra toujours qualifier jusqu'à deux représentants par épreuve individuelle (voire quatre dans le top 15 de l'Olympic Golf Ranking). La nouveauté majeure concerne l'épreuve par équipes mixtes, qui réunira 16 paires nationales retenues via l'Olympic Mixed Team Ranking.",
+    "source_nom": "ffgolf",
+    "source_url": "https://www.ffgolf.org/golf-pro/jeux-olympiques/actualites/jeux-olympiques-comment-l-equipe-de-france-sera-selectionnee"
    }
   ],
-  "maj": "2026-12-23T07:24:43+01:00"
+  "maj": "2026-12-24T07:27:30+01:00"
  }
 }
