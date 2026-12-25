@@ -1,87 +1,85 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1798093650,
- "publie_le": "2026-12-24T07:27:30+01:00",
+ "version": 1798180336,
+ "publie_le": "2026-12-25T07:32:16+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie : période creuse de veille de Noël, les sujets plus anciens sont datés.",
+  "note": "Fenêtre élargie : journée de Noël très calme sur les circuits, les sujets plus anciens sont datés.",
   "news": [
    {
-    "titre": "WTGL : New York décroche le premier titre face à Motor City",
-    "texte": "New York Golf Club a remporté la première édition de la WTGL mercredi soir au SoFi Center de Palm Beach Gardens en battant Motor City 7-3 dans le deuxième match, pour conclure la finale 2-0. Invaincue en simples, Yana Wilson a rentré un birdie décisif au 13e trou face à la n° 2 mondiale Jeeno Thitikul avant que Rose Zhang ne trouve le green au driver sur le par 3 du 14, poussant Ruoning Yin à concéder le trou et la rencontre après une balle dans l'eau. L'équipe new-yorkaise empoche 5,17 millions de dollars sur les 11 millions de dotation, dont 1 477 142 dollars pour Linn Grant et 1 230 952 dollars chacune pour Wilson et Zhang.",
-    "source_nom": "ESPN",
-    "source_url": "https://www.espn.com/golf/story/_/id/50870653/yana-wilson-clutch-again-lead-new-york-first-wtgl-title"
+    "titre": "PGTI : Shubhankar Sharma prend la tête du Tata Open grâce à un 62",
+    "texte": "Shubhankar Sharma, 30 ans, a conclu le premier tour du Tata Open par un eagle au 18 pour rendre une carte de 62 (-8) et s'installer en tête jeudi à Jamshedpur (Inde). Il devance d'un coup Rashid Khan (63, -7) et de deux coups Kshitij Naveed Kaul (64, -6, sans bogey), tandis que le jeune Kartik Singh, 16 ans, occupe la 4e place en 67 (-5). Disputée sur les deux parcours de Beldih et Golmuri avec une dotation de 20 millions de roupies, cette épreuve est la cinquième de la saison 2026-2027 du DP World PGTI.",
+    "source_nom": "IANS",
+    "source_url": "https://ianslive.in/tata-open-2026-shubhankar-sharma-fires-62-to-take-one-shot-lead-on-day-1--20261224211954"
    },
    {
-    "titre": "PGA Tour : Tiger Woods active son exemption des gains pour 2027",
-    "texte": "Tiger Woods utilisera en 2027 son exemption liée au top 25 des gains en carrière (il occupe la 2e place derrière Scottie Scheffler), selon le classement de priorité publié mercredi par le PGA Tour. Son éligibilité au titre de membre à vie n'étant plus active faute d'apparition sur le circuit depuis l'Open britannique 2024, ce choix élargit son accès aux tournois en complément des Signature Events, même s'il n'est pour l'instant pas exempté pour l'US Open ni pour The Players. Matt Kuchar, Webb Simpson et Davis Love III ont également recours à cette exemption pour la saison 2027.",
-    "sources": [
-     {
-      "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027"
-     },
-     {
-      "nom": "Golf Digest",
-      "url": "https://www.golfdigest.com/story/pga-tour-career-money-list-exemptions-matt-kuchar-webb-simpson-tiger-woods-2027-season"
-     }
-    ]
+    "titre": "WTGL : Brooke Henderson critique les putts non donnés par Yana Wilson",
+    "texte": "Le sacre inaugural de New York Golf Club face à Motor City en finale de la WTGL a donné lieu à une tension autour de l'étiquette du match play entre Brooke Henderson et la rookie LPGA Yana Wilson. Après avoir concédé un putt d'environ 28 centimètres à Wilson alors que New York menait 4-0 lors du premier match, la Canadienne s'est vu refuser la concession de son propre putt d'un mètre et a regretté un manque de courtoisie et de respect. Wilson a pleinement assumé son approche, expliquant ne presque jamais donner de putts en match play afin de forcer ses adversaires à les rentrer.",
+    "source_nom": "Golf.com",
+    "source_url": "https://golf.com/news/brooke-henderson-questions-yana-wilson-gimme-etiquette/"
    },
    {
-    "titre": "TGL : une septième franchise et des effectifs à cinq pour la saison 3",
-    "texte": "La troisième saison de la TGL s'ouvre dimanche 27 décembre au SoFi Center de Palm Beach Gardens avec un double programme : le Boston Common de Rory McIlroy affrontera la nouvelle franchise Motor City Golf Club, avant la revanche de la finale entre Los Angeles Golf Club et le Jupiter Links de Tiger Woods. Emmenée par Brooks Koepka, l'équipe d'expansion de Detroit réunit aussi Jackson Koivun, Si Woo Kim, Jake Knapp et Bud Cauley. Le passage à cinq joueurs par formation permet par ailleurs d'intégrer davantage de jeunes profils pour cette saison 2027.",
-    "source_nom": "Golf Digest",
-    "source_url": "https://www.golfdigest.com/story/tgl-season-3-preview-expansion-teams-more-young-players-tiger-woods"
+    "titre": "Ryder Cup : Justin Thomas écarte l'argument du manque d'esprit d'équipe américain",
+    "texte": "Invité du podcast No Laying Up, Justin Thomas a balayé l'idée selon laquelle les défaites répétées des États-Unis en Ryder Cup s'expliqueraient par une cohésion inférieure à celle des Européens. L'Américain assure que chaque sélection qu'il a connue lui a paru extrêmement soudée et affirme que l'esprit de groupe n'a rien à voir avec le fait de gagner ou de perdre l'épreuve. Une prise de position tranchée alors que les regards se tournent déjà vers l'édition 2027.",
+    "source_nom": "Golf Planète",
+    "source_url": "https://www.golfplanete.com/actualites/justin-thomas-balaie-largument-du-manque-desprit-dequipe-americain-en-ryder-cup/"
    },
    {
-    "titre": "Japon : le nouveau J-Tour annonce 23 tournois pour 2027",
-    "texte": "Le circuit professionnel masculin japonais, rebaptisé « J-Tour » pour sa saison inaugurale, a dévoilé mercredi son calendrier 2027 avec 23 épreuves maintenues et une dotation globale en hausse de 98,55 millions de yens. La saison débutera en février en Nouvelle-Zélande avec l'ISPS Handa Japan-Australasia Championship avant la reprise au Japon en avril, et comptera deux tournois organisés directement par le circuit dotés chacun de 200 millions de yens. La Maezawa Cup est en revanche mise en pause et le tournoi « ISPS Handa Natsu ni Bakuhatsu » quitte le programme.",
-    "source_nom": "Sponichi Annex",
-    "source_url": "https://www.sponichi.co.jp/sports/news/2026/12/23/kiji/20261223s00043000191000c.html"
+    "titre": "États-Unis : un record de 30,8 millions de golfeurs sur les parcours en 2026",
+    "texte": "Selon une étude de la National Golf Foundation, 30,8 millions d'Américains ont joué sur un parcours en 2026, soit 1,7 million de pratiquants supplémentaires par rapport à 2025. Ce chiffre bat le précédent sommet historique de 2003 (30,6 millions), établi au cœur de l'ère Tiger Woods, alors que le pays compte aujourd'hui près de 2 000 parcours de moins. En ajoutant les formes de pratique hors parcours, le golf rassemble désormais près de 50 millions de personnes outre-Atlantique.",
+    "source_nom": "Golf Planète",
+    "source_url": "https://www.golfplanete.com/le-fil-golf-planete/aux-etats-unis-le-golf-na-jamais-ete-aussi-populaire-quen-2026/"
    },
    {
-    "titre": "NCAA : un projet de loi américain plafonnerait à 20 % les joueurs étrangers",
-    "texte": "Adopté par la Chambre des représentants et le Sénat et transmis au président Donald Trump pour signature, le « Protect College Sports Act » inclut un plafond de 20 % de joueurs internationaux dans les effectifs sportifs universitaires. Interrogé par GOLF.com, l'entraîneur d'Arizona State Matt Thurmond estime que cette mesure pourrait profondément modifier le visage du golf universitaire américain, devenu au fil des années le principal tremplin mondial des meilleurs amateurs.",
-    "source_nom": "GOLF.com",
-    "source_url": "https://golf.com/news/trump-college-sports-bill-reveals-surprising-change-american-golf/"
+    "titre": "Golfe : Daniel Sokolov place le Qatar en tête au Gulf Golf Championship",
+    "texte": "Le Qatarien Daniel Sokolov a signé une carte de 67 (-5) au Doha Golf Club pour prendre les commandes chez les garçons moins de 16 ans après le premier tour du Gulf Golf Championship. Il devance de huit coups l'Émirati Odan Christopher (75), suivi à la 3e place par Elan Serghini et le Saoudien Sultan al-Rashid (76), tandis que les Émirats arabes unis mènent le classement par équipes (151 coups) devant l'Arabie saoudite. L'épreuve, qui réunit 41 joueurs et joueuses des pays du Golfe répartis en quatre catégories, s'achève samedi.",
+    "source_nom": "Gulf Times",
+    "source_url": "https://www.gulf-times.com/article/740858/sport/golf/sokolov-leads-qatars-charge-as-gulf-golf-championship-begins"
    },
    {
-    "titre": "LPGA : Nelly Korda et Jeeno Thitikul au cœur du bilan 2026",
-    "texte": "Golfweek a dressé mercredi le bilan des dix moments marquants de la saison 2026 du LPGA Tour, dominée par les deux premières mondiales Nelly Korda et Jeeno Thitikul, qui ont cumulé neuf titres. Korda a notamment décroché l'US Women's Open au Riviera Country Club et le Chevron Championship, tandis que Thitikul a signé cinq succès dont un troisième CME Group Tour Championship de suite. La saison a également été marquée par les deux premiers majeurs de Haeran Ryu et la victoire de l'Europe 15-13 face aux États-Unis en Solheim Cup aux Pays-Bas.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/lpga/2026/12/23/nelly-korda-lpga-stars-dominate-top-10-storylines-2026-lpga-season/93263350007/"
+    "titre": "Majeurs : Michael Campbell juge son bilan en Grand Chelem « affreux »",
+    "texte": "Vingt-et-un ans après sa victoire à l'US Open 2005 à Pinehurst devant Tiger Woods, Michael Campbell porte un regard très sévère sur son rendement dans les quatre Majeurs. Interrogé par Golf Monthly, le Néo-Zélandais de 57 ans, qui compte quinze victoires professionnelles et a atteint la 12e place mondiale, a qualifié de « terrible » son bilan global en Grand Chelem, regrettant de ne jamais avoir confirmé après son titre.",
+    "source_nom": "Golf Planète",
+    "source_url": "https://www.golfplanete.com/actualites/cet-homme-qui-a-gagne-lus-open-devant-tiger-woods-juge-sa-carriere-affreuse/"
    },
    {
-    "titre": "Allstate Sugar Bowl Tommy Moore Memorial : doublé de la Louisiane",
-    "texte": "Les représentants de Louisiane ont remporté les deux titres du Allstate Sugar Bowl Tommy Moore Memorial mercredi au TPC Louisiana d'Avondale. Chez les garçons, Ivan Popp (67-70, -7 total) a devancé Hudson Greene d'un coup, alors que Maci Williams (68-72, -4 total) a dominé le tournoi féminin avec sept coups d'avance.",
+    "titre": "France : la Coupe des Capitaines 2027 aura lieu fin août dans les Landes (23 déc.)",
+    "texte": "La deuxième édition de la Coupe des Capitaines, compétition franco-française calquée sur le format de la Ryder Cup, se jouera du 26 au 28 août 2027 afin de s'insérer entre le British Masters et l'Omega European Masters dans un calendrier DP World Tour chargé en juin. L'équipe Est de Raphaël Jacquelin défendra son trophée face à l'équipe Ouest de Grégory Havret, avec Nicolas Colsaerts et Mike Lorenzo-Vera comme vice-capitaines. Le Pro-Am et les simples du dernier jour (diffusés en direct sur Canal+) se dérouleront à Seignosse, tandis qu'Hossegor accueillera les doubles avec un cinquième match de foursomes ajouté le vendredi matin.",
+    "source_nom": "Golf Planète",
+    "source_url": "https://www.golfplanete.com/actualites/coupe-des-capitaines-rendez-vous-fin-aout-2027-dans-les-landes/"
+   },
+   {
+    "titre": "DP World Tour : Luke Poulter invité à Dubaï avec son père Ian comme caddie (23 déc.)",
+    "texte": "L'amateur anglais Luke Poulter, 22 ans, figure parmi les deux amateurs invités à la 38e édition du Hero Dubai Desert Classic (21-24 janvier), tournoi Rolex Series du DP World Tour à l'Emirates Golf Club, aux côtés de l'Américain Josiah Gilbert. Il se mesurera à un plateau relevé réunissant notamment Rory McIlroy, Jon Rahm, Tyrrell Hatton, Sergio Garcia et Viktor Hovland. Son père Ian Poulter — 12 victoires sur le DP World Tour et 3e à Dubaï en 2019 — portera son sac, inversant les rôles par rapport au Wells Fargo Championship 2021.",
+    "source_nom": "Golf Planète",
+    "source_url": "https://www.golfplanete.com/le-fil-golf-planete/luke-poulter-a-dubai-avec-papa-ian-comme-caddie/"
+   },
+   {
+    "titre": "Ryder Cup 2035 : Luton Hoo lance sa candidature en Angleterre (23 déc.)",
+    "texte": "Le complexe anglais de Luton Hoo, dans le Bedfordshire, a franchi une nouvelle étape dans sa candidature pour la Ryder Cup 2035 en mettant en ligne son site officiel et de nouveaux visuels de son futur tracé. Fermé depuis octobre 2025 pour un projet de réaménagement de 170 millions de livres sterling d'environ deux ans et demi, le site associe Justin Rose, Gary Player et European Golf Design à la création d'un parcours de championnat. S'il est choisi, il deviendrait le premier hôte anglais de la Ryder Cup depuis The Belfry en 2002.",
+    "source_nom": "Golf Monthly",
+    "source_url": "https://www.golfmonthly.com/news/luton-hoo-launches-2035-ryder-cup-bid"
+   },
+   {
+    "titre": "LIV Golf : un prestataire de Denver attend encore plus de 1,2 million de dollars (23 déc.)",
+    "texte": "Après la chute du LIV Golf, l'agence de contenus Fresh Tape Media, basée à Denver, n'a toujours pas été réglée de plus de 1,2 million de dollars pour des prestations livrées en janvier 2026 avant le retrait du fonds souverain saoudien (PIF) en avril. Son fondateur Jared Kleinstein raconte dans Bunkered avoir vu les paiements se poursuivre pour les joueurs et 15,6 millions de dollars de primes être versés aux dirigeants en juin et août alors que ses factures restaient impayées. La procédure en cours laisse des chances de remboursement très limitées à l'entreprise.",
+    "source_nom": "Golf Planète",
+    "source_url": "https://www.golfplanete.com/actualites/nous-avons-regarde-avec-effroi-les-autres-etre-payes-ce-prestataire-du-liv-golf-attend-toujours-son-argent/"
+   },
+   {
+    "titre": "Amateur : Steve Yoo remporte le FCG Boys Winter Championship en play-off à cinq (23 déc.)",
+    "texte": "Le Californien Steve Yoo a remporté le titre College Prep du FCG Boys Winter Championship au Temecula Creek Golf Club à l'issue d'un play-off à cinq. Auteur de cartes de 70, 71 et 72 pour un total de 213 (-3), il a devancé Heekyu Jung, Matteo Alexis Rakotofiringa, Jay Topakas et Tristan Kim, qui terminent à la 2e place. Jansen Baek a manqué la prolongation d'un coup avec un score de 214 (-2).",
     "source_nom": "AmateurGolf.com",
-    "source_url": "https://www.amateurgolf.com/golf-tournament-news/allstate-sugar-bowl-tommy-moore-memorial-2026-final"
+    "source_url": "https://www.amateurgolf.com/golf-tournament-news/fcg-boys-winter-championship-2026-steve-yoo-wins"
    },
    {
-    "titre": "Women's Next Tee Invitational : Emma McKoan s'impose de sept coups (22 déc.)",
-    "texte": "Emma McKoan a remporté le Women's Next Tee Invitational au Saddlebrook Resort (Floride) grâce à une dernière carte de 67 (-5) pour un total de 212 (-4), seul score sous le par de la semaine. La golfeuse de Naples (Floride) devance de sept longueurs Ann-Sophie Bourgault et Haley Davis, toutes deux 2e à +3 (219).",
-    "source_nom": "AmateurGolf.com",
-    "source_url": "https://www.amateurgolf.com/golf-tournament-news/womens-next-tee-invitational-2026-emma-mckoan-wins"
-   },
-   {
-    "titre": "Orlando International Amateur Juniors : Daichi Hayashi renverse le dernier tour (22 déc.)",
-    "texte": "Daichi Hayashi a effacé un retard de cinq coups lors de la dernière journée pour remporter le tableau garçons 16-18 ans de l'Orlando International Amateur for Juniors. Zhuoxi Song (filles 16-18 ans) et Chloe Wang (filles 12-15 ans) se sont chacune imposées de cinq coups, tandis que Bentley Williams a décroché le titre chez les garçons 12-15 ans après avoir fini à égalité avec Jireh Gilbert à 216.",
-    "source_nom": "AmateurGolf.com",
-    "source_url": "https://www.amateurgolf.com/golf-tournament-news/orlando-international-amateur-juniors-2026-final"
-   },
-   {
-    "titre": "DP World Tour : le parcours atypique du rookie Philipp Katich (21 déc.)",
-    "texte": "Le DP World Tour est revenu sur la trajectoire de l'Allemand Philipp Katich, 25 ans, promu sur l'élite européenne après avoir franchi les trois étapes de la Qualifying School 2026. Repéré à dix ans alors qu'il jouait au football à l'école, il avait frôlé l'élimination au cut après quatre tours en finale à Infinitum avant d'être repêché par la disqualification de Frank Kennedy, puis d'aller décrocher sa carte malgré treize coups de retard.",
+    "titre": "DP World Tour : « Golf for Good » publie son rapport d'impact 2026 (23 déc.)",
+    "texte": "Le European Tour Group a publié son rapport d'impact 2026 « Golf for Good », qui fait le point sur son programme environnemental Green Drive articulé avec la GEO Foundation autour de la nature, des ressources, du climat et des communautés locales. Le DP World Tour est notamment devenu cette année le premier circuit de golf signataire du Sports for Nature Framework. En novembre, l'organisation a également remporté le prix Sustainability in Sport lors des Sports Business Awards 2026.",
     "source_nom": "DP World Tour",
-    "source_url": "https://www.europeantour.com/dpworld-tour/article/get-to-know-dp-world-tour-rookie-philipp-katich"
-   },
-   {
-    "titre": "JO 2028 : la ffgolf détaille les critères de sélection des Bleus (18 déc.)",
-    "texte": "La Fédération française de golf a publié les modalités de sélection pour les Jeux olympiques de Los Angeles 2028, qui se tiendront du 14 au 30 juillet au Riviera Country Club, avec des annonces officielles fixées aux 6 et 20 juin 2028. Chaque pays pourra toujours qualifier jusqu'à deux représentants par épreuve individuelle (voire quatre dans le top 15 de l'Olympic Golf Ranking). La nouveauté majeure concerne l'épreuve par équipes mixtes, qui réunira 16 paires nationales retenues via l'Olympic Mixed Team Ranking.",
-    "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/golf-pro/jeux-olympiques/actualites/jeux-olympiques-comment-l-equipe-de-france-sera-selectionnee"
+    "source_url": "https://www.europeantour.com/dpworld-tour/article/golf-for-good-2026-impact-report"
    }
   ],
-  "maj": "2026-12-24T07:27:30+01:00"
+  "maj": "2026-12-25T07:32:16+01:00"
  }
 }
