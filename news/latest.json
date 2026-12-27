@@ -1,73 +1,85 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1798266285,
- "publie_le": "2026-12-26T07:24:45+01:00",
+ "version": 1798353182,
+ "publie_le": "2026-12-27T07:33:02+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie : lendemain de Noël très calme sur les circuits, les sujets publiés les 24 et 25 décembre sont datés.",
+  "note": "Fenêtre élargie : période des fêtes très calme sur les circuits, les sujets publiés avant le 27 décembre sont datés.",
   "news": [
    {
-    "titre": "LPGA : Nastasia Nadaud s'installe en Floride après une première saison réussie",
-    "texte": "Guérie d'une tendinite au poignet gauche qui avait gêné sa fin de saison, Nastasia Nadaud (22 ans) se prépare à entamer sa deuxième année sur le LPGA Tour, qui reprend le 4 février 2027 en Floride, où la Savoyarde s'installe dès janvier. 101e mondiale et 87e de la Race après 14 cuts franchis en 18 départs en 2026, elle retient particulièrement son expérience en Solheim Cup, remportée par l'Europe en septembre.",
+    "titre": "DP World Tour : Julien Sale « n'a pas envie de s'arrêter là »",
+    "texte": "Dans un long entretien, le Réunionnais de 29 ans revient sur sa saison 2026, la meilleure de sa carrière : victoire au Vaudreuil puis en finale de l'HotelPlanner Tour à Majorque, et premier titre sur le DP World Tour à l'AfrAsia Bank Mauritius Open. Il se fixe désormais pour objectifs les Majeurs et, à terme, le haut du classement mondial, et fera sa rentrée au Hero Dubai Desert Classic (21-24 janvier), son premier Rolex Series.",
     "source_nom": "Golf Planète",
-    "source_url": "https://www.golfplanete.com/actualites/nastasia-nadaud-jai-engrange-beaucoup-dexperience/"
+    "source_url": "https://www.golfplanete.com/actualites/julien-sale-je-nai-pas-envie-de-marreter-la/"
    },
    {
-    "titre": "PGTI : Shubhankar Sharma porte son avance à quatre coups au Tata Open (25 déc.)",
-    "texte": "Après son 62 (-8) à Golmuri jeudi, Shubhankar Sharma a remis ça vendredi à Beldih avec un 64 (-8, un eagle, sept birdies et un bogey) pour s'installer largement en tête du Tata Open à 126 (-16) après deux tours. L'Indien de 30 ans devance de quatre coups Kshitij Naveed Kaul (130, -12, carte de 66), tandis que le tenant du titre Yuvraj Sandhu, Rashid Khan et le leader de l'Ordre du mérite Om Prakash Chouhan pointent à la 3e place (134, -8).",
-    "source_nom": "Telangana Today",
-    "source_url": "https://telanganatoday.com/shubhankar-takes-a-four-shot-lead"
+    "titre": "Classement mondial : Scottie Scheffler finit 2026 encore plus loin devant",
+    "texte": "Malgré une saison sans titre majeur, une première depuis 2023, Scottie Scheffler termine l'année avec deux fois plus de points que Rory McIlroy, resté 2e toute l'année. Selon l'Associated Press, l'Américain devrait clore 2026 avec 7,65 points d'avance en moyenne sur le Nord-Irlandais lors de la publication du classement final la semaine prochaine ; Cameron Young, 3e, admet qu'il faudrait que le numéro un « baisse de niveau ».",
+    "source_nom": "The Manila Times (AP)",
+    "source_url": "https://www.manilatimes.net/2026/12/27/sports/scheffler-extends-grip-on-no-1-spot/2497698"
    },
    {
-    "titre": "Japon : Masashi Hidaka suspendu cinq ans par le JGTO pour falsification de carte (25 déc.)",
-    "texte": "La Japan Golf Tour Organization (JGTO) a infligé cinq ans de suspension à Masashi Hidaka (40 ans) pour avoir modifié sa carte de score lors du 2e tour du Japan Create Challenge in Fukuoka Raizan, sur le circuit secondaire ACN Tour, le 22 octobre dernier. Le joueur avait transformé en 5 un 7 inscrit par son marqueur au trou n° 5 avant de reconnaître les faits quatre jours plus tard ; il reste toutefois autorisé à disputer les cartes (QT) lors de la cinquième année de sa sanction.",
-    "source_nom": "Daily Sports",
-    "source_url": "https://www.daily.co.jp/golf/2026/12/25/0021172553.shtml"
+    "titre": "TGL : Brooks Koepka débute face à Rory McIlroy ce dimanche",
+    "texte": "La saison 3 de la ligue indoor s'ouvre ce dimanche soir à Palm Beach Gardens. Brooks Koepka fera ses débuts avec la nouvelle franchise Motor City (avec Jackson Koivun, Si Woo Kim, Bud Cauley et Jake Knapp) contre le Boston Common de Rory McIlroy, les deux stars devant s'affronter en simple sur les trous 12 et 15, avant le match entre le Jupiter Links de Tiger Woods et le tenant du titre Los Angeles.",
+    "source_nom": "Last Word on Sports",
+    "source_url": "https://lastwordonsports.com/golf/brooks-koepka-faces-rory-mcilroy-as-tiger-woods-returns-for-tgl-season-3/"
    },
    {
-    "titre": "Masters : Fred Ridley recevra le Old Tom Morris Award 2027 (25 déc.)",
-    "texte": "Le président de l'Augusta National et du Masters se verra remettre le 21 janvier à La Nouvelle-Orléans le Old Tom Morris Award 2027, la plus haute distinction décernée par la Golf Course Superintendents Association of America (GCSAA) à une personnalité extérieure à l'association. Vainqueur de l'U.S. Amateur 1975 et seul président du club à avoir disputé le Masters (1976 à 1978), Fred Ridley est salué pour plus de cinquante ans d'engagement au service du golf.",
+    "titre": "PGTI : Kshitij Naveed Kaul double Shubhankar Sharma au Tata Open (26 déc.)",
+    "texte": "Quatre coups derrière au départ du 3e tour, Kshitij Naveed Kaul a signé un 63 (-8, un eagle, sept birdies, un bogey) samedi à Golmuri, dont un aller en 29, pour prendre la tête à 193 (-20). Shubhankar Sharma, auteur d'un 69, est 2e à deux coups (195, -18), devant le tenant du titre Yuvraj Sandhu, 3e à 200 (-13), avant le dernier tour à Jamshedpur.",
+    "source_nom": "IndiaSportsHub",
+    "source_url": "https://www.indiasportshub.com/articles/kshitij-naveed-kaul-shoots-63-to-take-two-shot-lead-at-tata-open-2026-as-shubhankar-sharma-slips-to-second"
+   },
+   {
+    "titre": "PGA Tour : record de gains pour Scottie Scheffler en 2026 (26 déc.)",
+    "texte": "Pour la cinquième année de suite, Scottie Scheffler termine en tête des gains du PGA Tour, avec un record sur une saison de 30 937 525 dollars, le double de Cameron Young, 2e avec un peu plus de 15 millions. Dix autres joueurs ont dépassé les 10 millions, et 560,4 millions de dollars ont été distribués à 224 joueurs ; 34 vainqueurs différents ont été recensés.",
     "source_nom": "Golf Planète",
-    "source_url": "https://www.golfplanete.com/actualites/le-president-de-laugusta-national-recompense-pour-son-engagement-en-faveur-du-golf/"
+    "source_url": "https://www.golfplanete.com/actualites/scottie-scheffler-domine-les-gains-avec-plus-de-309-millions-de-dollars-10-autres-joueurs-franchissent-la-barre-des-10-millions/"
    },
    {
-    "titre": "PGA Tour Champions : Darren Clarke promet un accueil musclé à Tiger Woods (25 déc.)",
-    "texte": "Alors que Tiger Woods a activé son exemption liée au top 25 des gains en carrière sur le PGA Tour pour 2027, Darren Clarke espère aussi retrouver son ancien rival sur le circuit senior. Le vainqueur de l'Open britannique 2011 prévient en souriant que l'Américain aura droit aux chambrages du vestiaire, tout en se disant convaincu qu'il débarquera avec la même envie de battre tout le monde.",
+    "titre": "PGA Tour : près de 28 millions de dollars versés à Tiger Woods en 2025 (26 déc.)",
+    "texte": "La déclaration fiscale 2025 du PGA Tour (formulaire 990), relayée par Sports Business Journal, montre que Tiger Woods, administrateur joueur (« player director »), a perçu 27 936 403 dollars alors qu'il n'a disputé aucun tournoi cette année-là. Le document lui attribue cinq heures de travail hebdomadaires pour le circuit, et cinq autres pour des structures liées.",
     "source_nom": "Golf Planète",
-    "source_url": "https://www.golfplanete.com/actualites/tiger-woods-bientot-sur-le-circuit-senior-darren-clarke-lui-promet-un-accueil-chaleureux-et-muscle/"
+    "source_url": "https://www.golfplanete.com/actualites/le-tarif-horaire-de-tiger-woods-sur-le-pga-tour-en-2025-revele/"
    },
    {
-    "titre": "KLPGA : Kim Min-sol élue joueuse la plus complète par les vainqueurs 2026 (25 déc.)",
-    "texte": "Dans un sondage du quotidien Maeil Business Newspaper mené auprès de 17 lauréates de la saison 2026 du KLPGA Tour, Kim Min-sol arrive en tête de deux des cinq catégories : le driving (70,6 % des suffrages) et le jeu le plus complet (10 votes). Auteure de trois victoires et onze top 10 cette année en Corée du Sud, elle avait déjà réalisé le triplé Grand Prix, classement des gains et rookie de l'année.",
-    "source_nom": "Maeil Business Newspaper",
-    "source_url": "https://www.mk.co.kr/en/sports/12242683"
+    "titre": "Télévision : « Crazy Mini Golf » en prime time sur TF1 le 1er janvier (26 déc.)",
+    "texte": "TF1 diffusera le vendredi 1er janvier à 21 h 10 « Crazy Mini Golf », adaptation de l'émission américaine « Holey Moley », commentée par les youtubeurs McFly et Carlito. Douze candidats, golfeurs ou spécialistes du mini-golf, s'y affrontent sur un parcours géant truffé d'obstacles construit en Algarve.",
+    "source_nom": "Golf Planète",
+    "source_url": "https://www.golfplanete.com/actualites/le-golf-sinvite-en-prime-time-sur-tf1-version-mini/"
    },
    {
-    "titre": "Golfe : Daniel Sokolov conserve la tête au GCC Golf Championship avant le dernier tour (25 déc.)",
-    "texte": "À Doha, le Qatarien Daniel Sokolov a conservé les commandes de la catégorie moins de 16 ans vendredi après le deuxième tour (67 puis 73, 140, -4). Avant la dernière journée samedi, il compte sept coups d'avance sur le Saoudien Sultan al-Rashed et l'Émirati Odan Fitzgerald (147, +3, 2e), tandis que l'Arabie saoudite devance d'un coup les Émirats arabes unis par équipes (298 contre 299).",
+    "titre": "Golfe : Daniel Sokolov champion des moins de 16 ans à Doha (26 déc.)",
+    "texte": "Le Qatarien Daniel Sokolov a remporté samedi le GCC Golf Championship des moins de 16 ans au Doha Golf Club avec 205 (-11), dix coups devant l'Émirati Odhan Fitzgerald (215, -1) et le Saoudien Sultan al-Rashid (222, +6). Les Émirats arabes unis ont dominé les épreuves par équipes, et Lara al-Shuaibi a mené un triplé émirati chez les femmes (217, -2).",
     "source_nom": "Gulf Times",
-    "source_url": "https://www.gulf-times.com/article/740900/sport/qatar-sports/sokolov-leads-gcc-golf-championship-as-uae-dominates-across-categories"
+    "source_url": "https://www.gulf-times.com/article/740934/sport/golf/sokolov-strikes-gold-as-qatar-win-two-medals-at-gcc-golf-championship"
    },
    {
-    "titre": "TGL : double affiche dimanche avec Tiger Woods, Rory McIlroy et Brooks Koepka (24 déc.)",
-    "texte": "La troisième saison de la ligue indoor TGL s'ouvre dimanche 27 décembre au SoFi Center de Palm Beach Gardens (Floride) avec deux rencontres. La nouvelle franchise d'expansion Motor City Golf Club (Brooks Koepka, Jackson Koivun, Si Woo Kim) défie d'abord Boston Common Golf (Rory McIlroy, Keegan Bradley, Michael Thorbjornsen), avant la revanche de la finale entre le champion en titre Los Angeles Golf Club (Justin Rose, Sahith Theegala, Ben James) et le Jupiter Links de Tiger Woods (avec Tom Kim et Max Homa).",
-    "source_nom": "ESPN",
-    "source_url": "https://www.espn.com/golf/story/_/id/50858957/third-tgl-season-tiger-woods-rory-mcilroy-others-action"
+    "titre": "Japon : les records de la saison 2026 du circuit féminin JLPGA (26 déc.)",
+    "texte": "Golf Digest Online recense les records tombés en 2026 sur le circuit japonais : 18 putts seulement sur un tour pour Ai Suzuki, une play-off historique à sept joueuses remportée par la rookie Kurabayashi au Shiseido JAL Ladies, et une autre de 2 h 06 gagnée par Lee Min-young, partie de la 24e place au dernier tour. Le tournoi Daito Kentaku a vu 1 553 birdies en quatre jours et 11 eagles sur le même trou lors du 1er tour.",
+    "source_nom": "Golf Digest Online",
+    "source_url": "https://news.golfdigest.co.jp/news/jlpga/article/198190/1/"
    },
    {
-    "titre": "Juniors : doublé français au Doral Jr. Classic avec Léon Godeau et Alexander Mawene (24 déc.)",
-    "texte": "Seuls deux Tricolores étaient engagés chez les Boys 14-15 ans du First Tee Miami Doral Jr. Classic en Floride, et les deux licenciés de Saint-Nom-la-Bretèche ont monopolisé le podium. Léon Godeau s'est imposé à -1 total grâce à un dernier tour en 70 (-1) sur le Blue Monster, devançant d'un coup Alexander Mawene, qui avait signé la meilleure entame en 66 (-4).",
-    "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/golf-amateur/jeunes/actualites/doral-jr.-classic-godeau-et-mawene-brillent"
+    "titre": "Japon : la fédération victime d'une fuite de données de 12 400 joueurs (25 déc.)",
+    "texte": "La Japan Golf Association (JGA) a annoncé que son site officiel avait subi une intrusion, entraînant la fuite des données personnelles d'environ 12 400 joueurs professionnels et amateurs : adresses, téléphones, e-mails, et pour certains coordonnées bancaires de versement des gains. Sont concernés les amateurs ayant disputé ses épreuves depuis 1981 et les joueurs des Opens du Japon (messieurs, dames, seniors) des trois dernières années ; ni cartes bancaires ni mots de passe n'ont fuité.",
+    "source_nom": "Yomiuri Shimbun",
+    "source_url": "https://www.yomiuri.co.jp/economy/20261225-GYT1T00200/"
    },
    {
-    "titre": "Corée du Sud : la KPGA s'excuse après l'annulation du Winter Tour sans contrat signé (24 déc.)",
-    "texte": "La Korea Professional Golfers' Association (KPGA) a présenté ses excuses à ses membres lors d'une assemblée générale extraordinaire après l'annulation soudaine du Pureun Group KPGA Winter Tour, prévu du 18 au 29 janvier 2027 en Malaisie (200 millions de wons de dotation). Une cérémonie de signature avait pourtant été organisée sans qu'aucun contrat formel n'ait été conclu avec le promoteur, laissant les joueurs sans garantie financière.",
-    "source_nom": "Maeil Business Newspaper",
-    "source_url": "https://www.mk.co.kr/en/sports/12241755"
+    "titre": "LPGA : Kim Min-sun7 veut « s'enraciner » aux États-Unis (25 déc.)",
+    "texte": "Qualifiée via les LPGA Q-Series, la Sud-Coréenne de 23 ans, double vainqueure sur le KLPGA Tour en 2026 et 1re de la saison en greens en régulation (77,2 %), assure ne pas envisager de retour rapide en Corée. « Je veux jouer autant que je le souhaite et continuer à progresser », explique-t-elle avant sa saison de rookie.",
+    "source_nom": "News1",
+    "source_url": "https://www.news1.kr/en/sports/1000023916"
+   },
+   {
+    "titre": "Japon : le Maezawa Cup ne sera plus disputé à partir de 2027 (23 déc.)",
+    "texte": "Les organisateurs du tournoi du circuit japonais masculin créé en 2025 par l'homme d'affaires Yusaku Maezawa ont annoncé sa suspension à partir de 2027, son parcours privé, le MZ Golf Club, devant subir des travaux de rénovation de plusieurs années. Aucune date de retour n'est fixée.",
+    "source_nom": "Golf Digest Online",
+    "source_url": "https://news.golfdigest.co.jp/news/jgto/article/198198/1/"
    }
   ],
-  "maj": "2026-12-26T07:24:45+01:00"
+  "maj": "2026-12-27T07:33:02+01:00"
  }
 }
