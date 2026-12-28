@@ -1,85 +1,89 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1798353182,
- "publie_le": "2026-12-27T07:33:02+01:00",
+ "version": 1798439457,
+ "publie_le": "2026-12-28T07:30:57+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie : période des fêtes très calme sur les circuits, les sujets publiés avant le 27 décembre sont datés.",
+  "note": "Fenêtre élargie à environ 24 heures : la période des fêtes reste calme sur les circuits, les sujets publiés le 27 décembre sont datés.",
   "news": [
    {
-    "titre": "DP World Tour : Julien Sale « n'a pas envie de s'arrêter là »",
-    "texte": "Dans un long entretien, le Réunionnais de 29 ans revient sur sa saison 2026, la meilleure de sa carrière : victoire au Vaudreuil puis en finale de l'HotelPlanner Tour à Majorque, et premier titre sur le DP World Tour à l'AfrAsia Bank Mauritius Open. Il se fixe désormais pour objectifs les Majeurs et, à terme, le haut du classement mondial, et fera sa rentrée au Hero Dubai Desert Classic (21-24 janvier), son premier Rolex Series.",
-    "source_nom": "Golf Planète",
-    "source_url": "https://www.golfplanete.com/actualites/julien-sale-je-nai-pas-envie-de-marreter-la/"
+    "titre": "TGL : Motor City écrase Boston Common pour les débuts de Brooks Koepka",
+    "texte": "La saison 3 de la ligue indoor s'est ouverte dimanche soir à Palm Beach Gardens par une large victoire 9-3 de la nouvelle franchise Motor City face au Boston Common de Rory McIlroy, Keegan Bradley et Michael Thorbjornsen. Le jeune Jackson Koivun (21 ans) a volé la vedette à Brooks Koepka avec plusieurs birdies décisifs et un eagle au 6, avant de remporter ses deux trous en simple. McIlroy a assuré qu'il savait depuis un an et demi que Koepka rejoindrait la TGL.",
+    "sources": [
+     {
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/tgl/2026/12/27/tgl-match-1-recap-boston-common-golf-motor-city-golf-club-jackson-koivun-brooks-koepka-rory-mcilroy-keegan-bradley"
+     },
+     {
+      "nom": "Golfmagic",
+      "url": "https://www.golfmagic.com/tour/pga-tour/rory-mcilroy-claims-inside-knowledge-over-brooks-koepkas-tgl-move-after-boston-defeat"
+     }
+    ]
    },
    {
-    "titre": "Classement mondial : Scottie Scheffler finit 2026 encore plus loin devant",
-    "texte": "Malgré une saison sans titre majeur, une première depuis 2023, Scottie Scheffler termine l'année avec deux fois plus de points que Rory McIlroy, resté 2e toute l'année. Selon l'Associated Press, l'Américain devrait clore 2026 avec 7,65 points d'avance en moyenne sur le Nord-Irlandais lors de la publication du classement final la semaine prochaine ; Cameron Young, 3e, admet qu'il faudrait que le numéro un « baisse de niveau ».",
+    "titre": "TGL : Tiger Woods battu pour son retour, Los Angeles tient bon",
+    "texte": "Dans le second match de la soirée, le tenant du titre Los Angeles (Justin Rose, Sahith Theegala et la recrue Ben James) a dominé 7-5 le Jupiter Links de Tiger Woods, Tom Kim et Max Homa. Les deux équipes étaient à égalité 4-4 avant les simples, et un birdie de Ben James au 15 a scellé la victoire de Los Angeles.",
+    "source_nom": "PGA Tour",
+    "source_url": "https://www.pgatour.com/article/news/tgl/2026/12/27/tgl-match-2-recap-jupiter-links-golf-club-los-angeles-golf-club-tiger-woods-max-homa-justin-rose-sahith-theegala"
+   },
+   {
+    "titre": "Tiger Woods veut rejouer les Majeurs en 2027",
+    "texte": "À trois jours de ses 51 ans, Tiger Woods a déclaré après le match de TGL qu'il aimerait disputer les Majeurs et davantage de tournois en 2027 pour retrouver du rythme, après avoir activé son exemption au classement des gains en carrière. Il reconnaît toutefois que son corps ne suit plus toujours, et admet avoir frappé quelques coups « vraiment mauvais » en fin de match. Il n'a plus joué de Majeur depuis son cut manqué au British Open 2024 à Royal Troon.",
+    "sources": [
+     {
+      "nom": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo"
+     },
+     {
+      "nom": "Golfmagic",
+      "url": "https://www.golfmagic.com/tour/pga-tour/tiger-woods-opens-his-painful-reality-after-tgl-loss-my-mind-wants-do-reps"
+     }
+    ]
+   },
+   {
+    "titre": "PGTI : Kshitij Naveed Kaul remporte le Tata Open",
+    "texte": "Leader après trois tours, Kshitij Naveed Kaul a résisté dimanche à Jamshedpur grâce à quatre birdies de suite sur le retour, pour un 70 (-1) et un total de 263 (-21). L'Indien, qui décroche son sixième titre professionnel, devance d'un coup Shubhankar Sharma, 2e à 264.",
+    "source_nom": "The Hindu",
+    "source_url": "https://www.thehindu.com/sport/other-sports/kaul-edges-out-shubhankar-by-one-shot-to-clinch-tata-open/article71862577.ece"
+   },
+   {
+    "titre": "Classement mondial : LIV Golf n'est plus un circuit reconnu par l'OWGR",
+    "texte": "Le classement mondial officiel a annoncé que LIV Golf, qui a cessé ses activités, n'est plus un circuit éligible aux points avec effet immédiat. Les joueurs de LIV ne recevaient des points que depuis cette année, et seulement pour les dix premiers de chaque tournoi. L'OWGR précise qu'aucun autre changement n'est prévu pour 2027.",
     "source_nom": "The Manila Times (AP)",
-    "source_url": "https://www.manilatimes.net/2026/12/27/sports/scheffler-extends-grip-on-no-1-spot/2497698"
+    "source_url": "https://www.manilatimes.net/2026/12/28/sports/owgr-ends-liv-golf-eligibility/2497877"
    },
    {
-    "titre": "TGL : Brooks Koepka débute face à Rory McIlroy ce dimanche",
-    "texte": "La saison 3 de la ligue indoor s'ouvre ce dimanche soir à Palm Beach Gardens. Brooks Koepka fera ses débuts avec la nouvelle franchise Motor City (avec Jackson Koivun, Si Woo Kim, Bud Cauley et Jake Knapp) contre le Boston Common de Rory McIlroy, les deux stars devant s'affronter en simple sur les trous 12 et 15, avant le match entre le Jupiter Links de Tiger Woods et le tenant du titre Los Angeles.",
-    "source_nom": "Last Word on Sports",
-    "source_url": "https://lastwordonsports.com/golf/brooks-koepka-faces-rory-mcilroy-as-tiger-woods-returns-for-tgl-season-3/"
+    "titre": "LPGA : Nelly Korda désignée joueuse de l'année par Golfweek",
+    "texte": "Le magazine américain Golfweek a choisi Nelly Korda comme joueuse de l'année 2026 sur le LPGA Tour, devant la Coréenne Ryu Hae-ran et la Thaïlandaise Jeeno Thitikul. Thitikul a pourtant gagné cinq tournois et décroché un troisième titre consécutif aux gains (6 923 458 dollars), mais Golfweek a privilégié les deux titres majeurs de Korda et de Ryu.",
+    "source_nom": "The Korea Herald",
+    "source_url": "https://www.koreaherald.com/article/10981325"
    },
    {
-    "titre": "PGTI : Kshitij Naveed Kaul double Shubhankar Sharma au Tata Open (26 déc.)",
-    "texte": "Quatre coups derrière au départ du 3e tour, Kshitij Naveed Kaul a signé un 63 (-8, un eagle, sept birdies, un bogey) samedi à Golmuri, dont un aller en 29, pour prendre la tête à 193 (-20). Shubhankar Sharma, auteur d'un 69, est 2e à deux coups (195, -18), devant le tenant du titre Yuvraj Sandhu, 3e à 200 (-13), avant le dernier tour à Jamshedpur.",
-    "source_nom": "IndiaSportsHub",
-    "source_url": "https://www.indiasportshub.com/articles/kshitij-naveed-kaul-shoots-63-to-take-two-shot-lead-at-tata-open-2026-as-shubhankar-sharma-slips-to-second"
-   },
-   {
-    "titre": "PGA Tour : record de gains pour Scottie Scheffler en 2026 (26 déc.)",
-    "texte": "Pour la cinquième année de suite, Scottie Scheffler termine en tête des gains du PGA Tour, avec un record sur une saison de 30 937 525 dollars, le double de Cameron Young, 2e avec un peu plus de 15 millions. Dix autres joueurs ont dépassé les 10 millions, et 560,4 millions de dollars ont été distribués à 224 joueurs ; 34 vainqueurs différents ont été recensés.",
+    "titre": "Amateurs : Valentine Delon et Lev Grinberg visent haut en 2027",
+    "texte": "Dans un entretien croisé, Valentine Delon (21 ans), victorieuse du Women's Amateur Championship et présente à l'AIG Women's Open, et Lev Grinberg (19 ans), naturalisé français cette année et qualifié pour The Open, reviennent sur une saison charnière. Les deux étudiants des universités américaines, 3es du Spirit International en novembre avec Sara Brentcheneff et Oscar Couilleau, affichent de grandes ambitions pour 2027.",
     "source_nom": "Golf Planète",
-    "source_url": "https://www.golfplanete.com/actualites/scottie-scheffler-domine-les-gains-avec-plus-de-309-millions-de-dollars-10-autres-joueurs-franchissent-la-barre-des-10-millions/"
+    "source_url": "https://www.golfplanete.com/actualites/valentine-delon-lev-grinberg-une-ambition-francaise/"
    },
    {
-    "titre": "PGA Tour : près de 28 millions de dollars versés à Tiger Woods en 2025 (26 déc.)",
-    "texte": "La déclaration fiscale 2025 du PGA Tour (formulaire 990), relayée par Sports Business Journal, montre que Tiger Woods, administrateur joueur (« player director »), a perçu 27 936 403 dollars alors qu'il n'a disputé aucun tournoi cette année-là. Le document lui attribue cinq heures de travail hebdomadaires pour le circuit, et cinq autres pour des structures liées.",
-    "source_nom": "Golf Planète",
-    "source_url": "https://www.golfplanete.com/actualites/le-tarif-horaire-de-tiger-woods-sur-le-pga-tour-en-2025-revele/"
+    "titre": "Bilan 2026 : les temps forts du golf français (27 déc.)",
+    "texte": "Ouest-France revient sur l'année 2026 : la montée de Jérémy Gandon, seul Français avec une carte pleine sur le PGA Tour 2027, la constance de Céline Boutier et d'Agathe Laisné, l'éclosion de Nastasia Nadaud en Solheim Cup, et la victoire de Julien Sale à l'AfrAsia Bank Mauritius Open, premier titre français de la saison au plus haut niveau européen. Au niveau mondial, le doublé de Rory McIlroy à Augusta est mis en avant.",
+    "source_nom": "Ouest-France",
+    "source_url": "https://www.ouest-france.fr/sport/golf/golf-les-tops-et-les-revelations-de-lannee-2026-en-france-et-dans-le-monde-42d79acc-01d9-11f2-a58a-82dd8596aa49"
    },
    {
-    "titre": "Télévision : « Crazy Mini Golf » en prime time sur TF1 le 1er janvier (26 déc.)",
-    "texte": "TF1 diffusera le vendredi 1er janvier à 21 h 10 « Crazy Mini Golf », adaptation de l'émission américaine « Holey Moley », commentée par les youtubeurs McFly et Carlito. Douze candidats, golfeurs ou spécialistes du mini-golf, s'y affrontent sur un parcours géant truffé d'obstacles construit en Algarve.",
-    "source_nom": "Golf Planète",
-    "source_url": "https://www.golfplanete.com/actualites/le-golf-sinvite-en-prime-time-sur-tf1-version-mini/"
+    "titre": "Henrik Stenson : son fils Karl s'engage avec les Florida Gators",
+    "texte": "Karl Stenson, 16 ans, fils du vainqueur du British Open 2016, s'est engagé à rejoindre l'université de Floride. Il n'a pas encore battu son père : lors d'une récente partie à Lake Nona, il menait de quelques trous après le 7 avant que Henrik Stenson ne réponde par une série de birdies.",
+    "source_nom": "The Manila Times (AP)",
+    "source_url": "https://www.manilatimes.net/2026/12/28/sports/owgr-ends-liv-golf-eligibility/2497877"
    },
    {
-    "titre": "Golfe : Daniel Sokolov champion des moins de 16 ans à Doha (26 déc.)",
-    "texte": "Le Qatarien Daniel Sokolov a remporté samedi le GCC Golf Championship des moins de 16 ans au Doha Golf Club avec 205 (-11), dix coups devant l'Émirati Odhan Fitzgerald (215, -1) et le Saoudien Sultan al-Rashid (222, +6). Les Émirats arabes unis ont dominé les épreuves par équipes, et Lara al-Shuaibi a mené un triplé émirati chez les femmes (217, -2).",
-    "source_nom": "Gulf Times",
-    "source_url": "https://www.gulf-times.com/article/740934/sport/golf/sokolov-strikes-gold-as-qatar-win-two-medals-at-gcc-golf-championship"
-   },
-   {
-    "titre": "Japon : les records de la saison 2026 du circuit féminin JLPGA (26 déc.)",
-    "texte": "Golf Digest Online recense les records tombés en 2026 sur le circuit japonais : 18 putts seulement sur un tour pour Ai Suzuki, une play-off historique à sept joueuses remportée par la rookie Kurabayashi au Shiseido JAL Ladies, et une autre de 2 h 06 gagnée par Lee Min-young, partie de la 24e place au dernier tour. Le tournoi Daito Kentaku a vu 1 553 birdies en quatre jours et 11 eagles sur le même trou lors du 1er tour.",
-    "source_nom": "Golf Digest Online",
-    "source_url": "https://news.golfdigest.co.jp/news/jlpga/article/198190/1/"
-   },
-   {
-    "titre": "Japon : la fédération victime d'une fuite de données de 12 400 joueurs (25 déc.)",
-    "texte": "La Japan Golf Association (JGA) a annoncé que son site officiel avait subi une intrusion, entraînant la fuite des données personnelles d'environ 12 400 joueurs professionnels et amateurs : adresses, téléphones, e-mails, et pour certains coordonnées bancaires de versement des gains. Sont concernés les amateurs ayant disputé ses épreuves depuis 1981 et les joueurs des Opens du Japon (messieurs, dames, seniors) des trois dernières années ; ni cartes bancaires ni mots de passe n'ont fuité.",
-    "source_nom": "Yomiuri Shimbun",
-    "source_url": "https://www.yomiuri.co.jp/economy/20261225-GYT1T00200/"
-   },
-   {
-    "titre": "LPGA : Kim Min-sun7 veut « s'enraciner » aux États-Unis (25 déc.)",
-    "texte": "Qualifiée via les LPGA Q-Series, la Sud-Coréenne de 23 ans, double vainqueure sur le KLPGA Tour en 2026 et 1re de la saison en greens en régulation (77,2 %), assure ne pas envisager de retour rapide en Corée. « Je veux jouer autant que je le souhaite et continuer à progresser », explique-t-elle avant sa saison de rookie.",
-    "source_nom": "News1",
-    "source_url": "https://www.news1.kr/en/sports/1000023916"
-   },
-   {
-    "titre": "Japon : le Maezawa Cup ne sera plus disputé à partir de 2027 (23 déc.)",
-    "texte": "Les organisateurs du tournoi du circuit japonais masculin créé en 2025 par l'homme d'affaires Yusaku Maezawa ont annoncé sa suspension à partir de 2027, son parcours privé, le MZ Golf Club, devant subir des travaux de rénovation de plusieurs années. Aucune date de retour n'est fixée.",
-    "source_nom": "Golf Digest Online",
-    "source_url": "https://news.golfdigest.co.jp/news/jgto/article/198198/1/"
+    "titre": "Malaisie : Nur Batrisyia Balqis et Chan Jun Han sacrés chez les juniors",
+    "texte": "Nur Batrisyia Balqis et Chan Jun Han ont remporté leur catégorie lors de la finale du circuit junior élite malaisien, un tournoi de trois jours conclu dimanche au Kinrara Golf Club, à Kuala Lumpur.",
+    "source_nom": "The Star",
+    "source_url": "https://www.thestar.com.my/sport/golf/2026/12/28/batrisyia-jun-han-the-toast-of-msiaat-junior-premier-elite-golf-grand-finals"
    }
   ],
-  "maj": "2026-12-27T07:33:02+01:00"
+  "maj": "2026-12-28T07:30:57+01:00"
  }
 }
