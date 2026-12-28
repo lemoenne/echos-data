@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "kind": "semaine",
- "version": 1797842530,
- "publie_le": "2026-12-21T09:42:10+01:00",
+ "version": 1798447272,
+ "publie_le": "2026-12-28T09:41:12+01:00",
  "edition": {
-  "semaine": "2026-12-21",
-  "libelle": "21-27 décembre 2026",
+  "semaine": "2026-12-28",
+  "libelle": "28 décembre 2026-3 janvier 2027",
   "tournois": []
  }
 }
