@@ -1,89 +1,61 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1798439457,
- "publie_le": "2026-12-28T07:30:57+01:00",
+ "version": 1798525952,
+ "publie_le": "2026-12-29T07:32:32+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie à environ 24 heures : la période des fêtes reste calme sur les circuits, les sujets publiés le 27 décembre sont datés.",
+  "note": "Fenêtre élargie : tous les grands circuits sont au repos jusqu'à mi-janvier, les sujets antérieurs au 28 décembre sont datés.",
   "news": [
    {
-    "titre": "TGL : Motor City écrase Boston Common pour les débuts de Brooks Koepka",
-    "texte": "La saison 3 de la ligue indoor s'est ouverte dimanche soir à Palm Beach Gardens par une large victoire 9-3 de la nouvelle franchise Motor City face au Boston Common de Rory McIlroy, Keegan Bradley et Michael Thorbjornsen. Le jeune Jackson Koivun (21 ans) a volé la vedette à Brooks Koepka avec plusieurs birdies décisifs et un eagle au 6, avant de remporter ses deux trous en simple. McIlroy a assuré qu'il savait depuis un an et demi que Koepka rejoindrait la TGL.",
-    "sources": [
-     {
-      "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/tgl/2026/12/27/tgl-match-1-recap-boston-common-golf-motor-city-golf-club-jackson-koivun-brooks-koepka-rory-mcilroy-keegan-bradley"
-     },
-     {
-      "nom": "Golfmagic",
-      "url": "https://www.golfmagic.com/tour/pga-tour/rory-mcilroy-claims-inside-knowledge-over-brooks-koepkas-tgl-move-after-boston-defeat"
-     }
-    ]
+    "titre": "PGA Tour : le Genesis Invitational pourrait s'installer en Floride en 2028",
+    "texte": "PGA National, à Palm Beach Gardens, est cité comme futur hôte du tournoi de Tiger Woods lorsque le PGA Tour lancera son nouveau calendrier en 2028, selon des sources du Sports Business Journal. Rory McIlroy et Brooks Koepka, qui vivent dans la région, ont salué cette piste après le match de TGL de dimanche. McIlroy note qu'il y aurait alors quatre épreuves des Championship Series en Floride.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/28/rory-mcilroy-brooks-koepka-tiger-woods-genesis-pga-national/93394551007/"
    },
    {
-    "titre": "TGL : Tiger Woods battu pour son retour, Los Angeles tient bon",
-    "texte": "Dans le second match de la soirée, le tenant du titre Los Angeles (Justin Rose, Sahith Theegala et la recrue Ben James) a dominé 7-5 le Jupiter Links de Tiger Woods, Tom Kim et Max Homa. Les deux équipes étaient à égalité 4-4 avant les simples, et un birdie de Ben James au 15 a scellé la victoire de Los Angeles.",
-    "source_nom": "PGA Tour",
-    "source_url": "https://www.pgatour.com/article/news/tgl/2026/12/27/tgl-match-2-recap-jupiter-links-golf-club-los-angeles-golf-club-tiger-woods-max-homa-justin-rose-sahith-theegala"
+    "titre": "Classement mondial féminin : Nelly Korda termine 2026 au sommet",
+    "texte": "Le dernier classement mondial de l'année, publié le 28 décembre, confirme Nelly Korda en tête, une place qu'elle occupe depuis avril (35 semaines). Jeeno Thitikul est 2e devant la Coréenne Yu Hae-ran, 3e, et la Japonaise Miyu Yamashita, 4e. Le Japon place 24 joueuses dans le top 100, six de plus qu'il y a un an, derrière la Corée du Sud (30).",
+    "source_nom": "Golf Digest Online (NEWSjp)",
+    "source_url": "https://news.jp/i/1510421139648971133"
    },
    {
-    "titre": "Tiger Woods veut rejouer les Majeurs en 2027",
-    "texte": "À trois jours de ses 51 ans, Tiger Woods a déclaré après le match de TGL qu'il aimerait disputer les Majeurs et davantage de tournois en 2027 pour retrouver du rythme, après avoir activé son exemption au classement des gains en carrière. Il reconnaît toutefois que son corps ne suit plus toujours, et admet avoir frappé quelques coups « vraiment mauvais » en fin de match. Il n'a plus joué de Majeur depuis son cut manqué au British Open 2024 à Royal Troon.",
-    "sources": [
-     {
-      "nom": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo"
-     },
-     {
-      "nom": "Golfmagic",
-      "url": "https://www.golfmagic.com/tour/pga-tour/tiger-woods-opens-his-painful-reality-after-tgl-loss-my-mind-wants-do-reps"
-     }
-    ]
+    "titre": "TGL : The Bay face New York le 3 janvier",
+    "texte": "Après la double affiche d'ouverture (victoires de Motor City 9-3 sur Boston Common et de Los Angeles 7-5 sur Jupiter Links), la ligue indoor reprend le 3 janvier avec The Bay Golf Club contre New York Golf Club. Chaque franchise dispute quatre matchs de saison régulière avant les phases finales.",
+    "source_nom": "Sky Sports",
+    "source_url": "https://www.skysports.com/golf/news/13624889/tgl-golf-2027-schedule-fixtures-results-and-how-to-watch-as-tiger-woods-rory-mcilroy-and-pga-tour-stars-feature"
    },
    {
-    "titre": "PGTI : Kshitij Naveed Kaul remporte le Tata Open",
-    "texte": "Leader après trois tours, Kshitij Naveed Kaul a résisté dimanche à Jamshedpur grâce à quatre birdies de suite sur le retour, pour un 70 (-1) et un total de 263 (-21). L'Indien, qui décroche son sixième titre professionnel, devance d'un coup Shubhankar Sharma, 2e à 264.",
-    "source_nom": "The Hindu",
-    "source_url": "https://www.thehindu.com/sport/other-sports/kaul-edges-out-shubhankar-by-one-shot-to-clinch-tata-open/article71862577.ece"
-   },
-   {
-    "titre": "Classement mondial : LIV Golf n'est plus un circuit reconnu par l'OWGR",
-    "texte": "Le classement mondial officiel a annoncé que LIV Golf, qui a cessé ses activités, n'est plus un circuit éligible aux points avec effet immédiat. Les joueurs de LIV ne recevaient des points que depuis cette année, et seulement pour les dix premiers de chaque tournoi. L'OWGR précise qu'aucun autre changement n'est prévu pour 2027.",
-    "source_nom": "The Manila Times (AP)",
-    "source_url": "https://www.manilatimes.net/2026/12/28/sports/owgr-ends-liv-golf-eligibility/2497877"
-   },
-   {
-    "titre": "LPGA : Nelly Korda désignée joueuse de l'année par Golfweek",
-    "texte": "Le magazine américain Golfweek a choisi Nelly Korda comme joueuse de l'année 2026 sur le LPGA Tour, devant la Coréenne Ryu Hae-ran et la Thaïlandaise Jeeno Thitikul. Thitikul a pourtant gagné cinq tournois et décroché un troisième titre consécutif aux gains (6 923 458 dollars), mais Golfweek a privilégié les deux titres majeurs de Korda et de Ryu.",
-    "source_nom": "The Korea Herald",
-    "source_url": "https://www.koreaherald.com/article/10981325"
-   },
-   {
-    "titre": "Amateurs : Valentine Delon et Lev Grinberg visent haut en 2027",
-    "texte": "Dans un entretien croisé, Valentine Delon (21 ans), victorieuse du Women's Amateur Championship et présente à l'AIG Women's Open, et Lev Grinberg (19 ans), naturalisé français cette année et qualifié pour The Open, reviennent sur une saison charnière. Les deux étudiants des universités américaines, 3es du Spirit International en novembre avec Sara Brentcheneff et Oscar Couilleau, affichent de grandes ambitions pour 2027.",
-    "source_nom": "Golf Planète",
-    "source_url": "https://www.golfplanete.com/actualites/valentine-delon-lev-grinberg-une-ambition-francaise/"
-   },
-   {
-    "titre": "Bilan 2026 : les temps forts du golf français (27 déc.)",
-    "texte": "Ouest-France revient sur l'année 2026 : la montée de Jérémy Gandon, seul Français avec une carte pleine sur le PGA Tour 2027, la constance de Céline Boutier et d'Agathe Laisné, l'éclosion de Nastasia Nadaud en Solheim Cup, et la victoire de Julien Sale à l'AfrAsia Bank Mauritius Open, premier titre français de la saison au plus haut niveau européen. Au niveau mondial, le doublé de Rory McIlroy à Augusta est mis en avant.",
+    "titre": "France : le golf de Digne-les-Bains fermé, la mairie veut le relancer",
+    "texte": "Placé en liquidation judiciaire par le tribunal de commerce de Manosque, le golf de Digne-les-Bains (18 trous, hôtel et restaurant), repris en 2022, a fermé ses portes le 2 décembre. La municipalité souhaite intervenir pour sauver ce qu'elle qualifie d'« atout exceptionnel » pour la ville.",
     "source_nom": "Ouest-France",
-    "source_url": "https://www.ouest-france.fr/sport/golf/golf-les-tops-et-les-revelations-de-lannee-2026-en-france-et-dans-le-monde-42d79acc-01d9-11f2-a58a-82dd8596aa49"
+    "source_url": "https://www.ouest-france.fr/provence-alpes-cote-dazur/digne-les-bains-04000/le-golf-de-digne-les-bains-a-du-fermer-ses-portes-la-mairie-dit-vouloir-relancer-cet-atout-exceptionnel-de-la-ville-3269e2f0-02cc-11f2-b7d9-eb0434d0b818"
    },
    {
-    "titre": "Henrik Stenson : son fils Karl s'engage avec les Florida Gators",
-    "texte": "Karl Stenson, 16 ans, fils du vainqueur du British Open 2016, s'est engagé à rejoindre l'université de Floride. Il n'a pas encore battu son père : lors d'une récente partie à Lake Nona, il menait de quelques trous après le 7 avant que Henrik Stenson ne réponde par une série de birdies.",
-    "source_nom": "The Manila Times (AP)",
-    "source_url": "https://www.manilatimes.net/2026/12/28/sports/owgr-ends-liv-golf-eligibility/2497877"
+    "titre": "ffgolf : disparition du photographe Alexis Orloff (27 déc.)",
+    "texte": "La Fédération française de golf a annoncé le décès, le 23 décembre à 79 ans, d'Alexis Orloff, son photographe depuis le début des années 1990. Il a réalisé plus de 200 000 clichés pour la fédération et était un fidèle du golf de Fontainebleau.",
+    "source_nom": "ffgolf",
+    "source_url": "https://www.ffgolf.org/la-federation/toute-l-actualite/alexis-orloff-photographe-pour-la-ffgolf-nous-a-quittes"
    },
    {
-    "titre": "Malaisie : Nur Batrisyia Balqis et Chan Jun Han sacrés chez les juniors",
-    "texte": "Nur Batrisyia Balqis et Chan Jun Han ont remporté leur catégorie lors de la finale du circuit junior élite malaisien, un tournoi de trois jours conclu dimanche au Kinrara Golf Club, à Kuala Lumpur.",
-    "source_nom": "The Star",
-    "source_url": "https://www.thestar.com.my/sport/golf/2026/12/28/batrisyia-jun-han-the-toast-of-msiaat-junior-premier-elite-golf-grand-finals"
+    "titre": "Ryder Cup : Séamus Power rêve d'Adare Manor (26 déc.)",
+    "texte": "De retour avec une carte pleine sur le PGA Tour en 2027, l'Irlandais Séamus Power vise une première sélection européenne pour la Ryder Cup disputée chez lui, à Adare Manor. Il se dit outsider mais promet de « tout donner », et affirme se sentir mieux physiquement qu'il ne l'a été depuis plusieurs années après ses soucis de hanche et de dos.",
+    "source_nom": "SportsJOE",
+    "source_url": "https://www.sportsjoe.ie/golf/seamus-power-adare-manor-ryder-cup-368050"
+   },
+   {
+    "titre": "USGA : un déficit de 47,7 millions de dollars en 2025 (23 déc.)",
+    "texte": "Selon sa déclaration fiscale, la fédération américaine a vu ses recettes reculer de 8 % à 273 millions de dollars, surtout à cause de la baisse des revenus financiers, tandis que ses dépenses ont progressé à 320,7 millions. L'USGA affirme que son déficit d'exploitation réel n'est que de 14 millions, l'écart venant du traitement comptable de ses droits télévisés.",
+    "source_nom": "Sports Business Journal",
+    "source_url": "https://www.sportsbusinessjournal.com/Articles/2026/12/23/usga-posts-deficit-in-2025-as-investment-income-falls-expenses-rise/"
+   },
+   {
+    "titre": "Ryder Cup : Harrington annonce un possible renouvellement européen (22 déc.)",
+    "texte": "Vice-capitaine de Luke Donald pour 2027, Pádraig Harrington estime qu'un « changement de garde » pourrait intervenir dans l'équipe d'Europe à Adare Manor, après deux victoires avec un groupe quasiment inchangé. Il plaide pour un équilibre entre expérience et jeunes joueurs.",
+    "source_nom": "SportsJOE",
+    "source_url": "https://www.sportsjoe.ie/golf/padraig-harrington-ryder-cup-2-367875"
    }
   ],
-  "maj": "2026-12-28T07:30:57+01:00"
+  "maj": "2026-12-29T07:32:32+01:00"
  }
 }
