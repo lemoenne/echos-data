@@ -1,61 +1,101 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1798525952,
- "publie_le": "2026-12-29T07:32:32+01:00",
+ "version": 1798612040,
+ "publie_le": "2026-12-30T07:27:20+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie : tous les grands circuits sont au repos jusqu'à mi-janvier, les sujets antérieurs au 28 décembre sont datés.",
+  "note": "Fenêtre élargie : les grands circuits sont au repos jusqu'à mi-janvier, les sujets antérieurs au 29 décembre sont datés.",
   "news": [
    {
-    "titre": "PGA Tour : le Genesis Invitational pourrait s'installer en Floride en 2028",
-    "texte": "PGA National, à Palm Beach Gardens, est cité comme futur hôte du tournoi de Tiger Woods lorsque le PGA Tour lancera son nouveau calendrier en 2028, selon des sources du Sports Business Journal. Rory McIlroy et Brooks Koepka, qui vivent dans la région, ont salué cette piste après le match de TGL de dimanche. McIlroy note qu'il y aurait alors quatre épreuves des Championship Series en Floride.",
-    "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/28/rory-mcilroy-brooks-koepka-tiger-woods-genesis-pga-national/93394551007/"
+    "titre": "LIV Golf : DeChambeau et Gooch renoncent à leurs créances",
+    "texte": "Dans des accords déposés lundi devant le tribunal des faillites du New Jersey, Bryson DeChambeau (14,95 millions de dollars réclamés) et Talor Gooch (25 millions) abandonnent leurs créances et soutiennent le plan de liquidation de la ligue, qui ne prévoit que 30 millions pour les créanciers non garantis. En échange, chacun récupère la propriété intellectuelle de son ancienne équipe (Crushers GC pour DeChambeau, OKGC pour Gooch). Un geste qui doit libérer de l'argent pour les petits fournisseurs impayés.",
+    "sources": [
+     {
+      "nom": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/dechambeau-gives-up-15m-claim-in-liv-bankruptcy-settlement/"
+     },
+     {
+      "nom": "The Washington Post (AP)",
+      "url": "https://www.washingtonpost.com/sports/golf/2026/12/29/bryson-dechambeau-liv-golf-bankruptcy-talor-gooch/14ea29c4-03c1-11f2-8f0a-79edf4db0f21_story.html"
+     }
+    ]
    },
    {
-    "titre": "Classement mondial féminin : Nelly Korda termine 2026 au sommet",
-    "texte": "Le dernier classement mondial de l'année, publié le 28 décembre, confirme Nelly Korda en tête, une place qu'elle occupe depuis avril (35 semaines). Jeeno Thitikul est 2e devant la Coréenne Yu Hae-ran, 3e, et la Japonaise Miyu Yamashita, 4e. Le Japon place 24 joueuses dans le top 100, six de plus qu'il y a un an, derrière la Corée du Sud (30).",
-    "source_nom": "Golf Digest Online (NEWSjp)",
-    "source_url": "https://news.jp/i/1510421139648971133"
+    "titre": "Tiger Woods fête ses 51 ans avec les majeurs en tête",
+    "texte": "Tiger Woods a 51 ans ce mercredi 30 décembre. Après avoir activé son exemption du top 25 des gains en carrière pour jouer sur le PGA Tour en 2027, il a dit en marge de la TGL vouloir « jouer les tournois majeurs » et davantage d'épreuves pour retrouver du rythme. Il n'a plus disputé de majeur depuis son cut manqué à The Open 2024 et a terminé dernier du Hero World Challenge début décembre.",
+    "source_nom": "BBC Sport",
+    "source_url": "https://www.bbc.com/sport/golf/articles/c6wyy7rp4x9yo"
    },
    {
-    "titre": "TGL : The Bay face New York le 3 janvier",
-    "texte": "Après la double affiche d'ouverture (victoires de Motor City 9-3 sur Boston Common et de Los Angeles 7-5 sur Jupiter Links), la ligue indoor reprend le 3 janvier avec The Bay Golf Club contre New York Golf Club. Chaque franchise dispute quatre matchs de saison régulière avant les phases finales.",
-    "source_nom": "Sky Sports",
-    "source_url": "https://www.skysports.com/golf/news/13624889/tgl-golf-2027-schedule-fixtures-results-and-how-to-watch-as-tiger-woods-rory-mcilroy-and-pga-tour-stars-feature"
+    "titre": "Corée : le BMW Ladies Championship rejoint le KLPGA Tour en 2027",
+    "texte": "Seule épreuve du LPGA Tour disputée en Corée du Sud, le BMW Ladies Championship sera de nouveau co-homologué par le KLPGA, pour la première fois depuis six ans, avec 30 places réservées aux joueuses coréennes. Doté de 2,4 millions de dollars, ce sera le plus gros tournoi d'un calendrier 2027 de 30 épreuves, qui débutera le 11 mars en Thaïlande. Le KLPGA annonce une dotation totale record de 36,8 milliards de wons.",
+    "source_nom": "The Dong-A Ilbo",
+    "source_url": "https://www.donga.com/en/article/all/20261230/6519661/1"
    },
    {
-    "titre": "France : le golf de Digne-les-Bains fermé, la mairie veut le relancer",
-    "texte": "Placé en liquidation judiciaire par le tribunal de commerce de Manosque, le golf de Digne-les-Bains (18 trous, hôtel et restaurant), repris en 2022, a fermé ses portes le 2 décembre. La municipalité souhaite intervenir pour sauver ce qu'elle qualifie d'« atout exceptionnel » pour la ville.",
+    "titre": "Amateurs : Jelinek mène l'Orlando International avant le dernier tour",
+    "texte": "Le Tchèque Maxmilian Jelinek (université du Kansas) compte deux coups d'avance à -7 après deux tours de l'Orlando International Amateur, en Floride. Le Marocain Alexandre El Khomri, John Curran et Brandon Lohr sont 2e à -5. Le dernier tour se joue ce mercredi à The Legacy Club at Alaqua Lakes.",
+    "source_nom": "CGNPlus",
+    "source_url": "https://cgnplus.com/2026/12/29/maxmilian-jelinek-extends-his-lead-after-round-two-of-the-2026-mens-orlando-international-amateur/"
+   },
+   {
+    "titre": "Ryan Gerard gardera sa carte du DP World Tour",
+    "texte": "L'Américain de 27 ans, qui avait décroché son premier Masters après un play-off à l'île Maurice, prévoit plus de 30 tournois en 2027, à commencer par The American Express. Il conserve son statut de membre du circuit européen : « Il est bon de sortir de sa zone de confort, de se tester », explique-t-il.",
+    "source_nom": "Golf Channel",
+    "source_url": "https://www.golfchannel.com/pga-tour/news/ryan-gerard-doesnt-plan-on-slowing-down-in-2027"
+   },
+   {
+    "titre": "Ian Poulter lève un record de 2,2 millions de dollars",
+    "texte": "Malgré une année bouleversée par la disparition du LIV Golf, l'Anglais a accueilli 212 invités chez lui à Orlando pour sa soirée caritative annuelle au profit de Dreamflight, une association britannique pour enfants malades. Les dons ont dépassé 2,2 millions de dollars, sa meilleure collecte depuis la création de l'événement.",
+    "source_nom": "theScore (AP)",
+    "source_url": "https://www.thescore.com/pga/news/3695343/poulter-caps-wild-year-by-raising-record-2-2-m-for-dreamflight"
+   },
+   {
+    "titre": "TGL : Koepka teste un nouveau bois 3 (28 déc.)",
+    "texte": "Lors de la victoire 9-3 de Motor City sur Boston Common, Brooks Koepka avait dans son sac ce qui semble être un bois 3 TaylorMade Qi4D, alors que son vieux M2 l'avait accompagné lors de ses cinq titres majeurs. Le représentant de TaylorMade confirme un travail engagé depuis le Dunhill Links, avec aussi un mini driver, un bois 5 et un bois 7.",
+    "source_nom": "GOLF.com",
+    "source_url": "https://golf.com/gear/fairway-woods/brooks-koepka-taylormade-3-wood-tgl/"
+   },
+   {
+    "titre": "France : une saison 2026 en demi-teinte (28 déc.)",
+    "texte": "Aucune victoire française sur le DP World Tour, une première depuis 2010, aucune carte PGA Tour obtenue via la Race to Dubai et aucun Français dans le top 50 mondial : le bilan des flops 2026 est lourd. Matthieu Pavon, 135e de la FedExCup et 87e de la finale de la Q-School, passe en statut conditionnel sur le PGA Tour.",
     "source_nom": "Ouest-France",
-    "source_url": "https://www.ouest-france.fr/provence-alpes-cote-dazur/digne-les-bains-04000/le-golf-de-digne-les-bains-a-du-fermer-ses-portes-la-mairie-dit-vouloir-relancer-cet-atout-exceptionnel-de-la-ville-3269e2f0-02cc-11f2-b7d9-eb0434d0b818"
+    "source_url": "https://www.ouest-france.fr/sport/golf/golf-apres-les-tops-2026-place-aux-flops-en-france-et-dans-le-monde-c5a88d70-0298-11f2-a58a-82dd8596aa49"
    },
    {
-    "titre": "ffgolf : disparition du photographe Alexis Orloff (27 déc.)",
-    "texte": "La Fédération française de golf a annoncé le décès, le 23 décembre à 79 ans, d'Alexis Orloff, son photographe depuis le début des années 1990. Il a réalisé plus de 200 000 clichés pour la fédération et était un fidèle du golf de Fontainebleau.",
+    "titre": "Japon : cinq ans de suspension pour une carte falsifiée (25 déc.)",
+    "texte": "Le JGTO a suspendu pour cinq ans Masashi Hidaka, 40 ans, pour avoir modifié sa carte lors d'un tournoi du circuit secondaire ACN Tour en octobre, à Fukuoka. Au deuxième tour, il avait transformé en 5 le 7 inscrit par son marqueur sur le trou n° 5.",
+    "source_nom": "Golf Digest Online",
+    "source_url": "https://news.golfdigest.co.jp/news/jgto/article/198236/1/"
+   },
+   {
+    "titre": "Japon : 23 tournois au programme masculin 2027 (23 déc.)",
+    "texte": "Le circuit masculin japonais comptera 23 épreuves en 2027, avec deux arrivées et deux départs. Parmi les absents, le Maezawa Cup, dont les organisateurs ont annoncé la suspension à partir de 2027 en raison de travaux de plusieurs années sur le MZ Golf Club.",
+    "sources": [
+     {
+      "nom": "Nikkei",
+      "url": "https://www.nikkei.com/article/DGXZQODH230YQ0T21C26A2000000/"
+     },
+     {
+      "nom": "Golf Digest Online",
+      "url": "https://news.golfdigest.co.jp/news/jgto/article/198198/1/"
+     }
+    ]
+   },
+   {
+    "titre": "Asie : la saison féminine s'ouvrira aux Philippines le 20 janvier",
+    "texte": "L'ICTSI Philippine Ladies Masters, doté de 100 000 dollars, lancera du 20 au 22 janvier les saisons du Ladies Philippine Golf Tour et du Taiwan LPGA Tour, au Summit Point Golf and Country Club de Lipa. La Taïwanaise Ching Huang y défendra son titre.",
+    "source_nom": "Philstar",
+    "source_url": "https://www.philstar.com/sports/2026/12/29/2579829/lpgt-taiwan-seasons-begin-ictsi-philippines-ladies-masters"
+   },
+   {
+    "titre": "ffgolf : les vœux de Pascal Grizot pour 2027 (24 déc.)",
+    "texte": "Le président de la Fédération française de golf a adressé ses vœux aux licenciés, décrivant le golf comme « un compagnon de route ». Il leur souhaite que leur histoire avec ce sport « perdure » et leur procure encore beaucoup de joie en 2027.",
     "source_nom": "ffgolf",
-    "source_url": "https://www.ffgolf.org/la-federation/toute-l-actualite/alexis-orloff-photographe-pour-la-ffgolf-nous-a-quittes"
-   },
-   {
-    "titre": "Ryder Cup : Séamus Power rêve d'Adare Manor (26 déc.)",
-    "texte": "De retour avec une carte pleine sur le PGA Tour en 2027, l'Irlandais Séamus Power vise une première sélection européenne pour la Ryder Cup disputée chez lui, à Adare Manor. Il se dit outsider mais promet de « tout donner », et affirme se sentir mieux physiquement qu'il ne l'a été depuis plusieurs années après ses soucis de hanche et de dos.",
-    "source_nom": "SportsJOE",
-    "source_url": "https://www.sportsjoe.ie/golf/seamus-power-adare-manor-ryder-cup-368050"
-   },
-   {
-    "titre": "USGA : un déficit de 47,7 millions de dollars en 2025 (23 déc.)",
-    "texte": "Selon sa déclaration fiscale, la fédération américaine a vu ses recettes reculer de 8 % à 273 millions de dollars, surtout à cause de la baisse des revenus financiers, tandis que ses dépenses ont progressé à 320,7 millions. L'USGA affirme que son déficit d'exploitation réel n'est que de 14 millions, l'écart venant du traitement comptable de ses droits télévisés.",
-    "source_nom": "Sports Business Journal",
-    "source_url": "https://www.sportsbusinessjournal.com/Articles/2026/12/23/usga-posts-deficit-in-2025-as-investment-income-falls-expenses-rise/"
-   },
-   {
-    "titre": "Ryder Cup : Harrington annonce un possible renouvellement européen (22 déc.)",
-    "texte": "Vice-capitaine de Luke Donald pour 2027, Pádraig Harrington estime qu'un « changement de garde » pourrait intervenir dans l'équipe d'Europe à Adare Manor, après deux victoires avec un groupe quasiment inchangé. Il plaide pour un équilibre entre expérience et jeunes joueurs.",
-    "source_nom": "SportsJOE",
-    "source_url": "https://www.sportsjoe.ie/golf/padraig-harrington-ryder-cup-2-367875"
+    "source_url": "https://www.ffgolf.org/la-federation/toute-l-actualite/les-vaeux-de-pascal-grizot-aux-licencie-e-s-pour-2027"
    }
   ],
-  "maj": "2026-12-29T07:32:32+01:00"
+  "maj": "2026-12-30T07:27:20+01:00"
  }
 }
