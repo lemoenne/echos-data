@@ -1,77 +1,83 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1798698542,
- "publie_le": "2026-12-31T07:29:02+01:00",
+ "version": 1798784892,
+ "publie_le": "2027-01-01T07:28:12+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie : les grands circuits sont au repos jusqu'à mi-janvier, les sujets antérieurs au 30 décembre sont datés.",
+  "note": "Fenêtre élargie : les grands circuits sont au repos jusqu'à mi-janvier, les sujets antérieurs au 31 décembre au soir sont datés.",
   "news": [
    {
-    "titre": "Amateurs : Jelinek s'impose de bout en bout à Orlando",
-    "texte": "Le Tchèque Maxmilian Jelinek (université du Kansas) a remporté mercredi l'Orlando International Amateur, en tête du premier au dernier tour. Avec un dernier tour en 70 (-2), il termine à -9 (66-71-70), deux coups devant Brandon Lohr (-7). Palmer Haynes complète le podium à -6.",
+    "titre": "PGA Tour : Brian Rolapp devient commissaire",
+    "texte": "Depuis ce 1er janvier, Brian Rolapp cumule les fonctions de directeur général et de commissaire du PGA Tour, comme annoncé en juin. Il succède à Jay Monahan, qui quitte ses fonctions après une décennie à la tête du circuit américain.",
     "sources": [
      {
-      "nom": "AmateurGolf.com",
-      "url": "https://www.amateurgolf.com/golf-tournament-news/orlando-international-amateur-2026-final-maxmilian-jelinek"
+      "nom": "Golfweek",
+      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/06/23/brian-rolapp-elected-pga-tour-commissioner/90659171007/"
      },
      {
-      "nom": "CGNPlus",
-      "url": "https://cgnplus.com/2026/12/30/maxmilian-jelinek-wins-the-2026-mens-orlando-international-amateur/"
+      "nom": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/latest/2026/06/23/brian-rolapp-to-become-pga-tour-commissioner-in-2027-announcement"
      }
     ]
    },
    {
-    "titre": "R&A et USGA : un handicap officiel pour le golf sur simulateur",
-    "texte": "Les deux instances préparent une norme mondiale de handicap pour le golf sur simulateur, première étape vers son intégration au World Handicap System. Ces handicaps resteront dans un premier temps propres à chaque plateforme, sans passerelle avec le golf sur parcours. Un projet pilote est prévu en 2027, avant une mise en place complète en 2028.",
-    "source_nom": "Golf Daily (Golf Business News)",
-    "source_url": "https://www.golfdaily.com/the-ra-and-usga-to-develop-new-handicap-standard-for-simulator-golf/"
+    "titre": "Classement mondial : Rahm et Niemann, les plus fortes hausses de 2026",
+    "texte": "Scottie Scheffler et Rory McIlroy terminent l'année aux deux premières places mondiales, devant Cameron Young, 3e (19e fin 2025), et Matt Fitzpatrick, 4e. Grâce aux points accordés au LIV Golf à partir de février, Jon Rahm est passé du 84e au 6e rang et Joaquin Niemann du 139e au 24e. L'Anglais Aaron Rai finit 20e.",
+    "source_nom": "Golfweek",
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/31/liv-golf-stars-jon-rahm-joaquin-niemann-lead-biggest-owgr-jumps/93438844007/"
    },
    {
-    "titre": "McIlroy vise un triplé historique au Masters",
-    "texte": "Double tenant du titre à Augusta, Rory McIlroy tentera en avril un triplé au Masters que personne n'a jamais réussi. Il veut concentrer son programme 2027 sur la première partie de saison, avec les majeurs et la Ryder Cup comme « cinq grands objectifs », et pourrait prendre une pause après Adare Manor en septembre, quitte à sacrifier la Race to Dubai.",
-    "source_nom": "BBC Sport",
-    "source_url": "https://www.bbc.com/sport/golf/articles/c63ee1k998ezo"
+    "titre": "LIV Golf : la fin d'une ère (31 déc.)",
+    "texte": "GOLF.com revient sur une année 2026 qui s'est achevée avec une ligue saoudienne en lutte pour sa survie devant le tribunal des faillites. Le magazine rappelle aussi les moments marquants de la saison, dont la victoire d'Anthony Kim en Australie.",
+    "source_nom": "GOLF.com",
+    "source_url": "https://golf.com/news/how-liv-golf-should-be-remembered-2026/"
    },
    {
-    "titre": "Ryder Cup : jusqu'à 200 rotations d'hélicoptères par jour à Adare",
-    "texte": "Les organisateurs demandent l'autorisation de construire un héliport temporaire près d'Adare Manor, avec de la place pour 50 hélicoptères et des services de douane pour les vols internationaux. Environ 200 mouvements par jour sont attendus pendant la Ryder Cup de septembre, soit quelque 800 sur l'ensemble de l'épreuve.",
-    "source_nom": "Limerick Leader",
-    "source_url": "https://www.limerickleader.ie/sport/ryder-cup/chopper-flights-in-adare-to-hit-200-a-day-during-limericks-ryder-cup-9531838"
-   },
-   {
-    "titre": "France : des sangliers ferment le Golf de Touraine",
-    "texte": "À Ballan-Miré (Indre-et-Loire), une compagnie de sangliers a retourné le gazon du Golf de Touraine dans la nuit du 27 au 28 décembre, après d'autres dégâts les semaines précédentes. Une battue administrative a contraint le golf à suspendre son activité mardi matin ; la préfecture a autorisé plusieurs battues sur la commune jusqu'au 31 décembre.",
-    "source_nom": "Chasse Passion",
-    "source_url": "https://www.chassepassion.net/actualite-de-la-chasse/grand-gros-gibier/les-sangliers-causent-des-degats-sur-le-golf-de-touraine-contraint-de-fermer-son-parcours"
-   },
-   {
-    "titre": "Australie : le système de handicap toujours perturbé après une cyberattaque",
-    "texte": "Après la détection d'une intrusion le 18 décembre, Golf Australia a coupé les connexions des logiciels tiers à sa plateforme CONNECT, qui gère scores et handicaps. Cette semaine encore, la coupure perturbait les compétitions de clubs dans tout le pays, selon Social Golf Australia, qui n'est pas concerné.",
+    "titre": "Pas de titre de chevalier pour Rory McIlroy (30 déc.)",
+    "texte": "Donné favori pour être anobli, Rory McIlroy ne figure pas dans la liste des distinctions du Nouvel An 2027, qui récompense 47 personnalités du sport. Le Nord-Irlandais, double vainqueur du Masters, devra encore attendre pour devenir « Sir Rory ».",
     "sources": [
      {
-      "nom": "The Nightly",
-      "url": "https://thenightly.com.au/sport/other/golf-australia-the-latest-target-for-spate-of-cyber-hacks-with-scoring-and-handicapping-system-impacted-c-23321285"
+      "nom": "Golfmagic",
+      "url": "https://www.golfmagic.com/tour/pga-tour/rory-mcilroy-misses-out-knighthood-again-despite-hmrc-clearance-reports"
      },
      {
-      "nom": "Social Golf Australia",
-      "url": "https://socialgolfaustralia.com.au/golf-australia-ga-connect-outage-sga/"
+      "nom": "Fogolf",
+      "url": "https://www.fogolf.com/pros/25978/"
      }
     ]
    },
    {
-    "titre": "Matsuyama frustré par une saison sans victoire (22 déc.)",
-    "texte": "Hideki Matsuyama n'a manqué aucun cut en 24 tournois et s'est qualifié pour le Tour Championship, mais n'a pas gagné en 2026. « Je ne comprends toujours pas la différence entre un golf qui évite les cuts manqués et un golf qui gagne », a confié le Japonais de 34 ans lors d'une conférence de presse à Tokyo.",
+    "titre": "Eugenio Chacarra vise la place de numéro un mondial (30 déc.)",
+    "texte": "Triple vainqueur sur le DP World Tour en 2026 et 2e de la Race to Dubai, l'Espagnol rejoint le PGA Tour en 2027 avec une ambition affichée : « Mon objectif est d'être numéro un mondial. » Il prépare déjà le Masters en revisionnant chaque soir les anciennes éditions.",
     "source_nom": "EssentiallySports",
-    "source_url": "https://www.essentiallysports.com/golf-news-i-still-dont-understand-pga-tour-pro-opens-up-on-frustrating-winless-season-despite-achieving-a-remarkable-feat/"
+    "source_url": "https://www.essentiallysports.com/golf-news-my-goal-is-to-be-world-no-one-dp-world-tour-champ-targets-scottie-schefflers-spot-ahead-of-twenty-twenty-seven-pga-tour-move/"
    },
    {
-    "titre": "Darren Clarke attend Tiger Woods sur le circuit senior (27 déc.)",
-    "texte": "Le Nord-Irlandais, six victoires sur le PGA Tour Champions, espère retrouver Tiger Woods sur le circuit senior en 2027. Woods, qui a 51 ans depuis le 30 décembre, s'est ouvert cette possibilité mais n'a pas encore annoncé son programme ; des tournois sur 54 trous avec voiturette autorisée pourraient l'attirer.",
-    "source_nom": "Svensk Golf",
-    "source_url": "https://www.svenskgolf.se/tournytt/clarke-om-vad-som-vantar-woods-pa-seniortouren/"
+    "titre": "LPGA : 19 vainqueurs différents en 2026 (31 déc.)",
+    "texte": "Le bilan chiffré de la saison LPGA recense 19 vainqueuses de huit pays, dont cinq premières victoires, et 27 trous en un. Nelly Korda (Chevron, US Women's Open) et Haeran Ryu (KPMG Women's PGA, Amundi Evian) se sont partagé quatre majeurs, tandis que Jeeno Thitikul a remporté le CME Group Tour Championship pour la troisième année de suite.",
+    "source_nom": "GolfStats Insider",
+    "source_url": "https://golfstats.beehiiv.com/p/golfstats-insider-daily-briefing-december-31-2026"
+   },
+   {
+    "titre": "Tiger Woods : des attentes mesurées pour 2027 (31 déc.)",
+    "texte": "Depuis le Masters 2022, Tiger Woods compte dix départs officiels sur le PGA Tour, trois abandons sur blessure, quatre cuts manqués et aucun top 40. À 51 ans, il pourra aussi disputer quelques tournois du PGA Tour Champions sans compromettre une éventuelle exemption médicale en 2028.",
+    "source_nom": "GolfStats Insider",
+    "source_url": "https://golfstats.beehiiv.com/p/golfstats-insider-daily-briefing-december-31-2026"
+   },
+   {
+    "titre": "Classement mondial féminin : Yamashita 4e, 24 Japonaises dans le top 100 (29 déc.)",
+    "texte": "Dans le dernier classement de 2026, Miyu Yamashita, cinq victoires cette saison au Japon, aux États-Unis et en Europe, est la meilleure Japonaise au 4e rang, derrière Nelly Korda, Jeeno Thitikul et Haeran Ryu. Shiho Kuwaki, lauréate de l'AIG Women's Open, est 10e. Le Japon place 24 joueuses dans le top 100, six de plus qu'il y a un an, contre 30 pour la Corée du Sud.",
+    "source_nom": "Golf Digest Online",
+    "source_url": "https://news.golfdigest.co.jp/news/weeklywr/lpga/article/198298/1/"
+   },
+   {
+    "titre": "Japon : le nouveau J-Tour s'associe à Mizuho (30 déc.)",
+    "texte": "Le circuit masculin japonais, rebaptisé J-Tour, s'appellera « J-Tour presented by Mizuho » à partir de 2027, et sa saison régulière « Mizuho J-Tour Cup ». Les 23 tournois prévus seront dotés au total de 3,15 milliards de yens, en hausse de 3,2 %.",
+    "source_nom": "Sina Sports",
+    "source_url": "https://sports.sina.cn/golf/saishi/2026-12-30/detail-inkfxrrw9260518.d.html"
    }
   ],
-  "maj": "2026-12-31T07:29:02+01:00"
+  "maj": "2027-01-01T07:28:12+01:00"
  }
 }
