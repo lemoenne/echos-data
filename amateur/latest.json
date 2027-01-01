@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "kind": "amateur",
+ "version": 1798795353,
+ "publie_le": "2027-01-01T10:22:33+01:00",
+ "edition": {
+  "semaines": [
+   {
+    "debut": "2027-01-04",
+    "fin": "2027-01-10",
+    "libelle": "4-10 janvier 2027",
+    "grands_prix": [],
+    "france": [],
+    "monde": [
+     {
+      "titre": "Bonallack Trophy : Arthur Carlier et Oscar Couilleau avec l'Europe",
+      "texte": "L'équipe d'Europe affronte l'Asie-Pacifique du 6 au 8 janvier à Buenavista Golf (Tenerife, Espagne). Deux Français parmi les douze joueurs, Arthur Carlier et Oscar Couilleau ; Joachim Fourquet est de nouveau capitaine.",
+      "lieu": "Buenavista Golf, Tenerife (Espagne)",
+      "deb": "2027-01-06",
+      "fin": "2027-01-08",
+      "url": "https://www.ega-golf.ch/content/european-teams-announced-bonallack-patsy-hankins-trophies"
+     },
+     {
+      "titre": "Patsy Hankins Trophy : Valentine Delon et Sara Brentcheneff avec l'Europe",
+      "texte": "Mêmes dates et même parcours pour la rencontre féminine Europe – Asie-Pacifique. Valentine Delon, vainqueur du Women's Amateur Championship 2026, et Sara Brentcheneff font partie de l'équipe d'Europe.",
+      "lieu": "Buenavista Golf, Tenerife (Espagne)",
+      "deb": "2027-01-06",
+      "fin": "2027-01-08",
+      "url": "https://www.ega-golf.ch/content/european-teams-announced-bonallack-patsy-hankins-trophies"
+     }
+    ],
+    "notes": {
+     "grands_prix": "Pas de Grand Prix cette semaine : les premiers Grands Prix 2027 ont lieu du 19 au 21 février (Grand Prix Dames de la Ligue PACA, golf de la Grande Bastide).",
+     "france": "Pas de grande compétition nationale cette semaine.",
+     "monde": ""
+    }
+   }
+  ]
+ }
+}
