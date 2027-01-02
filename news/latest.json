@@ -1,83 +1,109 @@
 {
  "schema": 1,
  "kind": "news",
- "version": 1798784892,
- "publie_le": "2027-01-01T07:28:12+01:00",
+ "version": 1798871364,
+ "publie_le": "2027-01-02T07:29:24+01:00",
  "edition": {
   "fenetre": "news des 12 dernières heures",
-  "note": "Fenêtre élargie : les grands circuits sont au repos jusqu'à mi-janvier, les sujets antérieurs au 31 décembre au soir sont datés.",
+  "note": "Fenêtre élargie : les grands circuits sont toujours au repos avant la reprise de janvier, les sujets antérieurs au 1er janvier au soir sont datés.",
   "news": [
    {
-    "titre": "PGA Tour : Brian Rolapp devient commissaire",
-    "texte": "Depuis ce 1er janvier, Brian Rolapp cumule les fonctions de directeur général et de commissaire du PGA Tour, comme annoncé en juin. Il succède à Jay Monahan, qui quitte ses fonctions après une décennie à la tête du circuit américain.",
+    "titre": "LET : Agathe Laisné favorable à une passerelle vers le LPGA",
+    "texte": "Agathe Laisné a terminé 6e de l'ordre du mérite du LET pour sa première saison complète sur ce circuit, après deux victoires en Australie et en Afrique du Sud. Elle juge positive l'idée d'une passerelle directe entre le LET et le LPGA, à l'image de celle qui existe entre le DP World Tour et le PGA Tour. La Française, qui regrette de n'avoir pas inscrit assez de birdies lors des cartes du LPGA en novembre, prépare 2027 en travaillant sa technique et son physique.",
+    "source_nom": "Golf Planète",
+    "source_url": "https://www.golfplanete.com/actualites/agathe-laisne-sur-les-traces-des-meilleures-francaises/"
+   },
+   {
+    "titre": "PGA Tour : Lucas Glover entre au conseil d'administration",
+    "texte": "Lucas Glover a commencé le 1er janvier un mandat de quatre ans comme représentant des joueurs au Policy Board du PGA Tour. Le vainqueur de l'US Open 2009 aborde pourtant la saison avec un statut conditionnel, ayant terminé 121e de la FedExCup Fall Series, en dehors du top 100 qui assure des droits de jeu complets.",
     "sources": [
+     {
+      "nom": "Athlon Sports",
+      "url": "https://athlonsports.com/golf/lucas-glover-pga-tour-board-conditional-status-2027"
+     },
      {
       "nom": "Golfweek",
-      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/06/23/brian-rolapp-elected-pga-tour-commissioner/90659171007/"
-     },
-     {
-      "nom": "PGA Tour",
-      "url": "https://www.pgatour.com/article/news/latest/2026/06/23/brian-rolapp-to-become-pga-tour-commissioner-in-2027-announcement"
+      "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/02/18/lucas-glover-runs-for-pga-tour-pac-chairman/88734200007/"
      }
     ]
    },
    {
-    "titre": "Classement mondial : Rahm et Niemann, les plus fortes hausses de 2026",
-    "texte": "Scottie Scheffler et Rory McIlroy terminent l'année aux deux premières places mondiales, devant Cameron Young, 3e (19e fin 2025), et Matt Fitzpatrick, 4e. Grâce aux points accordés au LIV Golf à partir de février, Jon Rahm est passé du 84e au 6e rang et Joaquin Niemann du 139e au 24e. L'Anglais Aaron Rai finit 20e.",
+    "titre": "Saison 2027 : les seniors relancent les grands circuits à Hawaï",
+    "texte": "L'ancien Sony Open, rebaptisé Sony Championship Hawaii, ouvre l'année 2027 du PGA Tour Champions du 14 au 16 janvier à Waialae. Le Korn Ferry Tour reprend du 17 au 20 janvier aux Bahamas, puis le PGA Tour dispute The American Express en Californie du 21 au 24 janvier, sans la traditionnelle entame hawaïenne. Le LPGA commencera de nouveau à Orlando avec le Hilton Grand Vacations Tournament of Champions.",
     "source_nom": "Golfweek",
-    "source_url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/31/liv-golf-stars-jon-rahm-joaquin-niemann-lead-biggest-owgr-jumps/93438844007/"
+    "source_url": "https://golfweek.usatoday.com/story/sports/golf/2027/01/01/first-golf-tournaments-2027-major-pro-tours-pga-tour-lpga/93387568007/"
    },
    {
-    "titre": "LIV Golf : la fin d'une ère (31 déc.)",
-    "texte": "GOLF.com revient sur une année 2026 qui s'est achevée avec une ligue saoudienne en lutte pour sa survie devant le tribunal des faillites. Le magazine rappelle aussi les moments marquants de la saison, dont la victoire d'Anthony Kim en Australie.",
-    "source_nom": "GOLF.com",
-    "source_url": "https://golf.com/news/how-liv-golf-should-be-remembered-2026/"
+    "titre": "Japon : Yusaku Hosono reste attaché au circuit national",
+    "texte": "Numéro un du circuit masculin japonais en 2026, Yusaku Hosono a annoncé qu'il ferait encore du Japon son principal terrain de jeu cette saison. L'an dernier, le gaucher a remporté le championnat du Japon PGA et l'Open du Japon. De son côté, Kensei Hirata, qui a perdu sa carte du PGA Tour après avoir fini 137e, tentera à nouveau sa chance aux États-Unis.",
+    "source_nom": "Golf Digest Japon",
+    "source_url": "https://news.golfdigest.co.jp/news/jgto/article/198338/1/"
    },
    {
-    "titre": "Pas de titre de chevalier pour Rory McIlroy (30 déc.)",
-    "texte": "Donné favori pour être anobli, Rory McIlroy ne figure pas dans la liste des distinctions du Nouvel An 2027, qui récompense 47 personnalités du sport. Le Nord-Irlandais, double vainqueur du Masters, devra encore attendre pour devenir « Sir Rory ».",
+    "titre": "Majeurs : St Andrews et Pebble Beach en vedette en 2027 (1er janv.)",
+    "texte": "GOLF.com place The Open à St Andrews et l'US Open à Pebble Beach en tête des rendez-vous attendus cette année. Tiger Woods figure également parmi les sujets de l'année, même si sa participation à l'US Open dépend encore d'une dérogation de l'USGA. Avant Pebble Beach en juin et St Andrews en juillet, le Masters se jouera en avril et le PGA Championship en mai à Frisco, au Texas.",
     "sources": [
      {
-      "nom": "Golfmagic",
-      "url": "https://www.golfmagic.com/tour/pga-tour/rory-mcilroy-misses-out-knighthood-again-despite-hmrc-clearance-reports"
+      "nom": "GOLF.com",
+      "url": "https://golf.com/news/8-things-make-2027-best-golf-year-yet/"
      },
      {
-      "nom": "Fogolf",
-      "url": "https://www.fogolf.com/pros/25978/"
+      "nom": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/where-are-golf-biggest-tournaments-played-2027"
      }
     ]
    },
    {
-    "titre": "Eugenio Chacarra vise la place de numéro un mondial (30 déc.)",
-    "texte": "Triple vainqueur sur le DP World Tour en 2026 et 2e de la Race to Dubai, l'Espagnol rejoint le PGA Tour en 2027 avec une ambition affichée : « Mon objectif est d'être numéro un mondial. » Il prépare déjà le Masters en revisionnant chaque soir les anciennes éditions.",
-    "source_nom": "EssentiallySports",
-    "source_url": "https://www.essentiallysports.com/golf-news-my-goal-is-to-be-world-no-one-dp-world-tour-champ-targets-scottie-schefflers-spot-ahead-of-twenty-twenty-seven-pga-tour-move/"
+    "titre": "LET : Anna Huang, plus jeune joueuse à cinq victoires (1er janv.)",
+    "texte": "La Canadienne Anna Huang, 35e mondiale, a remporté trois tournois du LET en 2026. Passée professionnelle à 16 ans, elle est devenue à 18 ans et 30 jours la plus jeune joueuse à atteindre cinq victoires sur ce circuit, un record auparavant détenu par Lydia Ko.",
+    "source_nom": "The Globe and Mail",
+    "source_url": "https://www.theglobeandmail.com/sports/golf/article-anna-huang-ladies-european-tour-rolex-world-rankings/"
    },
    {
-    "titre": "LPGA : 19 vainqueurs différents en 2026 (31 déc.)",
-    "texte": "Le bilan chiffré de la saison LPGA recense 19 vainqueuses de huit pays, dont cinq premières victoires, et 27 trous en un. Nelly Korda (Chevron, US Women's Open) et Haeran Ryu (KPMG Women's PGA, Amundi Evian) se sont partagé quatre majeurs, tandis que Jeeno Thitikul a remporté le CME Group Tour Championship pour la troisième année de suite.",
-    "source_nom": "GolfStats Insider",
-    "source_url": "https://golfstats.beehiiv.com/p/golfstats-insider-daily-briefing-december-31-2026"
+    "titre": "LIV Golf : fermeture attendue devant le tribunal (31 déc.)",
+    "texte": "Le tribunal des faillites devrait approuver officiellement la semaine prochaine l'arrêt de LIV Golf, dont la liquidation rapporterait moins de 50 millions de dollars selon les conseillers de la ligue, rapporte le Financial Times. Le même quotidien révèle que le projet LIV 2.0 proposait aux joueurs des parts dans les équipes et dans une société mère, une offre jugée insuffisante faute d'argent versé immédiatement. Après l'annonce en octobre de l'exclusion des joueurs LIV par le DP World Tour, plusieurs têtes d'affiche, dont Jon Rahm, ont choisi le circuit européen.",
+    "source_nom": "Sports Business Journal",
+    "source_url": "https://www.sportsbusinessjournal.com/Articles/2026/12/31/bankruptcy-court-expected-to-approve-liv-golf-shutdown-next-week/"
    },
    {
-    "titre": "Tiger Woods : des attentes mesurées pour 2027 (31 déc.)",
-    "texte": "Depuis le Masters 2022, Tiger Woods compte dix départs officiels sur le PGA Tour, trois abandons sur blessure, quatre cuts manqués et aucun top 40. À 51 ans, il pourra aussi disputer quelques tournois du PGA Tour Champions sans compromettre une éventuelle exemption médicale en 2028.",
-    "source_nom": "GolfStats Insider",
-    "source_url": "https://golfstats.beehiiv.com/p/golfstats-insider-daily-briefing-december-31-2026"
+    "titre": "Amateurs : Birdwell et Chong sacrés au Patriot All-America (31 déc.)",
+    "texte": "Jake Birdwell (Illinois) a remporté d'un coup le Patriot All-America Invitational en Arizona, à -7, devant Billy Davis (-6) et Jacob Modleski (-5). Dans l'épreuve féminine, Kylie Chong (USC) a renversé un retard de quatre coups grâce à un dernier tour en 62 et s'est imposée à -10. Ava Merrill, Amely Bochaton et Ryleigh Knaub terminent 2e à -8.",
+    "sources": [
+     {
+      "nom": "AmateurGolf.com (hommes)",
+      "url": "https://www.amateurgolf.com/golf-tournament-news/patriot-all-america-invitational-2026-final-jake-birdwell"
+     },
+     {
+      "nom": "AmateurGolf.com (femmes)",
+      "url": "https://www.amateurgolf.com/golf-tournament-news/patriot-all-america-womens-invitational-2026-final-kylie-chong"
+     }
+    ]
    },
    {
-    "titre": "Classement mondial féminin : Yamashita 4e, 24 Japonaises dans le top 100 (29 déc.)",
-    "texte": "Dans le dernier classement de 2026, Miyu Yamashita, cinq victoires cette saison au Japon, aux États-Unis et en Europe, est la meilleure Japonaise au 4e rang, derrière Nelly Korda, Jeeno Thitikul et Haeran Ryu. Shiho Kuwaki, lauréate de l'AIG Women's Open, est 10e. Le Japon place 24 joueuses dans le top 100, six de plus qu'il y a un an, contre 30 pour la Corée du Sud.",
-    "source_nom": "Golf Digest Online",
-    "source_url": "https://news.golfdigest.co.jp/news/weeklywr/lpga/article/198298/1/"
+    "titre": "Thunderbolt Invitational : Trent Mierl gagne après un 65 (31 déc.)",
+    "texte": "Trent Mierl, de l'université du Missouri, a remporté le Thunderbolt Invitational en Arizona avec une carte finale de 65 (-7), alors qu'il avait quatre coups de retard au départ du dernier tour. Il termine à -12, un coup devant Harrison Zipfel, de l'Illinois.",
+    "source_nom": "AmateurGolf.com",
+    "source_url": "https://www.amateurgolf.com/golf-tournament-news/thunderbolt-invitational-2026-final-trent-mierl"
    },
    {
-    "titre": "Japon : le nouveau J-Tour s'associe à Mizuho (30 déc.)",
-    "texte": "Le circuit masculin japonais, rebaptisé J-Tour, s'appellera « J-Tour presented by Mizuho » à partir de 2027, et sa saison régulière « Mizuho J-Tour Cup ». Les 23 tournois prévus seront dotés au total de 3,15 milliards de yens, en hausse de 3,2 %.",
-    "source_nom": "Sina Sports",
-    "source_url": "https://sports.sina.cn/golf/saishi/2026-12-30/detail-inkfxrrw9260518.d.html"
+    "titre": "ffgolf : Nastasia Nadaud, révélation de la Solheim Cup (31 déc.)",
+    "texte": "La ffgolf consacre un nouveau portrait de fin d'année à Nastasia Nadaud, la plus jeune joueuse de la Solheim Cup 2026 à 21 ans. Pour sa première participation, la Française a rapporté trois points en quatre matchs à l'Europe, victorieuse aux Pays-Bas, notamment en battant Andrea Lee en simple.",
+    "source_nom": "ffgolf",
+    "source_url": "https://www.ffgolf.org/la-federation/toute-l-actualite/nos-coups-de-caeur-2026-6-le-panache-de-nastasia-nadaud"
+   },
+   {
+    "titre": "Carnet : le Sud-Africain Denis Hutchinson est décédé (31 déc.)",
+    "texte": "Denis Hutchinson, ancien joueur et commentateur très connu du golf sud-africain, est mort à l'âge de 94 ans. GolfRSA et le South African Golf Development Board ont rendu hommage à une personnalité qui a consacré plus de soixante-dix ans à ce sport.",
+    "source_nom": "GolfRSA",
+    "source_url": "https://golfrsa.com/golfrsa-and-sagdb-salute-denis-hutchie-hutchinson/"
+   },
+   {
+    "titre": "Michael Kim joue un tour en gaucher et rend 105",
+    "texte": "Le jour de l'An, Michael Kim, vainqueur de l'Open de France 2025, a disputé 18 trous uniquement en gaucher dans son club près de Dallas. Il a rendu une carte de 105 et offert un drapeau dédicacé de l'Open de France à l'internaute qui avait deviné le bon score.",
+    "source_nom": "Golf Digest",
+    "source_url": "https://www.golfdigest.com/story/michael-kim-plays-left-handed-what-did-he-shoot"
    }
   ],
-  "maj": "2027-01-01T07:28:12+01:00"
+  "maj": "2027-01-02T07:29:24+01:00"
  }
 }
